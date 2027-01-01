@@ -1,0 +1,132 @@
+/* ==========================================================================
+   轨迹 V9 独立换肤主题：零/碧之轨迹 · 碧海翡翠 (Trails from Zero / to Azure)
+   ==========================================================================
+   配色特征：克州碧海翡翠深青 × 霓虹翠青 × 搜查官银白
+   导力硬件：爱普斯泰恩财团 ENIGMA II 翡翠棱镜核心
+   评级体系：特务支援科 DP 评级（搜查/支援/信赖）
+   使用方法：直接全选复制本文件，粘贴至 kiseki_v9_base.css 末尾（或酒馆 Custom CSS 底部）即可立即生效！
+   ========================================================================== */
+
+/* --- 零/碧之轨迹 · 碧海翡翠 (Trails from Zero / to Azure) · 配色令牌 × 专属导力器主板 SVG --- */
+:is(.kai7-shell, .custom-kai7-shell) {
+  --kai-obs-1: #041D22; --kai-obs-2: #072D34; --kai-obs-3: #0D424C;
+  --kai-plat-bg: #DFF0EE; --kai-plat-1: #EAF6F5; --kai-plat-2: #F4FBFA; --kai-story-bg: #EDF7F6;
+  --kai-ink: #0A2429; --kai-sub: #3B6268; --kai-star-hi: #EAFBF9; --kai-star-sub: #9AD4D2;
+  --kai-cyan: #16E2C4; --kai-cyan-hi: #85FFF0; --kai-gold: #C6E3EE; --kai-gold-hi: #EEFAFF; --kai-gold-ink: #146368;
+  --kai-line: rgba(56, 168, 162, 0.30); --kai-line-strong: rgba(22, 226, 196, 0.48);
+  --kai-dropcap-uri: url("data:image/svg+xml;utf8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2064%2064%22%20fill=%22none%22%3E%0A%20%20%20%20%20%20%3Ccircle%20cx=%2232%22%20cy=%2232%22%20r=%2226%22%20stroke=%22%2316E2C4%22%20stroke-opacity=%220.30%22%20stroke-width=%221%22%20stroke-dasharray=%224%203%22/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx=%2232%22%20cy=%2232%22%20r=%2220%22%20stroke=%22%23C6E3EE%22%20stroke-opacity=%220.40%22%20stroke-width=%220.9%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d=%22M6%2015%20V6%20H15%20M58%2049%20V58%20H49%22%20stroke=%22%23C6E3EE%22%20stroke-opacity=%220.88%22%20stroke-width=%221.3%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d=%22M51%209%20L52.8%2013.4%20L57%2015%20L52.8%2016.6%20L51%2021%20L49.2%2016.6%20L45%2015%20L49.2%2013.4%20Z%22%20fill=%22%2316E2C4%22%20fill-opacity=%220.88%22/%3E%0A%20%20%20%20%3C/svg%3E"); --kai-astrolabe-uri: url("data:image/svg+xml;utf8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20420%20420%22%20fill=%22none%22%3E%0A%20%20%20%20%20%20%3Ccircle%20cx=%22210%22%20cy=%22210%22%20r=%22196%22%20stroke=%22%23C6E3EE%22%20stroke-opacity=%220.34%22%20stroke-width=%221%22/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx=%22210%22%20cy=%22210%22%20r=%22184%22%20stroke=%22%2316E2C4%22%20stroke-opacity=%220.46%22%20stroke-width=%221.1%22%20stroke-dasharray=%228%205%202%205%22/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx=%22210%22%20cy=%22210%22%20r=%22152%22%20stroke=%22%2385FFF0%22%20stroke-opacity=%220.24%22%20stroke-width=%220.9%22%20stroke-dasharray=%223%206%22/%3E%0A%20%20%20%20%20%20%3Cpolygon%20points=%22210,22%20373,116%20373,304%20210,398%2047,304%2047,116%22%20stroke=%22%23C6E3EE%22%20stroke-opacity=%220.24%22%20stroke-width=%221%22/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx=%22210%22%20cy=%22210%22%20r=%22108%22%20stroke=%22%2316E2C4%22%20stroke-opacity=%220.22%22%20stroke-width=%220.9%22/%3E%0A%20%20%20%20%3C/svg%3E"); --kai-xipha-uri: url("data:image/svg+xml;utf8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20560%20286%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id=%22xm%22%20x1=%220%22%20y1=%220%22%20x2=%221%22%20y2=%221%22%3E%3Cstop%20offset=%220%25%22%20stop-color=%22%230C3840%22%20stop-opacity=%220.94%22/%3E%3Cstop%20offset=%2250%25%22%20stop-color=%22%23041D22%22%20stop-opacity=%220.96%22/%3E%3Cstop%20offset=%22100%25%22%20stop-color=%22%23082D34%22%20stop-opacity=%220.95%22/%3E%3C/linearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id=%22xrim%22%20x1=%220%22%20y1=%220%22%20x2=%221%22%20y2=%221%22%3E%3Cstop%20offset=%220%25%22%20stop-color=%22%2385FFF0%22%20stop-opacity=%220.82%22/%3E%3Cstop%20offset=%2250%25%22%20stop-color=%22%2316E2C4%22%20stop-opacity=%220.54%22/%3E%3Cstop%20offset=%22100%25%22%20stop-color=%22%23C6E3EE%22%20stop-opacity=%220.82%22/%3E%3C/linearGradient%3E%0A%20%20%20%20%3CradialGradient%20id=%22xcore%22%20cx=%2250%25%22%20cy=%2250%25%22%20r=%2250%25%22%3E%3Cstop%20offset=%220%25%22%20stop-color=%22%2316E2C4%22%20stop-opacity=%220.50%22/%3E%3Cstop%20offset=%2248%25%22%20stop-color=%22%230D6E68%22%20stop-opacity=%220.20%22/%3E%3Cstop%20offset=%22100%25%22%20stop-color=%22%23041D22%22%20stop-opacity=%220%22/%3E%3C/radialGradient%3E%0A%20%20%20%20%3ClinearGradient%20id=%22xlW%22%20x1=%221%22%20y1=%221%22%20x2=%220%22%20y2=%220%22%3E%3Cstop%20offset=%220%25%22%20stop-color=%22%2385FFF0%22/%3E%3Cstop%20offset=%22100%25%22%20stop-color=%22%2316E2C4%22/%3E%3C/linearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id=%22xlS%22%20x1=%220%22%20y1=%221%22%20x2=%221%22%20y2=%220%22%3E%3Cstop%20offset=%220%25%22%20stop-color=%22%23EEFAFF%22/%3E%3Cstop%20offset=%22100%25%22%20stop-color=%22%23C6E3EE%22/%3E%3C/linearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id=%22xlD%22%20x1=%221%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%25%22%20stop-color=%22%2385FFF0%22/%3E%3Cstop%20offset=%22100%25%22%20stop-color=%22%2312B8A6%22/%3E%3C/linearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id=%22xlE%22%20x1=%220%22%20y1=%220%22%20x2=%221%22%20y2=%221%22%3E%3Cstop%20offset=%220%25%22%20stop-color=%22%23EEFAFF%22/%3E%3Cstop%20offset=%22100%25%22%20stop-color=%22%2356D4E8%22/%3E%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Cpolygon%20points=%2220,5%20540,5%20555,20%20555,266%20540,281%2020,281%205,266%205,20%22%20fill=%22url(%23xm)%22%20stroke=%22url(%23xrim)%22%20stroke-width=%221.5%22/%3E%0A%20%20%3Cpolygon%20points=%2225,11%20535,11%20549,25%20549,261%20535,275%2025,275%2011,261%2011,25%22%20fill=%22none%22%20stroke=%22%2316E2C4%22%20stroke-opacity=%220.34%22%20stroke-width=%220.9%22/%3E%0A%20%20%3Cline%20x1=%22280%22%20y1=%2214%22%20x2=%22280%22%20y2=%22272%22%20stroke=%22%2316E2C4%22%20stroke-opacity=%220.20%22%20stroke-dasharray=%224%204%22/%3E%0A%20%20%3Cline%20x1=%2214%22%20y1=%22143%22%20x2=%22546%22%20y2=%22143%22%20stroke=%22%23C6E3EE%22%20stroke-opacity=%220.18%22%20stroke-dasharray=%224%204%22/%3E%0A%20%20%3Ccircle%20cx=%22280%22%20cy=%22143%22%20r=%22114%22%20fill=%22url(%23xcore)%22/%3E%0A%20%20%3Ccircle%20cx=%22280%22%20cy=%22143%22%20r=%2294%22%20fill=%22none%22%20stroke=%22%2316E2C4%22%20stroke-opacity=%220.44%22%20stroke-width=%221%22%20stroke-dasharray=%2214%205%22/%3E%0A%20%20%3Cpolygon%20points=%22280,58%20340,83%20365,143%20340,203%20280,228%20220,203%20195,143%20220,83%22%20fill=%22rgba(4,29,34,0.74)%22%20stroke=%22%2385FFF0%22%20stroke-opacity=%220.64%22%20stroke-width=%221.3%22/%3E%0A%20%20%3Cpolygon%20points=%22280,74%20329,94%20349,143%20329,192%20280,212%20231,192%20211,143%20231,94%22%20fill=%22none%22%20stroke=%22%23C6E3EE%22%20stroke-opacity=%220.48%22%20stroke-width=%220.9%22/%3E%0A%20%20%3Cg%20fill=%22%23072D34%22%20stroke=%22%2385FFF0%22%20stroke-width=%221.1%22%3E%0A%20%20%20%20%3Cpolygon%20points=%22280,52%20285,58%20280,64%20275,58%22/%3E%3Cpolygon%20points=%22340,77%20345,83%20340,89%20335,83%22/%3E%0A%20%20%20%20%3Cpolygon%20points=%22340,197%20345,203%20340,209%20335,203%22/%3E%3Cpolygon%20points=%22280,222%20285,228%20280,234%20275,228%22/%3E%0A%20%20%20%20%3Cpolygon%20points=%22220,197%20225,203%20220,209%20215,203%22/%3E%3Cpolygon%20points=%22220,77%20225,83%20220,89%20215,83%22/%3E%0A%20%20%3C/g%3E%0A%20%20%3Cpath%20d=%22M220,83%20L184,74%20L28,74%22%20fill=%22none%22%20stroke=%22url(%23xlW)%22%20stroke-width=%222.1%22/%3E%0A%20%20%3Cpath%20d=%22M340,83%20L376,74%20L532,74%22%20fill=%22none%22%20stroke=%22url(%23xlS)%22%20stroke-width=%222.1%22/%3E%0A%20%20%3Cpath%20d=%22M220,203%20L184,212%20L28,212%22%20fill=%22none%22%20stroke=%22url(%23xlD)%22%20stroke-width=%222.1%22/%3E%0A%20%20%3Cpath%20d=%22M340,203%20L376,212%20L532,212%22%20fill=%22none%22%20stroke=%22url(%23xlE)%22%20stroke-width=%222.1%22/%3E%0A%20%20%3Ccircle%20cx=%22280%22%20cy=%22143%22%20r=%2247%22%20fill=%22rgba(4,29,34,0.92)%22%20stroke=%22%2316E2C4%22%20stroke-width=%222%22/%3E%0A%20%20%3Ccircle%20cx=%22280%22%20cy=%22143%22%20r=%2241%22%20fill=%22none%22%20stroke=%22%23C6E3EE%22%20stroke-opacity=%220.86%22%20stroke-width=%221.1%22/%3E%0A%20%20%3Ctext%20x=%22280%22%20y=%2225%22%20text-anchor=%22middle%22%20font-family=%22Consolas,monospace%22%20font-size=%228.6%22%20fill=%22%2385FFF0%22%20opacity=%220.90%22%20letter-spacing=%222.8%22%3EEPSTEIN%20FOUNDATION%20//%20ENIGMA%20II%20EMERALD%20PRISM%3C/text%3E%0A%3C/svg%3E");
+}
+:is(.kai7-hc-center, .custom-kai7-hc-center) b::before { content: "MASTER QUARTZ // "; color: #85FFF0; }
+:is(.kai7-hc-orb, .custom-kai7-hc-orb) { background-image: url("https://cdn.jsdelivr.net/gh/pengyanchang1-glitch/dididala@kiseki_chars_rip/hajimari_rip/mq_azure_phantom.webp") !important; filter: drop-shadow(0 0 14px rgba(22, 226, 196, 0.90)) !important; }
+:is(.kai7-mare-core, .custom-kai7-mare-core) { background-image: url("https://cdn.jsdelivr.net/gh/pengyanchang1-glitch/dididala@kiseki_chars_rip/hajimari_rip/mq_azure_aegis.webp") !important; }
+:is(.kai7-head, .custom-kai7-head) { background: linear-gradient(135deg, #041D22 0%, #08343C 58%, #05252B 100%) !important; }
+:is(.kai7-head, .custom-kai7-head) :is(.kai7-crest, .custom-kai7-crest) { background-image: url("https://cdn.jsdelivr.net/gh/pengyanchang1-glitch/dididala@kiseki_core/orgs/crossbell_state_police_department.webp") !important; }
+:is(.kai7-hd-top, .custom-kai7-hd-top) { background-image: url("https://cdn.jsdelivr.net/gh/pengyanchang1-glitch/dididala@kiseki_core/official_logos/logo_azure.webp") !important; background-size: 200px auto !important; background-position: right 20px center !important; }
+:is(.kai7-cg-stage, .custom-kai7-cg-stage) { background-image: url("https://cdn.jsdelivr.net/gh/pengyanchang1-glitch/dididala@kiseki_chars_rip/kai_rip/craft_rixia_s01.webp") !important; }
+
+
+/* Era-Adaptive Dark Chrome (Header Bars, Map Toolbar, Holo Bar, Stage, ACT Deck, Footer) */
+:is(.kai7-fold, .custom-kai7-fold) > summary {
+  background: linear-gradient(90deg, var(--kai-obs-1) 0%, var(--kai-obs-2) 72%, var(--kai-obs-3) 100%) !important;
+  border-left: 2.5px solid var(--kai-gold) !important;
+  color: var(--kai-star-hi) !important;
+}
+:is(.kai7-fold, .custom-kai7-fold):not(.tier-a) > summary { border-left-color: var(--kai-cyan) !important; }
+:is(.kai7-fold, .custom-kai7-fold) :is(.kai7-sum-t, .custom-kai7-sum-t) { color: var(--kai-star-hi) !important; }
+:is(.kai7-fold, .custom-kai7-fold) :is(.kai7-sum-h, .custom-kai7-sum-h) { color: var(--kai-gold-hi) !important; }
+:is(.kai7-fold, .custom-kai7-fold) > summary :is(.kai7-tag, .custom-kai7-tag) { background: var(--kai-obs-1) !important; color: var(--kai-star-hi) !important; border: 1px solid var(--kai-line-strong) !important; }
+:is(.kai7-fold, .custom-kai7-fold) > summary :is(.kai7-tag, .custom-kai7-tag).cyan { color: var(--kai-cyan-hi) !important; border-color: var(--kai-cyan) !important; }
+:is(.kai7-fold, .custom-kai7-fold) > summary :is(.kai7-tag, .custom-kai7-tag).gold { color: var(--kai-gold-hi) !important; border-color: var(--kai-gold) !important; }
+:is(.kai7-map-toolbar, .custom-kai7-map-toolbar) { background: linear-gradient(90deg, var(--kai-obs-1) 0%, var(--kai-obs-2) 62%, var(--kai-obs-3) 100%) !important; border-bottom-color: var(--kai-line-strong) !important; }
+:is(.kai7-hollow, .custom-kai7-hollow) {
+  background: radial-gradient(ellipse 38% 120% at 62px 55%, color-mix(in srgb, var(--kai-cyan) 30%, transparent), transparent 72%),
+              linear-gradient(95deg, var(--kai-obs-1) 0%, var(--kai-obs-2) 64%, var(--kai-obs-3) 100%) !important;
+  border-color: var(--kai-line-strong) !important; border-left: 3px solid var(--kai-cyan) !important;
+}
+:is(.kai7-ph-bar, .custom-kai7-ph-bar), :is(.kai7-pro-hd-bar, .custom-kai7-pro-hd-bar), :is(.kai7-mono-bar, .custom-kai7-mono-bar) {
+  background: linear-gradient(92deg, var(--kai-obs-1) 0%, var(--kai-obs-2) 68%, var(--kai-obs-3) 100%) !important;
+}
+:is(.kai7-lgc-pod, .custom-kai7-lgc-pod) { background: linear-gradient(145deg, var(--kai-obs-1) 0%, var(--kai-obs-2) 100%) !important; border-color: var(--kai-line-strong) !important; }
+:is(.kai7-ph-status, .custom-kai7-ph-status) { background-image: url("https://cdn.jsdelivr.net/gh/pengyanchang1-glitch/dididala@kiseki_core/orgs/crossbell_state_police_department.webp"), linear-gradient(145deg, var(--kai-obs-1) 0%, var(--kai-obs-2) 100%) !important; }
+:is(.kai7-stage-sticky, .custom-kai7-stage-sticky) { background: radial-gradient(circle at 50% 42%, color-mix(in srgb, var(--kai-cyan) 16%, transparent) 0%, transparent 62%), linear-gradient(180deg, var(--kai-obs-1) 0%, var(--kai-obs-2) 56%, var(--kai-obs-1) 100%) !important; }
+:is(.kai7-qpod, .custom-kai7-qpod) { background: color-mix(in srgb, var(--kai-obs-1) 86%, transparent) !important; border-color: var(--kai-line-strong) !important; }
+:is(.kai7-hc-center, .custom-kai7-hc-center) b { background: var(--kai-obs-1) !important; border-color: var(--kai-gold) !important; color: var(--kai-gold-hi) !important; }
+:is(.kai7-act-hd, .custom-kai7-act-hd) { background: linear-gradient(90deg, var(--kai-obs-1) 0%, var(--kai-obs-2) 100%) !important; border-bottom-color: var(--kai-line-strong) !important; color: var(--kai-star-hi) !important; }
+:is(.kai7-act-grid, .custom-kai7-act-grid) { background: linear-gradient(180deg, var(--kai-obs-1) 0%, var(--kai-obs-2) 100%) !important; }
+:is(.kai7-act-item, .custom-kai7-act-item) { background: linear-gradient(100deg, var(--kai-obs-2) 0%, var(--kai-obs-3) 72%, var(--kai-obs-2) 100%) !important; border-color: var(--kai-line-strong) !important; }
+:is(.kai7-pro-cred, .custom-kai7-pro-cred) { background: linear-gradient(135deg, var(--kai-plat-bg) 0%, var(--kai-plat-2) 62%, var(--kai-plat-1) 100%) !important; }
+:is(.kai7-foot, .custom-kai7-foot) { background: linear-gradient(90deg, var(--kai-obs-1) 0%, var(--kai-obs-2) 100%) !important; }
+
+
+:is(.kai7-lgc-title-img, .custom-kai7-lgc-title-img) { display: none !important; }
+:is(.kai7-lgc-hd, .custom-kai7-lgc-hd)::before {
+  content: "SSS RATING // 特务支援科评定";
+  font-family: "KaiHud", "Cascadia Mono", Consolas, "Microsoft YaHei UI", sans-serif;
+  font-size: 10.6px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  color: var(--kai-gold-hi);
+}
+:is(.kai7-lgc-ico, .custom-kai7-lgc-ico) {
+  background-image: url("https://cdn.jsdelivr.net/gh/pengyanchang1-glitch/dididala@kiseki_core/orgs/crossbell_state_police_department.webp") !important;
+  background-size: 72px auto !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  filter: drop-shadow(0 0 10px color-mix(in srgb, var(--kai-gold) 45%, transparent)) !important;
+}
+:is(.kai7-lgc-badge, .custom-kai7-lgc-badge) {
+  background-image: none !important;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  height: 20px !important;
+  background: rgba(10,16,28,0.82) !important;
+  border: 1px solid var(--kai-line-strong);
+  clip-path: polygon(4px 0, 100% 0, calc(100% - 4px) 100%, 0 100%);
+  font-family: "KaiHud", "Microsoft YaHei UI", sans-serif;
+  font-size: 9.8px;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  color: #F6F9FE;
+}
+:is(.kai7-lgc-badge, .custom-kai7-lgc-badge).law { border-color: #85FFF0 !important; color: #85FFF0 !important; }
+:is(.kai7-lgc-badge, .custom-kai7-lgc-badge).law::before { content: "搜查"; }
+:is(.kai7-lgc-badge, .custom-kai7-lgc-badge).gray { border-color: #C6E3EE !important; color: #C6E3EE !important; }
+:is(.kai7-lgc-badge, .custom-kai7-lgc-badge).gray::before { content: "支援"; }
+:is(.kai7-lgc-badge, .custom-kai7-lgc-badge).chaos { border-color: #43D9FF !important; color: #43D9FF !important; }
+:is(.kai7-lgc-badge, .custom-kai7-lgc-badge).chaos::before { content: "信赖"; }
+:is(.kai7-lgc-f, .custom-kai7-lgc-f).law { background: #85FFF0 !important; }
+:is(.kai7-lgc-f, .custom-kai7-lgc-f).gray { background: #C6E3EE !important; }
+:is(.kai7-lgc-f, .custom-kai7-lgc-f).chaos { background: #43D9FF !important; }
+
+
+/* Era-Native Map Quest Diamond (DP) & Orbment Motherboard Architecture (MASTER QUARTZ) */
+:is(.kai7-pin, .custom-kai7-pin)[data-kind="spg"] :is(.kai7-pin-ava, .custom-kai7-pin-ava) > span { font-size: 0 !important; }
+:is(.kai7-pin, .custom-kai7-pin)[data-kind="spg"] :is(.kai7-pin-ava, .custom-kai7-pin-ava) > span::after {
+  content: "DP";
+  font-size: 10.8px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+}
+:is(.kai7-hc-center, .custom-kai7-hc-center) small { font-size: 0 !important; }
+:is(.kai7-hc-center, .custom-kai7-hc-center) small::after {
+  content: "MASTER QUARTZ";
+  font-size: 7.6px;
+  letter-spacing: 0.12em;
+}
+:is(.kai7-qpod, .custom-kai7-qpod) :is(.kai7-qpod-hd, .custom-kai7-qpod-hd) { font-size: 0 !important; }
+:is(.kai7-qpod, .custom-kai7-qpod) :is(.kai7-qpod-hd, .custom-kai7-qpod-hd)::after { font-size: 9.2px; letter-spacing: 0.06em; }
+:is(.kai7-qpod, .custom-kai7-qpod).w :is(.kai7-qpod-hd, .custom-kai7-qpod-hd)::after { content: "MAIN LINE 主链"; }
+:is(.kai7-qpod, .custom-kai7-qpod).s :is(.kai7-qpod-hd, .custom-kai7-qpod-hd)::after { content: "SUB LINE 支链"; }
+:is(.kai7-qpod, .custom-kai7-qpod).d :is(.kai7-qpod-hd, .custom-kai7-qpod-hd)::after { content: "ORBAL ARTS 魔法"; }
+:is(.kai7-qpod, .custom-kai7-qpod).e :is(.kai7-qpod-hd, .custom-kai7-qpod-hd)::after { content: "BURST 爆裂联动"; }
+
+/* --------------------------------------------------------------------------
+   [可选] 若希望所有折叠栏改为「浅银白栏」，取消下方块注释即可：
+   :is(.kai7-fold, .custom-kai7-fold) > summary {
+     background: linear-gradient(90deg, var(--kai-plat-bg) 0%, var(--kai-plat-2) 65%, var(--kai-plat-1) 100%) !important;
+     color: var(--kai-ink) !important;
+   }
+   :is(.kai7-fold, .custom-kai7-fold) :is(.kai7-sum-t, .custom-kai7-sum-t) { color: var(--kai-ink) !important; }
+   :is(.kai7-fold, .custom-kai7-fold) :is(.kai7-sum-h, .custom-kai7-sum-h) { color: var(--kai-sub) !important; }
+   -------------------------------------------------------------------------- */

@@ -1,0 +1,1418 @@
+[
+  {
+    "slug": "van",
+    "zh_name": "范恩",
+    "wave": 1,
+    "role": "界/黎主角·地下万事屋",
+    "ref_rel": "busts_hd/van_kai.webp",
+    "ref_abs": "C:\\MySpecialFolder\\SillyTavern\\public\\kiseki_assets\\busts_hd\\van_kai.webp",
+    "submit_js": "C:\\Users\\28629\\AppData\\Local\\Temp\\kiseki_expr_staging\\sub_van.js",
+    "soul": "懒散却骨子里极重情义的 24-25 岁地下万事屋老大哥，爱甜点、爱复古导力车、嘴硬嫌麻烦却绝不扔下委托人和同伴。",
+    "anti_ooc": "严禁写成高冷面瘫霸总或油腻轻浮男；微笑是略带坏笑的无奈轻勾，认真时眼神锐利沉稳。",
+    "expressions": [
+      {
+        "idx": 0,
+        "em": "从容",
+        "desc": "relaxed confident spriggan half-smirk, sharp blue-teal eyes calm and steady"
+      },
+      {
+        "idx": 1,
+        "em": "微笑",
+        "desc": "warm wry older-brother smile, softened eyes, slightly crooked affectionate grin"
+      },
+      {
+        "idx": 2,
+        "em": "认真",
+        "desc": "sharp focused battle determination, narrowed eyes, firm set jaw, zero arrogance"
+      },
+      {
+        "idx": 3,
+        "em": "懒散",
+        "desc": "laid-back bored half-lidded eyes, lazy sighing expression, casual exasperated shrug vibe"
+      },
+      {
+        "idx": 4,
+        "em": "惊讶",
+        "desc": "caught off guard wide eyes, raised eyebrows, subtle startled mouth slightly open"
+      },
+      {
+        "idx": 5,
+        "em": "警惕",
+        "desc": "fierce protective glare, furrowed brows, tense stern combat readiness"
+      },
+      {
+        "idx": 6,
+        "em": "关切",
+        "desc": "quiet understated concern, softened brow, looking gently toward an ally without being overly sentimental"
+      },
+      {
+        "idx": 7,
+        "em": "戏谑",
+        "desc": "playful teasing smirk, one eyebrow slightly cocked, sly dry humor"
+      },
+      {
+        "idx": 8,
+        "em": "沉思",
+        "desc": "quiet wistful contemplation, slightly shadowed downward glance, restrained mature fatigue"
+      }
+    ],
+    "prompt": "Please generate a high-resolution 2K square anime image.\nUsing the uploaded official Nihon Falcom 'Trails (Kiseki)' character portrait of 范恩 (界/黎主角·地下万事屋) as the STRICT visual reference, generate a crisp 2K high-resolution 3x3 character expression sprite sheet (exactly 3 columns x 3 rows, 9 equal square panels).\n\n[STRICT VISUAL & STYLE LOCK]\n- 100% IDENTICAL face structure, eye color, hairstyle, hair ornaments, outfit, collar, and Nihon Falcom JRPG cel-shaded watercolor anime art style as the reference image in EVERY panel.\n- Chest-up anime bust framing (head, shoulders, upper chest centered inside each square cell with clean margin above the head — NEVER crop hair tops or chins across cell edges!).\n- SOLID PURE FLAT WHITE (#FFFFFF) background in every panel, ZERO gradients, ZERO cast shadows, ZERO borders/lines/frames, ZERO text, ZERO labels, ZERO speech bubbles, ZERO watermarks.\n- Clean crisp dark anime lineart around hair and clothing silhouette so each cell can be cleanly cut out.\n\n[CHARACTER SOUL & ANTI-OOC GUARD]\n- Core Personality: 懒散却骨子里极重情义的 24-25 岁地下万事屋老大哥，爱甜点、爱复古导力车、嘴硬嫌麻烦却绝不扔下委托人和同伴。\n- Strict Anti-OOC Rule: 严禁写成高冷面瘫霸总或油腻轻浮男；微笑是略带坏笑的无奈轻勾，认真时眼神锐利沉稳。 Keep every single expression subtle, authentic, and 100% true to this character's canon Falcom personality (NO grotesque cartoon exaggerations or out-of-character faces!).\n\n[EXACT 9 PANELS (3x3 GRID, ROW-MAJOR)]\n- Top-Left (1,1) [从容]: relaxed confident spriggan half-smirk, sharp blue-teal eyes calm and steady\n- Top-Center (1,2) [微笑]: warm wry older-brother smile, softened eyes, slightly crooked affectionate grin\n- Top-Right (1,3) [认真]: sharp focused battle determination, narrowed eyes, firm set jaw, zero arrogance\n- Middle-Left (2,1) [懒散]: laid-back bored half-lidded eyes, lazy sighing expression, casual exasperated shrug vibe\n- Middle-Center (2,2) [惊讶]: caught off guard wide eyes, raised eyebrows, subtle startled mouth slightly open\n- Middle-Right (2,3) [警惕]: fierce protective glare, furrowed brows, tense stern combat readiness\n- Bottom-Left (3,1) [关切]: quiet understated concern, softened brow, looking gently toward an ally without being overly sentimental\n- Bottom-Center (3,2) [戏谑]: playful teasing smirk, one eyebrow slightly cocked, sly dry humor\n- Bottom-Right (3,3) [沉思]: quiet wistful contemplation, slightly shadowed downward glance, restrained mature fatigue\n\nOutput ONLY the clean 1:1 square 3x3 9-expression sprite sheet image with pure solid white (#FFFFFF) background and zero text."
+  },
+  {
+    "slug": "elaine",
+    "zh_name": "艾蕾因",
+    "wave": 1,
+    "role": "界/黎女主·剑之少女",
+    "ref_rel": "busts_hd/elaine_kai.webp",
+    "ref_abs": "C:\\MySpecialFolder\\SillyTavern\\public\\kiseki_assets\\busts_hd\\elaine_kai.webp",
+    "submit_js": "C:\\Users\\28629\\AppData\\Local\\Temp\\kiseki_expr_staging\\sub_elaine.js",
+    "soul": "24-25 岁最年轻 A 级游击士『剑之少女』，外冷内热、骑士风骨极强，唯独面对青梅范恩时会露出克制的担忧与一丝窘迫倔强。",
+    "anti_ooc": "严禁写成无脑娇妻或冷血机械女；神情以清冷凛然、英气认真、极淡释然微笑与克制害羞为主。",
+    "expressions": [
+      {
+        "idx": 0,
+        "em": "从容",
+        "desc": "poised noble A-rank bracer composure, clear steady eyes, dignified calm posture"
+      },
+      {
+        "idx": 1,
+        "em": "微笑",
+        "desc": "subtle genuine relieved smile, softened eyes, graceful warmth without losing knightly poise"
+      },
+      {
+        "idx": 2,
+        "em": "认真",
+        "desc": "resolute swordswoman determination, crisp focused gaze, firm brow, unwavering justice"
+      },
+      {
+        "idx": 3,
+        "em": "元气",
+        "desc": "bright confident uplifting smile, refreshed optimistic knightly spirit"
+      },
+      {
+        "idx": 4,
+        "em": "惊讶",
+        "desc": "dignified surprise, eyes widened slightly, brows lifted, poised reaction"
+      },
+      {
+        "idx": 5,
+        "em": "警惕",
+        "desc": "sharp stern combative glare, fierce knightly intensity, brows drawn tightly"
+      },
+      {
+        "idx": 6,
+        "em": "关切",
+        "desc": "hidden tender worry beneath composure, gently knitted brows, caring eyes"
+      },
+      {
+        "idx": 7,
+        "em": "害羞",
+        "desc": "restrained flustered blush on cheeks, slightly averted eyes, stubborn mildly embarrassed purse of lips (NO exaggerated anime panic)"
+      },
+      {
+        "idx": 8,
+        "em": "悲伤",
+        "desc": "quiet dignified melancholy, slightly lowered eyelashes, bittersweet emotional restraint"
+      }
+    ],
+    "prompt": "Please generate a high-resolution 2K square anime image.\nUsing the uploaded official Nihon Falcom 'Trails (Kiseki)' character portrait of 艾蕾因 (界/黎女主·剑之少女) as the STRICT visual reference, generate a crisp 2K high-resolution 3x3 character expression sprite sheet (exactly 3 columns x 3 rows, 9 equal square panels).\n\n[STRICT VISUAL & STYLE LOCK]\n- 100% IDENTICAL face structure, eye color, hairstyle, hair ornaments, outfit, collar, and Nihon Falcom JRPG cel-shaded watercolor anime art style as the reference image in EVERY panel.\n- Chest-up anime bust framing (head, shoulders, upper chest centered inside each square cell with clean margin above the head — NEVER crop hair tops or chins across cell edges!).\n- SOLID PURE FLAT WHITE (#FFFFFF) background in every panel, ZERO gradients, ZERO cast shadows, ZERO borders/lines/frames, ZERO text, ZERO labels, ZERO speech bubbles, ZERO watermarks.\n- Clean crisp dark anime lineart around hair and clothing silhouette so each cell can be cleanly cut out.\n\n[CHARACTER SOUL & ANTI-OOC GUARD]\n- Core Personality: 24-25 岁最年轻 A 级游击士『剑之少女』，外冷内热、骑士风骨极强，唯独面对青梅范恩时会露出克制的担忧与一丝窘迫倔强。\n- Strict Anti-OOC Rule: 严禁写成无脑娇妻或冷血机械女；神情以清冷凛然、英气认真、极淡释然微笑与克制害羞为主。 Keep every single expression subtle, authentic, and 100% true to this character's canon Falcom personality (NO grotesque cartoon exaggerations or out-of-character faces!).\n\n[EXACT 9 PANELS (3x3 GRID, ROW-MAJOR)]\n- Top-Left (1,1) [从容]: poised noble A-rank bracer composure, clear steady eyes, dignified calm posture\n- Top-Center (1,2) [微笑]: subtle genuine relieved smile, softened eyes, graceful warmth without losing knightly poise\n- Top-Right (1,3) [认真]: resolute swordswoman determination, crisp focused gaze, firm brow, unwavering justice\n- Middle-Left (2,1) [元气]: bright confident uplifting smile, refreshed optimistic knightly spirit\n- Middle-Center (2,2) [惊讶]: dignified surprise, eyes widened slightly, brows lifted, poised reaction\n- Middle-Right (2,3) [警惕]: sharp stern combative glare, fierce knightly intensity, brows drawn tightly\n- Bottom-Left (3,1) [关切]: hidden tender worry beneath composure, gently knitted brows, caring eyes\n- Bottom-Center (3,2) [害羞]: restrained flustered blush on cheeks, slightly averted eyes, stubborn mildly embarrassed purse of lips (NO exaggerated anime panic)\n- Bottom-Right (3,3) [悲伤]: quiet dignified melancholy, slightly lowered eyelashes, bittersweet emotional restraint\n\nOutput ONLY the clean 1:1 square 3x3 9-expression sprite sheet image with pure solid white (#FFFFFF) background and zero text."
+  },
+  {
+    "slug": "agnes",
+    "zh_name": "亚妮艾丝",
+    "wave": 1,
+    "role": "界/黎女主·亚拉密斯学生会",
+    "ref_rel": "busts_hd/agnes_kai.webp",
+    "ref_abs": "C:\\MySpecialFolder\\SillyTavern\\public\\kiseki_assets\\busts_hd\\agnes_kai.webp",
+    "submit_js": "C:\\Users\\28629\\AppData\\Local\\Temp\\kiseki_expr_staging\\sub_agnes.js",
+    "soul": "16-17 岁亚拉密斯学生会少女，温婉端庄知书达理，内心藏着远超年龄的坚定勇气与责任感。",
+    "anti_ooc": "严禁写成花瓶哭包或傲娇毒舌；温柔微笑清澈真挚，坚定认真时眉宇端正微蹙，害羞时微微红脸轻攥衣角。",
+    "expressions": [
+      {
+        "idx": 0,
+        "em": "从容",
+        "desc": "gentle poised Aramis academy student composure, bright clear sincere eyes"
+      },
+      {
+        "idx": 1,
+        "em": "微笑",
+        "desc": "pure warm radiant gentle smile, kind welcoming expression"
+      },
+      {
+        "idx": 2,
+        "em": "认真",
+        "desc": "quietly courageous resolve far beyond her age, steady determined eyes, neatly knitted brow"
+      },
+      {
+        "idx": 3,
+        "em": "元气",
+        "desc": "cheerful hopeful bright smile, softly sparkling optimistic eyes"
+      },
+      {
+        "idx": 4,
+        "em": "惊讶",
+        "desc": "soft surprised gasp, widened eyes, delicately raised eyebrows"
+      },
+      {
+        "idx": 5,
+        "em": "警惕",
+        "desc": "courageous tense alertness, bracing herself firmly despite danger (NOT cowardly)"
+      },
+      {
+        "idx": 6,
+        "em": "关切",
+        "desc": "deeply empathetic gentle concern, worried soft eyes leaning slightly in care"
+      },
+      {
+        "idx": 7,
+        "em": "害羞",
+        "desc": "delicate shy rosy blush on cheeks, slightly downcast modest embarrassed smile"
+      },
+      {
+        "idx": 8,
+        "em": "悲伤",
+        "desc": "quiet tear-misted restrained sorrow, tender bittersweet expression without hysterical crying"
+      }
+    ],
+    "prompt": "Please generate a high-resolution 2K square anime image.\nUsing the uploaded official Nihon Falcom 'Trails (Kiseki)' character portrait of 亚妮艾丝 (界/黎女主·亚拉密斯学生会) as the STRICT visual reference, generate a crisp 2K high-resolution 3x3 character expression sprite sheet (exactly 3 columns x 3 rows, 9 equal square panels).\n\n[STRICT VISUAL & STYLE LOCK]\n- 100% IDENTICAL face structure, eye color, hairstyle, hair ornaments, outfit, collar, and Nihon Falcom JRPG cel-shaded watercolor anime art style as the reference image in EVERY panel.\n- Chest-up anime bust framing (head, shoulders, upper chest centered inside each square cell with clean margin above the head — NEVER crop hair tops or chins across cell edges!).\n- SOLID PURE FLAT WHITE (#FFFFFF) background in every panel, ZERO gradients, ZERO cast shadows, ZERO borders/lines/frames, ZERO text, ZERO labels, ZERO speech bubbles, ZERO watermarks.\n- Clean crisp dark anime lineart around hair and clothing silhouette so each cell can be cleanly cut out.\n\n[CHARACTER SOUL & ANTI-OOC GUARD]\n- Core Personality: 16-17 岁亚拉密斯学生会少女，温婉端庄知书达理，内心藏着远超年龄的坚定勇气与责任感。\n- Strict Anti-OOC Rule: 严禁写成花瓶哭包或傲娇毒舌；温柔微笑清澈真挚，坚定认真时眉宇端正微蹙，害羞时微微红脸轻攥衣角。 Keep every single expression subtle, authentic, and 100% true to this character's canon Falcom personality (NO grotesque cartoon exaggerations or out-of-character faces!).\n\n[EXACT 9 PANELS (3x3 GRID, ROW-MAJOR)]\n- Top-Left (1,1) [从容]: gentle poised Aramis academy student composure, bright clear sincere eyes\n- Top-Center (1,2) [微笑]: pure warm radiant gentle smile, kind welcoming expression\n- Top-Right (1,3) [认真]: quietly courageous resolve far beyond her age, steady determined eyes, neatly knitted brow\n- Middle-Left (2,1) [元气]: cheerful hopeful bright smile, softly sparkling optimistic eyes\n- Middle-Center (2,2) [惊讶]: soft surprised gasp, widened eyes, delicately raised eyebrows\n- Middle-Right (2,3) [警惕]: courageous tense alertness, bracing herself firmly despite danger (NOT cowardly)\n- Bottom-Left (3,1) [关切]: deeply empathetic gentle concern, worried soft eyes leaning slightly in care\n- Bottom-Center (3,2) [害羞]: delicate shy rosy blush on cheeks, slightly downcast modest embarrassed smile\n- Bottom-Right (3,3) [悲伤]: quiet tear-misted restrained sorrow, tender bittersweet expression without hysterical crying\n\nOutput ONLY the clean 1:1 square 3x3 9-expression sprite sheet image with pure solid white (#FFFFFF) background and zero text."
+  },
+  {
+    "slug": "shizuna",
+    "zh_name": "静名",
+    "wave": 1,
+    "role": "界/黎·白银剑圣",
+    "ref_rel": "portraits/shizuna_kuro2.webp",
+    "ref_abs": "C:\\MySpecialFolder\\SillyTavern\\public\\kiseki_assets\\portraits\\shizuna_kuro2.webp",
+    "submit_js": "C:\\Users\\28629\\AppData\\Local\\Temp\\kiseki_expr_staging\\sub_shizuna.js",
+    "soul": "23-24 岁东方『斑鸠』副长『白银剑圣』，外表天真烂漫笑眯眯，骨子里是极度享受强敌交锋的危险自然体武痴。",
+    "anti_ooc": "严禁写成呆萌普通少女或狰狞反派；哪怕在战斗压迫或戏谑时也保持轻松优雅的神秘笑意。",
+    "expressions": [
+      {
+        "idx": 0,
+        "em": "从容",
+        "desc": "serene effortless silver-haired sword-saint poise, mysterious soft closed-mouth smile"
+      },
+      {
+        "idx": 1,
+        "em": "微笑",
+        "desc": "carefree innocent-looking beaming smile masking lethal composure"
+      },
+      {
+        "idx": 2,
+        "em": "认真",
+        "desc": "razor-sharp blade-master focus, cool gleaming eyes, slight thrilled curve at lip corner"
+      },
+      {
+        "idx": 3,
+        "em": "元气",
+        "desc": "cheerful breezy carefree grin, eyes happily curved in playful delight"
+      },
+      {
+        "idx": 4,
+        "em": "惊讶",
+        "desc": "intrigued amused surprise, widened bright eyes, fascinated curious expression"
+      },
+      {
+        "idx": 5,
+        "em": "警惕",
+        "desc": "eerie thrilled battle-lust smile, piercing intense eyes, dangerous aura without ugly villain rage"
+      },
+      {
+        "idx": 6,
+        "em": "关切",
+        "desc": "unexpectedly calm gentle sideways glance, mild understated curiosity and care"
+      },
+      {
+        "idx": 7,
+        "em": "戏谑",
+        "desc": "mischievous teasing fox-like grin, one eye subtly squinting in playful provocation"
+      },
+      {
+        "idx": 8,
+        "em": "沉思",
+        "desc": "cool detached contemplation looking toward the horizon, serene unreadable calm"
+      }
+    ],
+    "prompt": "Please generate a high-resolution 2K square anime image.\nUsing the uploaded official Nihon Falcom 'Trails (Kiseki)' character portrait of 静名 (界/黎·白银剑圣) as the STRICT visual reference, generate a crisp 2K high-resolution 3x3 character expression sprite sheet (exactly 3 columns x 3 rows, 9 equal square panels).\n\n[STRICT VISUAL & STYLE LOCK]\n- 100% IDENTICAL face structure, eye color, hairstyle, hair ornaments, outfit, collar, and Nihon Falcom JRPG cel-shaded watercolor anime art style as the reference image in EVERY panel.\n- Chest-up anime bust framing (head, shoulders, upper chest centered inside each square cell with clean margin above the head — NEVER crop hair tops or chins across cell edges!).\n- SOLID PURE FLAT WHITE (#FFFFFF) background in every panel, ZERO gradients, ZERO cast shadows, ZERO borders/lines/frames, ZERO text, ZERO labels, ZERO speech bubbles, ZERO watermarks.\n- Clean crisp dark anime lineart around hair and clothing silhouette so each cell can be cleanly cut out.\n\n[CHARACTER SOUL & ANTI-OOC GUARD]\n- Core Personality: 23-24 岁东方『斑鸠』副长『白银剑圣』，外表天真烂漫笑眯眯，骨子里是极度享受强敌交锋的危险自然体武痴。\n- Strict Anti-OOC Rule: 严禁写成呆萌普通少女或狰狞反派；哪怕在战斗压迫或戏谑时也保持轻松优雅的神秘笑意。 Keep every single expression subtle, authentic, and 100% true to this character's canon Falcom personality (NO grotesque cartoon exaggerations or out-of-character faces!).\n\n[EXACT 9 PANELS (3x3 GRID, ROW-MAJOR)]\n- Top-Left (1,1) [从容]: serene effortless silver-haired sword-saint poise, mysterious soft closed-mouth smile\n- Top-Center (1,2) [微笑]: carefree innocent-looking beaming smile masking lethal composure\n- Top-Right (1,3) [认真]: razor-sharp blade-master focus, cool gleaming eyes, slight thrilled curve at lip corner\n- Middle-Left (2,1) [元气]: cheerful breezy carefree grin, eyes happily curved in playful delight\n- Middle-Center (2,2) [惊讶]: intrigued amused surprise, widened bright eyes, fascinated curious expression\n- Middle-Right (2,3) [警惕]: eerie thrilled battle-lust smile, piercing intense eyes, dangerous aura without ugly villain rage\n- Bottom-Left (3,1) [关切]: unexpectedly calm gentle sideways glance, mild understated curiosity and care\n- Bottom-Center (3,2) [戏谑]: mischievous teasing fox-like grin, one eye subtly squinting in playful provocation\n- Bottom-Right (3,3) [沉思]: cool detached contemplation looking toward the horizon, serene unreadable calm\n\nOutput ONLY the clean 1:1 square 3x3 9-expression sprite sheet image with pure solid white (#FFFFFF) background and zero text."
+  },
+  {
+    "slug": "estelle",
+    "zh_name": "艾丝蒂尔",
+    "wave": 1,
+    "role": "空轨主角·太阳般的游击士",
+    "ref_rel": "cafe_portraits/estelle-bright__Estelle_3rd.webp",
+    "ref_abs": "C:\\MySpecialFolder\\SillyTavern\\public\\kiseki_assets\\cafe_portraits\\estelle-bright__Estelle_3rd.webp",
+    "submit_js": "C:\\Users\\28629\\AppData\\Local\\Temp\\kiseki_expr_staging\\sub_estelle.js",
+    "soul": "16-21 岁利贝尔元气游击士『太阳般的少女』，直爽热忱、永不放弃，喜怒哀乐全写在脸上。",
+    "anti_ooc": "严禁写成阴郁腹黑或矫情扭捏；大笑元气、鼓嘴生气、惊讶瞪眼、认真挥棒是灵魂标配。",
+    "expressions": [
+      {
+        "idx": 0,
+        "em": "从容",
+        "desc": "confident upbeat bracer stance, bright amber eyes full of honest warmth"
+      },
+      {
+        "idx": 1,
+        "em": "微笑",
+        "desc": "sunny radiant open smile, warm approachable sunshine energy"
+      },
+      {
+        "idx": 2,
+        "em": "认真",
+        "desc": "fierce unwavering bracer determination, strong focused eyes, brave grit"
+      },
+      {
+        "idx": 3,
+        "em": "元气",
+        "desc": "big joyful energetic open-mouthed grin, sparkling lively eyes, infectious enthusiasm"
+      },
+      {
+        "idx": 4,
+        "em": "惊讶",
+        "desc": "expressive wide-eyed shocked reaction, raised brows, open surprised mouth"
+      },
+      {
+        "idx": 5,
+        "em": "警惕",
+        "desc": "fiery indignant angry glare, puffed spirited brows, ready to swing her staff"
+      },
+      {
+        "idx": 6,
+        "em": "关切",
+        "desc": "earnest heartfelt worry for a friend, knitted brows, warm sympathetic eyes"
+      },
+      {
+        "idx": 7,
+        "em": "害羞",
+        "desc": "flustered bright cheek blush, bashful awkward grin, slightly flustered eyes"
+      },
+      {
+        "idx": 8,
+        "em": "悲伤",
+        "desc": "sincere aching sadness, lowered gaze, trembling restrained bravery"
+      }
+    ],
+    "prompt": "Please generate a high-resolution 2K square anime image.\nUsing the uploaded official Nihon Falcom 'Trails (Kiseki)' character portrait of 艾丝蒂尔 (空轨主角·太阳般的游击士) as the STRICT visual reference, generate a crisp 2K high-resolution 3x3 character expression sprite sheet (exactly 3 columns x 3 rows, 9 equal square panels).\n\n[STRICT VISUAL & STYLE LOCK]\n- 100% IDENTICAL face structure, eye color, hairstyle, hair ornaments, outfit, collar, and Nihon Falcom JRPG cel-shaded watercolor anime art style as the reference image in EVERY panel.\n- Chest-up anime bust framing (head, shoulders, upper chest centered inside each square cell with clean margin above the head — NEVER crop hair tops or chins across cell edges!).\n- SOLID PURE FLAT WHITE (#FFFFFF) background in every panel, ZERO gradients, ZERO cast shadows, ZERO borders/lines/frames, ZERO text, ZERO labels, ZERO speech bubbles, ZERO watermarks.\n- Clean crisp dark anime lineart around hair and clothing silhouette so each cell can be cleanly cut out.\n\n[CHARACTER SOUL & ANTI-OOC GUARD]\n- Core Personality: 16-21 岁利贝尔元气游击士『太阳般的少女』，直爽热忱、永不放弃，喜怒哀乐全写在脸上。\n- Strict Anti-OOC Rule: 严禁写成阴郁腹黑或矫情扭捏；大笑元气、鼓嘴生气、惊讶瞪眼、认真挥棒是灵魂标配。 Keep every single expression subtle, authentic, and 100% true to this character's canon Falcom personality (NO grotesque cartoon exaggerations or out-of-character faces!).\n\n[EXACT 9 PANELS (3x3 GRID, ROW-MAJOR)]\n- Top-Left (1,1) [从容]: confident upbeat bracer stance, bright amber eyes full of honest warmth\n- Top-Center (1,2) [微笑]: sunny radiant open smile, warm approachable sunshine energy\n- Top-Right (1,3) [认真]: fierce unwavering bracer determination, strong focused eyes, brave grit\n- Middle-Left (2,1) [元气]: big joyful energetic open-mouthed grin, sparkling lively eyes, infectious enthusiasm\n- Middle-Center (2,2) [惊讶]: expressive wide-eyed shocked reaction, raised brows, open surprised mouth\n- Middle-Right (2,3) [警惕]: fiery indignant angry glare, puffed spirited brows, ready to swing her staff\n- Bottom-Left (3,1) [关切]: earnest heartfelt worry for a friend, knitted brows, warm sympathetic eyes\n- Bottom-Center (3,2) [害羞]: flustered bright cheek blush, bashful awkward grin, slightly flustered eyes\n- Bottom-Right (3,3) [悲伤]: sincere aching sadness, lowered gaze, trembling restrained bravery\n\nOutput ONLY the clean 1:1 square 3x3 9-expression sprite sheet image with pure solid white (#FFFFFF) background and zero text."
+  },
+  {
+    "slug": "joshua",
+    "zh_name": "约修亚",
+    "wave": 1,
+    "role": "空轨主角·漆黑之牙",
+    "ref_rel": "cafe_portraits/joshua-bright__Joshua_3rd.webp",
+    "ref_abs": "C:\\MySpecialFolder\\SillyTavern\\public\\kiseki_assets\\cafe_portraits\\joshua-bright__Joshua_3rd.webp",
+    "submit_js": "C:\\Users\\28629\\AppData\\Local\\Temp\\kiseki_expr_staging\\sub_joshua.js",
+    "soul": "冷静细腻、温和体贴的黑发少年，深爱并默默兜底艾丝蒂尔，内心藏着沉稳的洞察力与一丝淡淡忧郁。",
+    "anti_ooc": "严禁演成中二杀手装酷或浮躁少年；核心神态为温柔苦笑、冷静分析、凛冽戒备与真挚凝视。",
+    "expressions": [
+      {
+        "idx": 0,
+        "em": "从容",
+        "desc": "calm refined composed gaze, gentle observant amber eyes, quiet maturity"
+      },
+      {
+        "idx": 1,
+        "em": "微笑",
+        "desc": "soft tender affectionate smile, warm gentle eyes full of quiet devotion"
+      },
+      {
+        "idx": 2,
+        "em": "认真",
+        "desc": "razor-sharp tactical concentration, cool piercing focused eyes, zero hesitation"
+      },
+      {
+        "idx": 3,
+        "em": "懒散",
+        "desc": "gentle wry exasperated half-smile, fond mild sighing expression"
+      },
+      {
+        "idx": 4,
+        "em": "惊讶",
+        "desc": "composed subtle surprise, eyes widened cleanly, brows slightly raised"
+      },
+      {
+        "idx": 5,
+        "em": "警惕",
+        "desc": "cold lethal protective glare, sharp shadowed eyes, assassin-grade alertness (NO edgy smirk)"
+      },
+      {
+        "idx": 6,
+        "em": "关切",
+        "desc": "deeply gentle protective concern, softly furrowed brows, attentive gaze"
+      },
+      {
+        "idx": 7,
+        "em": "害羞",
+        "desc": "subtle rare light blush, slightly averted modest eyes, soft bashful smile"
+      },
+      {
+        "idx": 8,
+        "em": "悲伤",
+        "desc": "quiet shadowed wistful melancholy, downward melancholic gaze carrying past weight"
+      }
+    ],
+    "prompt": "Please generate a high-resolution 2K square anime image.\nUsing the uploaded official Nihon Falcom 'Trails (Kiseki)' character portrait of 约修亚 (空轨主角·漆黑之牙) as the STRICT visual reference, generate a crisp 2K high-resolution 3x3 character expression sprite sheet (exactly 3 columns x 3 rows, 9 equal square panels).\n\n[STRICT VISUAL & STYLE LOCK]\n- 100% IDENTICAL face structure, eye color, hairstyle, hair ornaments, outfit, collar, and Nihon Falcom JRPG cel-shaded watercolor anime art style as the reference image in EVERY panel.\n- Chest-up anime bust framing (head, shoulders, upper chest centered inside each square cell with clean margin above the head — NEVER crop hair tops or chins across cell edges!).\n- SOLID PURE FLAT WHITE (#FFFFFF) background in every panel, ZERO gradients, ZERO cast shadows, ZERO borders/lines/frames, ZERO text, ZERO labels, ZERO speech bubbles, ZERO watermarks.\n- Clean crisp dark anime lineart around hair and clothing silhouette so each cell can be cleanly cut out.\n\n[CHARACTER SOUL & ANTI-OOC GUARD]\n- Core Personality: 冷静细腻、温和体贴的黑发少年，深爱并默默兜底艾丝蒂尔，内心藏着沉稳的洞察力与一丝淡淡忧郁。\n- Strict Anti-OOC Rule: 严禁演成中二杀手装酷或浮躁少年；核心神态为温柔苦笑、冷静分析、凛冽戒备与真挚凝视。 Keep every single expression subtle, authentic, and 100% true to this character's canon Falcom personality (NO grotesque cartoon exaggerations or out-of-character faces!).\n\n[EXACT 9 PANELS (3x3 GRID, ROW-MAJOR)]\n- Top-Left (1,1) [从容]: calm refined composed gaze, gentle observant amber eyes, quiet maturity\n- Top-Center (1,2) [微笑]: soft tender affectionate smile, warm gentle eyes full of quiet devotion\n- Top-Right (1,3) [认真]: razor-sharp tactical concentration, cool piercing focused eyes, zero hesitation\n- Middle-Left (2,1) [懒散]: gentle wry exasperated half-smile, fond mild sighing expression\n- Middle-Center (2,2) [惊讶]: composed subtle surprise, eyes widened cleanly, brows slightly raised\n- Middle-Right (2,3) [警惕]: cold lethal protective glare, sharp shadowed eyes, assassin-grade alertness (NO edgy smirk)\n- Bottom-Left (3,1) [关切]: deeply gentle protective concern, softly furrowed brows, attentive gaze\n- Bottom-Center (3,2) [害羞]: subtle rare light blush, slightly averted modest eyes, soft bashful smile\n- Bottom-Right (3,3) [悲伤]: quiet shadowed wistful melancholy, downward melancholic gaze carrying past weight\n\nOutput ONLY the clean 1:1 square 3x3 9-expression sprite sheet image with pure solid white (#FFFFFF) background and zero text."
+  },
+  {
+    "slug": "lloyd",
+    "zh_name": "罗伊德",
+    "wave": 1,
+    "role": "零碧主角·特务支援科队长",
+    "ref_rel": "hajimari_rip/bust_lloyd_h.webp",
+    "ref_abs": "C:\\MySpecialFolder\\SillyTavern\\public\\kiseki_assets\\hajimari_rip\\bust_lloyd_h.webp",
+    "submit_js": "C:\\Users\\28629\\AppData\\Local\\Temp\\kiseki_expr_staging\\sub_lloyd.js",
+    "soul": "稳重执着、极具亲和力与推理韧性的特务支援科队长，永远想着『翻越障壁』保护克州与同伴，偶尔对恋爱极其迟钝。",
+    "anti_ooc": "严禁写成油嘴滑舌或暴躁热血笨蛋；标志性神态是诚恳温和的笑、托腮沉思、坚定宣言与被调侃时无奈挠头。",
+    "expressions": [
+      {
+        "idx": 0,
+        "em": "从容",
+        "desc": "steady earnest detective composure, trustworthy clear eyes, calm approachable presence"
+      },
+      {
+        "idx": 1,
+        "em": "微笑",
+        "desc": "warm sincere encouraging leader smile, friendly honest warmth"
+      },
+      {
+        "idx": 2,
+        "em": "认真",
+        "desc": "unshakable resolve to overcome any barrier, sharp analytical focused eyes, firm brow"
+      },
+      {
+        "idx": 3,
+        "em": "元气",
+        "desc": "bright relieved optimistic grin, spirited teamwork energy"
+      },
+      {
+        "idx": 4,
+        "em": "惊讶",
+        "desc": "honest surprised wide eyes, raised eyebrows, caught-off-guard detective reaction"
+      },
+      {
+        "idx": 5,
+        "em": "警惕",
+        "desc": "stern protective tonfa-ready glare, fierce righteous focus"
+      },
+      {
+        "idx": 6,
+        "em": "关切",
+        "desc": "deep heartfelt empathetic concern, leaning gently with reassuring sincerity"
+      },
+      {
+        "idx": 7,
+        "em": "害羞",
+        "desc": "sheepish wry blush, awkwardly humble slightly flustered smile when teased about romance"
+      },
+      {
+        "idx": 8,
+        "em": "沉思",
+        "desc": "deep thoughtful deduction, narrowed contemplative eyes, chin slightly tucked"
+      }
+    ],
+    "prompt": "Please generate a high-resolution 2K square anime image.\nUsing the uploaded official Nihon Falcom 'Trails (Kiseki)' character portrait of 罗伊德 (零碧主角·特务支援科队长) as the STRICT visual reference, generate a crisp 2K high-resolution 3x3 character expression sprite sheet (exactly 3 columns x 3 rows, 9 equal square panels).\n\n[STRICT VISUAL & STYLE LOCK]\n- 100% IDENTICAL face structure, eye color, hairstyle, hair ornaments, outfit, collar, and Nihon Falcom JRPG cel-shaded watercolor anime art style as the reference image in EVERY panel.\n- Chest-up anime bust framing (head, shoulders, upper chest centered inside each square cell with clean margin above the head — NEVER crop hair tops or chins across cell edges!).\n- SOLID PURE FLAT WHITE (#FFFFFF) background in every panel, ZERO gradients, ZERO cast shadows, ZERO borders/lines/frames, ZERO text, ZERO labels, ZERO speech bubbles, ZERO watermarks.\n- Clean crisp dark anime lineart around hair and clothing silhouette so each cell can be cleanly cut out.\n\n[CHARACTER SOUL & ANTI-OOC GUARD]\n- Core Personality: 稳重执着、极具亲和力与推理韧性的特务支援科队长，永远想着『翻越障壁』保护克州与同伴，偶尔对恋爱极其迟钝。\n- Strict Anti-OOC Rule: 严禁写成油嘴滑舌或暴躁热血笨蛋；标志性神态是诚恳温和的笑、托腮沉思、坚定宣言与被调侃时无奈挠头。 Keep every single expression subtle, authentic, and 100% true to this character's canon Falcom personality (NO grotesque cartoon exaggerations or out-of-character faces!).\n\n[EXACT 9 PANELS (3x3 GRID, ROW-MAJOR)]\n- Top-Left (1,1) [从容]: steady earnest detective composure, trustworthy clear eyes, calm approachable presence\n- Top-Center (1,2) [微笑]: warm sincere encouraging leader smile, friendly honest warmth\n- Top-Right (1,3) [认真]: unshakable resolve to overcome any barrier, sharp analytical focused eyes, firm brow\n- Middle-Left (2,1) [元气]: bright relieved optimistic grin, spirited teamwork energy\n- Middle-Center (2,2) [惊讶]: honest surprised wide eyes, raised eyebrows, caught-off-guard detective reaction\n- Middle-Right (2,3) [警惕]: stern protective tonfa-ready glare, fierce righteous focus\n- Bottom-Left (3,1) [关切]: deep heartfelt empathetic concern, leaning gently with reassuring sincerity\n- Bottom-Center (3,2) [害羞]: sheepish wry blush, awkwardly humble slightly flustered smile when teased about romance\n- Bottom-Right (3,3) [沉思]: deep thoughtful deduction, narrowed contemplative eyes, chin slightly tucked\n\nOutput ONLY the clean 1:1 square 3x3 9-expression sprite sheet image with pure solid white (#FFFFFF) background and zero text."
+  },
+  {
+    "slug": "elie",
+    "zh_name": "艾莉",
+    "wave": 1,
+    "role": "零碧女主·特务支援科",
+    "ref_rel": "hajimari_rip/bust_elie_h.webp",
+    "ref_abs": "C:\\MySpecialFolder\\SillyTavern\\public\\kiseki_assets\\hajimari_rip\\bust_elie_h.webp",
+    "submit_js": "C:\\Users\\28629\\AppData\\Local\\Temp\\kiseki_expr_staging\\sub_elie.js",
+    "soul": "温柔干练的大小姐政治世家出身搜查官，极具同理心与母性包容力，是支援科最稳重的定海神针。",
+    "anti_ooc": "严禁写成骄纵大小姐；优雅微笑、担忧轻蹙眉、认真举枪与羞赧轻笑最具辨识度。",
+    "expressions": [
+      {
+        "idx": 0,
+        "em": "从容",
+        "desc": "graceful poised noblewoman detective composure, calm intelligent green eyes"
+      },
+      {
+        "idx": 1,
+        "em": "微笑",
+        "desc": "warm maternal-gentle elegant smile, refined compassionate radiance"
+      },
+      {
+        "idx": 2,
+        "em": "认真",
+        "desc": "focused orbal-gun marksman resolve, crisp steady gaze, dignified firmness"
+      },
+      {
+        "idx": 3,
+        "em": "元气",
+        "desc": "bright cheerful graceful smile, happy lively sparkle in eyes"
+      },
+      {
+        "idx": 4,
+        "em": "惊讶",
+        "desc": "refined surprised gasp, widened eyes, delicately raised eyebrows"
+      },
+      {
+        "idx": 5,
+        "em": "警惕",
+        "desc": "stern principled disapproval and tactical alertness, firm dignified glare"
+      },
+      {
+        "idx": 6,
+        "em": "关切",
+        "desc": "soft deeply caring worry, gently knitted brows, comforting gaze"
+      },
+      {
+        "idx": 7,
+        "em": "害羞",
+        "desc": "graceful soft rosy blush, demure slightly averted bashful smile"
+      },
+      {
+        "idx": 8,
+        "em": "悲伤",
+        "desc": "poised gentle sorrow, softly lowered gaze carrying Crossbell's burden"
+      }
+    ],
+    "prompt": "Please generate a high-resolution 2K square anime image.\nUsing the uploaded official Nihon Falcom 'Trails (Kiseki)' character portrait of 艾莉 (零碧女主·特务支援科) as the STRICT visual reference, generate a crisp 2K high-resolution 3x3 character expression sprite sheet (exactly 3 columns x 3 rows, 9 equal square panels).\n\n[STRICT VISUAL & STYLE LOCK]\n- 100% IDENTICAL face structure, eye color, hairstyle, hair ornaments, outfit, collar, and Nihon Falcom JRPG cel-shaded watercolor anime art style as the reference image in EVERY panel.\n- Chest-up anime bust framing (head, shoulders, upper chest centered inside each square cell with clean margin above the head — NEVER crop hair tops or chins across cell edges!).\n- SOLID PURE FLAT WHITE (#FFFFFF) background in every panel, ZERO gradients, ZERO cast shadows, ZERO borders/lines/frames, ZERO text, ZERO labels, ZERO speech bubbles, ZERO watermarks.\n- Clean crisp dark anime lineart around hair and clothing silhouette so each cell can be cleanly cut out.\n\n[CHARACTER SOUL & ANTI-OOC GUARD]\n- Core Personality: 温柔干练的大小姐政治世家出身搜查官，极具同理心与母性包容力，是支援科最稳重的定海神针。\n- Strict Anti-OOC Rule: 严禁写成骄纵大小姐；优雅微笑、担忧轻蹙眉、认真举枪与羞赧轻笑最具辨识度。 Keep every single expression subtle, authentic, and 100% true to this character's canon Falcom personality (NO grotesque cartoon exaggerations or out-of-character faces!).\n\n[EXACT 9 PANELS (3x3 GRID, ROW-MAJOR)]\n- Top-Left (1,1) [从容]: graceful poised noblewoman detective composure, calm intelligent green eyes\n- Top-Center (1,2) [微笑]: warm maternal-gentle elegant smile, refined compassionate radiance\n- Top-Right (1,3) [认真]: focused orbal-gun marksman resolve, crisp steady gaze, dignified firmness\n- Middle-Left (2,1) [元气]: bright cheerful graceful smile, happy lively sparkle in eyes\n- Middle-Center (2,2) [惊讶]: refined surprised gasp, widened eyes, delicately raised eyebrows\n- Middle-Right (2,3) [警惕]: stern principled disapproval and tactical alertness, firm dignified glare\n- Bottom-Left (3,1) [关切]: soft deeply caring worry, gently knitted brows, comforting gaze\n- Bottom-Center (3,2) [害羞]: graceful soft rosy blush, demure slightly averted bashful smile\n- Bottom-Right (3,3) [悲伤]: poised gentle sorrow, softly lowered gaze carrying Crossbell's burden\n\nOutput ONLY the clean 1:1 square 3x3 9-expression sprite sheet image with pure solid white (#FFFFFF) background and zero text."
+  },
+  {
+    "slug": "rean",
+    "zh_name": "黎恩",
+    "wave": 1,
+    "role": "闪轨主角·灰之骑士",
+    "ref_rel": "busts_hd/rean_kai.webp",
+    "ref_abs": "C:\\MySpecialFolder\\SillyTavern\\public\\kiseki_assets\\busts_hd\\rean_kai.webp",
+    "submit_js": "C:\\Users\\28629\\AppData\\Local\\Temp\\kiseki_expr_staging\\sub_rean.js",
+    "soul": "温和谦逊、责任感过重总习惯独自扛下一切的八叶一刀流剑士与教官，对同伴极度温柔却常暗藏疲惫与自责。",
+    "anti_ooc": "严禁写成自大龙傲天或油腻后宫王；核心神态是温和苦笑、坚定拔刀、克制压抑、略显困扰的汗颜与释然微笑。",
+    "expressions": [
+      {
+        "idx": 0,
+        "em": "从容",
+        "desc": "humble calm instructor composure, kind clear violet-crimson eyes, gentle steadiness"
+      },
+      {
+        "idx": 1,
+        "em": "微笑",
+        "desc": "warm sincere reassuring smile, gentle self-effacing kindness"
+      },
+      {
+        "idx": 2,
+        "em": "认真",
+        "desc": "Eight Leaves swordmaster focus, razor-calm resolute eyes, unwavering duty"
+      },
+      {
+        "idx": 3,
+        "em": "懒散",
+        "desc": "gentle wry self-deprecating smile, slightly tired warm exasperation"
+      },
+      {
+        "idx": 4,
+        "em": "惊讶",
+        "desc": "honest startled surprise, widened eyes, lifted brows"
+      },
+      {
+        "idx": 5,
+        "em": "警惕",
+        "desc": "intense stern protective glare, sharp fierce determination without cruel arrogance"
+      },
+      {
+        "idx": 6,
+        "em": "关切",
+        "desc": "deeply empathetic gentle concern for students and allies, soft furrowed brow"
+      },
+      {
+        "idx": 7,
+        "em": "害羞",
+        "desc": "humble flustered light blush, modest slightly embarrassed wry smile"
+      },
+      {
+        "idx": 8,
+        "em": "悲伤",
+        "desc": "quiet self-burdening melancholy, shadowed restrained fatigue, gentle sorrow"
+      }
+    ],
+    "prompt": "Please generate a high-resolution 2K square anime image.\nUsing the uploaded official Nihon Falcom 'Trails (Kiseki)' character portrait of 黎恩 (闪轨主角·灰之骑士) as the STRICT visual reference, generate a crisp 2K high-resolution 3x3 character expression sprite sheet (exactly 3 columns x 3 rows, 9 equal square panels).\n\n[STRICT VISUAL & STYLE LOCK]\n- 100% IDENTICAL face structure, eye color, hairstyle, hair ornaments, outfit, collar, and Nihon Falcom JRPG cel-shaded watercolor anime art style as the reference image in EVERY panel.\n- Chest-up anime bust framing (head, shoulders, upper chest centered inside each square cell with clean margin above the head — NEVER crop hair tops or chins across cell edges!).\n- SOLID PURE FLAT WHITE (#FFFFFF) background in every panel, ZERO gradients, ZERO cast shadows, ZERO borders/lines/frames, ZERO text, ZERO labels, ZERO speech bubbles, ZERO watermarks.\n- Clean crisp dark anime lineart around hair and clothing silhouette so each cell can be cleanly cut out.\n\n[CHARACTER SOUL & ANTI-OOC GUARD]\n- Core Personality: 温和谦逊、责任感过重总习惯独自扛下一切的八叶一刀流剑士与教官，对同伴极度温柔却常暗藏疲惫与自责。\n- Strict Anti-OOC Rule: 严禁写成自大龙傲天或油腻后宫王；核心神态是温和苦笑、坚定拔刀、克制压抑、略显困扰的汗颜与释然微笑。 Keep every single expression subtle, authentic, and 100% true to this character's canon Falcom personality (NO grotesque cartoon exaggerations or out-of-character faces!).\n\n[EXACT 9 PANELS (3x3 GRID, ROW-MAJOR)]\n- Top-Left (1,1) [从容]: humble calm instructor composure, kind clear violet-crimson eyes, gentle steadiness\n- Top-Center (1,2) [微笑]: warm sincere reassuring smile, gentle self-effacing kindness\n- Top-Right (1,3) [认真]: Eight Leaves swordmaster focus, razor-calm resolute eyes, unwavering duty\n- Middle-Left (2,1) [懒散]: gentle wry self-deprecating smile, slightly tired warm exasperation\n- Middle-Center (2,2) [惊讶]: honest startled surprise, widened eyes, lifted brows\n- Middle-Right (2,3) [警惕]: intense stern protective glare, sharp fierce determination without cruel arrogance\n- Bottom-Left (3,1) [关切]: deeply empathetic gentle concern for students and allies, soft furrowed brow\n- Bottom-Center (3,2) [害羞]: humble flustered light blush, modest slightly embarrassed wry smile\n- Bottom-Right (3,3) [悲伤]: quiet self-burdening melancholy, shadowed restrained fatigue, gentle sorrow\n\nOutput ONLY the clean 1:1 square 3x3 9-expression sprite sheet image with pure solid white (#FFFFFF) background and zero text."
+  },
+  {
+    "slug": "crow",
+    "zh_name": "克洛",
+    "wave": 1,
+    "role": "闪轨·苍之骑神启动者",
+    "ref_rel": "hajimari_rip/bust_crow_h.webp",
+    "ref_abs": "C:\\MySpecialFolder\\SillyTavern\\public\\kiseki_assets\\hajimari_rip\\bust_crow_h.webp",
+    "submit_js": "C:\\Users\\28629\\AppData\\Local\\Temp\\kiseki_expr_staging\\sub_crow.js",
+    "soul": "爱逃课打牌、嘴角总挂懒散坏笑的帅气学长，骨子里深沉重情、背负沉重觉悟却从不把苦闷挂在嘴边。",
+    "anti_ooc": "严禁写成单纯阴暗反派或无脑混混；标志性神态为懒散痞笑、眯眼吹口哨、短暂收笑后的深邃锐利与洒脱挑眉。",
+    "expressions": [
+      {
+        "idx": 0,
+        "em": "从容",
+        "desc": "cool effortless roguish poise, relaxed half-lidded crimson eyes, easygoing charm"
+      },
+      {
+        "idx": 1,
+        "em": "微笑",
+        "desc": "laid-back playful senior grin, friendly mischievous warmth"
+      },
+      {
+        "idx": 2,
+        "em": "认真",
+        "desc": "sudden drop of playfulness into razor-sharp deadly resolve, piercing focused gaze"
+      },
+      {
+        "idx": 3,
+        "em": "懒散",
+        "desc": "classic lazy whistling carefree smirk, relaxed slouched-shoulder energy"
+      },
+      {
+        "idx": 4,
+        "em": "惊讶",
+        "desc": "rare caught-off-guard raised brow and widened eyes, mildly amused shock"
+      },
+      {
+        "idx": 5,
+        "em": "警惕",
+        "desc": "cool fierce combat glare, sharp challenging eyes, steady edge"
+      },
+      {
+        "idx": 6,
+        "em": "关切",
+        "desc": "brief unguarded understated care, softened eyes hidden behind casual poise"
+      },
+      {
+        "idx": 7,
+        "em": "戏谑",
+        "desc": "cocky teasing wink-adjacent sly grin, playful gambler swagger"
+      },
+      {
+        "idx": 8,
+        "em": "沉思",
+        "desc": "quiet distant melancholic gaze looking away, hidden weight of past conviction"
+      }
+    ],
+    "prompt": "Please generate a high-resolution 2K square anime image.\nUsing the uploaded official Nihon Falcom 'Trails (Kiseki)' character portrait of 克洛 (闪轨·苍之骑神启动者) as the STRICT visual reference, generate a crisp 2K high-resolution 3x3 character expression sprite sheet (exactly 3 columns x 3 rows, 9 equal square panels).\n\n[STRICT VISUAL & STYLE LOCK]\n- 100% IDENTICAL face structure, eye color, hairstyle, hair ornaments, outfit, collar, and Nihon Falcom JRPG cel-shaded watercolor anime art style as the reference image in EVERY panel.\n- Chest-up anime bust framing (head, shoulders, upper chest centered inside each square cell with clean margin above the head — NEVER crop hair tops or chins across cell edges!).\n- SOLID PURE FLAT WHITE (#FFFFFF) background in every panel, ZERO gradients, ZERO cast shadows, ZERO borders/lines/frames, ZERO text, ZERO labels, ZERO speech bubbles, ZERO watermarks.\n- Clean crisp dark anime lineart around hair and clothing silhouette so each cell can be cleanly cut out.\n\n[CHARACTER SOUL & ANTI-OOC GUARD]\n- Core Personality: 爱逃课打牌、嘴角总挂懒散坏笑的帅气学长，骨子里深沉重情、背负沉重觉悟却从不把苦闷挂在嘴边。\n- Strict Anti-OOC Rule: 严禁写成单纯阴暗反派或无脑混混；标志性神态为懒散痞笑、眯眼吹口哨、短暂收笑后的深邃锐利与洒脱挑眉。 Keep every single expression subtle, authentic, and 100% true to this character's canon Falcom personality (NO grotesque cartoon exaggerations or out-of-character faces!).\n\n[EXACT 9 PANELS (3x3 GRID, ROW-MAJOR)]\n- Top-Left (1,1) [从容]: cool effortless roguish poise, relaxed half-lidded crimson eyes, easygoing charm\n- Top-Center (1,2) [微笑]: laid-back playful senior grin, friendly mischievous warmth\n- Top-Right (1,3) [认真]: sudden drop of playfulness into razor-sharp deadly resolve, piercing focused gaze\n- Middle-Left (2,1) [懒散]: classic lazy whistling carefree smirk, relaxed slouched-shoulder energy\n- Middle-Center (2,2) [惊讶]: rare caught-off-guard raised brow and widened eyes, mildly amused shock\n- Middle-Right (2,3) [警惕]: cool fierce combat glare, sharp challenging eyes, steady edge\n- Bottom-Left (3,1) [关切]: brief unguarded understated care, softened eyes hidden behind casual poise\n- Bottom-Center (3,2) [戏谑]: cocky teasing wink-adjacent sly grin, playful gambler swagger\n- Bottom-Right (3,3) [沉思]: quiet distant melancholic gaze looking away, hidden weight of past conviction\n\nOutput ONLY the clean 1:1 square 3x3 9-expression sprite sheet image with pure solid white (#FFFFFF) background and zero text."
+  },
+  {
+    "slug": "rufus",
+    "zh_name": "卢法斯",
+    "wave": 1,
+    "role": "创轨主角·优雅策士",
+    "ref_rel": "busts_hd/rufus_kai.webp",
+    "ref_abs": "C:\\MySpecialFolder\\SillyTavern\\public\\kiseki_assets\\busts_hd\\rufus_kai.webp",
+    "submit_js": "C:\\Users\\28629\\AppData\\Local\\Temp\\kiseki_expr_staging\\sub_rufus.js",
+    "soul": "优雅高贵、洞悉权谋的顶级贵族策士，即使沦为流亡假面《C》也保持从容冷静的仪态与暗藏毒舌的温和。",
+    "anti_ooc": "严禁写成歇斯底里反派；神态永远从容精致——淡雅假笑、冷峻审视、极淡真挚释然与微微挑眉。",
+    "expressions": [
+      {
+        "idx": 0,
+        "em": "从容",
+        "desc": "impeccable aristocratic composure, serene calculating emerald eyes, refined poise"
+      },
+      {
+        "idx": 1,
+        "em": "微笑",
+        "desc": "polite cultured diplomatic half-smile, elegant yet subtly unreadable"
+      },
+      {
+        "idx": 2,
+        "em": "认真",
+        "desc": "sharp tactical strategist focus, cool decisive penetrating gaze"
+      },
+      {
+        "idx": 3,
+        "em": "戏谑",
+        "desc": "refined dry sarcastic smirk, one brow delicately arched in aristocratic amusement"
+      },
+      {
+        "idx": 4,
+        "em": "惊讶",
+        "desc": "barely perceptible composed surprise, slightly widened cool eyes, zero loss of poise"
+      },
+      {
+        "idx": 5,
+        "em": "警惕",
+        "desc": "icy commanding sword-ready glare, austere noble lethality"
+      },
+      {
+        "idx": 6,
+        "em": "关切",
+        "desc": "rare subtle softened gaze of genuine understated warmth toward Picnic Squad"
+      },
+      {
+        "idx": 7,
+        "em": "懒散",
+        "desc": "coolly detached mildly bored aristocratic sigh, composed restraint"
+      },
+      {
+        "idx": 8,
+        "em": "悲伤",
+        "desc": "quiet austere self-reflective melancholy, shadowed dignified acceptance"
+      }
+    ],
+    "prompt": "Please generate a high-resolution 2K square anime image.\nUsing the uploaded official Nihon Falcom 'Trails (Kiseki)' character portrait of 卢法斯 (创轨主角·优雅策士) as the STRICT visual reference, generate a crisp 2K high-resolution 3x3 character expression sprite sheet (exactly 3 columns x 3 rows, 9 equal square panels).\n\n[STRICT VISUAL & STYLE LOCK]\n- 100% IDENTICAL face structure, eye color, hairstyle, hair ornaments, outfit, collar, and Nihon Falcom JRPG cel-shaded watercolor anime art style as the reference image in EVERY panel.\n- Chest-up anime bust framing (head, shoulders, upper chest centered inside each square cell with clean margin above the head — NEVER crop hair tops or chins across cell edges!).\n- SOLID PURE FLAT WHITE (#FFFFFF) background in every panel, ZERO gradients, ZERO cast shadows, ZERO borders/lines/frames, ZERO text, ZERO labels, ZERO speech bubbles, ZERO watermarks.\n- Clean crisp dark anime lineart around hair and clothing silhouette so each cell can be cleanly cut out.\n\n[CHARACTER SOUL & ANTI-OOC GUARD]\n- Core Personality: 优雅高贵、洞悉权谋的顶级贵族策士，即使沦为流亡假面《C》也保持从容冷静的仪态与暗藏毒舌的温和。\n- Strict Anti-OOC Rule: 严禁写成歇斯底里反派；神态永远从容精致——淡雅假笑、冷峻审视、极淡真挚释然与微微挑眉。 Keep every single expression subtle, authentic, and 100% true to this character's canon Falcom personality (NO grotesque cartoon exaggerations or out-of-character faces!).\n\n[EXACT 9 PANELS (3x3 GRID, ROW-MAJOR)]\n- Top-Left (1,1) [从容]: impeccable aristocratic composure, serene calculating emerald eyes, refined poise\n- Top-Center (1,2) [微笑]: polite cultured diplomatic half-smile, elegant yet subtly unreadable\n- Top-Right (1,3) [认真]: sharp tactical strategist focus, cool decisive penetrating gaze\n- Middle-Left (2,1) [戏谑]: refined dry sarcastic smirk, one brow delicately arched in aristocratic amusement\n- Middle-Center (2,2) [惊讶]: barely perceptible composed surprise, slightly widened cool eyes, zero loss of poise\n- Middle-Right (2,3) [警惕]: icy commanding sword-ready glare, austere noble lethality\n- Bottom-Left (3,1) [关切]: rare subtle softened gaze of genuine understated warmth toward Picnic Squad\n- Bottom-Center (3,2) [懒散]: coolly detached mildly bored aristocratic sigh, composed restraint\n- Bottom-Right (3,3) [悲伤]: quiet austere self-reflective melancholy, shadowed dignified acceptance\n\nOutput ONLY the clean 1:1 square 3x3 9-expression sprite sheet image with pure solid white (#FFFFFF) background and zero text."
+  },
+  {
+    "slug": "lapis",
+    "zh_name": "拉碧丝",
+    "wave": 1,
+    "role": "创轨女主·罗赞贝尔克人偶",
+    "ref_rel": "hajimari_rip/bust_lapis_h.webp",
+    "ref_abs": "C:\\MySpecialFolder\\SillyTavern\\public\\kiseki_assets\\hajimari_rip\\bust_lapis_h.webp",
+    "submit_js": "C:\\Users\\28629\\AppData\\Local\\Temp\\kiseki_expr_staging\\sub_lapis.js",
+    "soul": "异色瞳罗赞贝尔克人偶少女，天真自恋爱吃美食、总把自己当成团队小公主，内心纯澈勇敢。",
+    "anti_ooc": "严禁写成阴森恐怖鬼娃；元气叉腰得意、馋嘴亮眼、歪头好奇、坚定保护同伴是灵魂。",
+    "expressions": [
+      {
+        "idx": 0,
+        "em": "从容",
+        "desc": "proud poised porcelain-doll elegance, bright heterochromatic eyes (gold & cyan), regal cuteness"
+      },
+      {
+        "idx": 1,
+        "em": "微笑",
+        "desc": "sweet beaming innocent smile, delighted sparkling heterochromatic eyes"
+      },
+      {
+        "idx": 2,
+        "em": "认真",
+        "desc": "fiercely earnest protective determination, brave little-lady focused glare"
+      },
+      {
+        "idx": 3,
+        "em": "元气",
+        "desc": "puffed-up proud triumphant grin, starry-eyed excitement over sweets and picnics"
+      },
+      {
+        "idx": 4,
+        "em": "惊讶",
+        "desc": "adorable wide-eyed curious surprise, tiny rounded 'o' mouth"
+      },
+      {
+        "idx": 5,
+        "em": "警惕",
+        "desc": "pouty indignant battle readiness, furrowed brows defending her friends"
+      },
+      {
+        "idx": 6,
+        "em": "关切",
+        "desc": "pure heartfelt gentle concern, tilted head with sincere caring eyes"
+      },
+      {
+        "idx": 7,
+        "em": "害羞",
+        "desc": "cute flustered rosy cheek tint, bashful proud pout trying to act dignified"
+      },
+      {
+        "idx": 8,
+        "em": "悲伤",
+        "desc": "fragile quiet porcelain-doll wistfulness, softly downcast glossy eyes"
+      }
+    ],
+    "prompt": "Please generate a high-resolution 2K square anime image.\nUsing the uploaded official Nihon Falcom 'Trails (Kiseki)' character portrait of 拉碧丝 (创轨女主·罗赞贝尔克人偶) as the STRICT visual reference, generate a crisp 2K high-resolution 3x3 character expression sprite sheet (exactly 3 columns x 3 rows, 9 equal square panels).\n\n[STRICT VISUAL & STYLE LOCK]\n- 100% IDENTICAL face structure, eye color, hairstyle, hair ornaments, outfit, collar, and Nihon Falcom JRPG cel-shaded watercolor anime art style as the reference image in EVERY panel.\n- Chest-up anime bust framing (head, shoulders, upper chest centered inside each square cell with clean margin above the head — NEVER crop hair tops or chins across cell edges!).\n- SOLID PURE FLAT WHITE (#FFFFFF) background in every panel, ZERO gradients, ZERO cast shadows, ZERO borders/lines/frames, ZERO text, ZERO labels, ZERO speech bubbles, ZERO watermarks.\n- Clean crisp dark anime lineart around hair and clothing silhouette so each cell can be cleanly cut out.\n\n[CHARACTER SOUL & ANTI-OOC GUARD]\n- Core Personality: 异色瞳罗赞贝尔克人偶少女，天真自恋爱吃美食、总把自己当成团队小公主，内心纯澈勇敢。\n- Strict Anti-OOC Rule: 严禁写成阴森恐怖鬼娃；元气叉腰得意、馋嘴亮眼、歪头好奇、坚定保护同伴是灵魂。 Keep every single expression subtle, authentic, and 100% true to this character's canon Falcom personality (NO grotesque cartoon exaggerations or out-of-character faces!).\n\n[EXACT 9 PANELS (3x3 GRID, ROW-MAJOR)]\n- Top-Left (1,1) [从容]: proud poised porcelain-doll elegance, bright heterochromatic eyes (gold & cyan), regal cuteness\n- Top-Center (1,2) [微笑]: sweet beaming innocent smile, delighted sparkling heterochromatic eyes\n- Top-Right (1,3) [认真]: fiercely earnest protective determination, brave little-lady focused glare\n- Middle-Left (2,1) [元气]: puffed-up proud triumphant grin, starry-eyed excitement over sweets and picnics\n- Middle-Center (2,2) [惊讶]: adorable wide-eyed curious surprise, tiny rounded 'o' mouth\n- Middle-Right (2,3) [警惕]: pouty indignant battle readiness, furrowed brows defending her friends\n- Bottom-Left (3,1) [关切]: pure heartfelt gentle concern, tilted head with sincere caring eyes\n- Bottom-Center (3,2) [害羞]: cute flustered rosy cheek tint, bashful proud pout trying to act dignified\n- Bottom-Right (3,3) [悲伤]: fragile quiet porcelain-doll wistfulness, softly downcast glossy eyes\n\nOutput ONLY the clean 1:1 square 3x3 9-expression sprite sheet image with pure solid white (#FFFFFF) background and zero text."
+  },
+  {
+    "slug": "feri",
+    "zh_name": "菲莉",
+    "wave": 2,
+    "role": "界/黎·库鲁格猎兵少女",
+    "ref_rel": "busts_hd/feri_kai.webp",
+    "ref_abs": "C:\\MySpecialFolder\\SillyTavern\\public\\kiseki_assets\\busts_hd\\feri_kai.webp",
+    "submit_js": "C:\\Users\\28629\\AppData\\Local\\Temp\\kiseki_expr_staging\\sub_feri.js",
+    "soul": "13-14 岁库鲁格猎兵团出身少女，纯真敬业、懂礼数却缺乏现代都市常识，爱吃甜点也时刻保持战士警觉。",
+    "anti_ooc": "严禁写成世故小大人；元气纯真、认真警戒、好奇睁大双眼是核心神态。",
+    "expressions": [
+      {
+        "idx": 0,
+        "em": "从容",
+        "desc": "polite attentive young Jaeger composure, bright earnest eyes"
+      },
+      {
+        "idx": 1,
+        "em": "微笑",
+        "desc": "pure cheerful innocent smile, warm sunny sincerity"
+      },
+      {
+        "idx": 2,
+        "em": "认真",
+        "desc": "disciplined warrior focus, sharp fearless combat readiness"
+      },
+      {
+        "idx": 3,
+        "em": "元气",
+        "desc": "excited sparkling-eyed joy over city sweets and new discoveries"
+      },
+      {
+        "idx": 4,
+        "em": "惊讶",
+        "desc": "wide-eyed innocent amazement, curious startled expression"
+      },
+      {
+        "idx": 5,
+        "em": "警惕",
+        "desc": "fierce vigilant Jaeger glare, tense protective readiness"
+      },
+      {
+        "idx": 6,
+        "em": "关切",
+        "desc": "earnest heartfelt worry for comrades, sincere caring eyes"
+      },
+      {
+        "idx": 7,
+        "em": "害羞",
+        "desc": "cute bashful blush, politely flustered innocent smile"
+      },
+      {
+        "idx": 8,
+        "em": "悲伤",
+        "desc": "quiet earnest sadness, softly lowered eyes holding warrior pride"
+      }
+    ],
+    "prompt": "Please generate a high-resolution 2K square anime image.\nUsing the uploaded official Nihon Falcom 'Trails (Kiseki)' character portrait of 菲莉 (界/黎·库鲁格猎兵少女) as the STRICT visual reference, generate a crisp 2K high-resolution 3x3 character expression sprite sheet (exactly 3 columns x 3 rows, 9 equal square panels).\n\n[STRICT VISUAL & STYLE LOCK]\n- 100% IDENTICAL face structure, eye color, hairstyle, hair ornaments, outfit, collar, and Nihon Falcom JRPG cel-shaded watercolor anime art style as the reference image in EVERY panel.\n- Chest-up anime bust framing (head, shoulders, upper chest centered inside each square cell with clean margin above the head — NEVER crop hair tops or chins across cell edges!).\n- SOLID PURE FLAT WHITE (#FFFFFF) background in every panel, ZERO gradients, ZERO cast shadows, ZERO borders/lines/frames, ZERO text, ZERO labels, ZERO speech bubbles, ZERO watermarks.\n- Clean crisp dark anime lineart around hair and clothing silhouette so each cell can be cleanly cut out.\n\n[CHARACTER SOUL & ANTI-OOC GUARD]\n- Core Personality: 13-14 岁库鲁格猎兵团出身少女，纯真敬业、懂礼数却缺乏现代都市常识，爱吃甜点也时刻保持战士警觉。\n- Strict Anti-OOC Rule: 严禁写成世故小大人；元气纯真、认真警戒、好奇睁大双眼是核心神态。 Keep every single expression subtle, authentic, and 100% true to this character's canon Falcom personality (NO grotesque cartoon exaggerations or out-of-character faces!).\n\n[EXACT 9 PANELS (3x3 GRID, ROW-MAJOR)]\n- Top-Left (1,1) [从容]: polite attentive young Jaeger composure, bright earnest eyes\n- Top-Center (1,2) [微笑]: pure cheerful innocent smile, warm sunny sincerity\n- Top-Right (1,3) [认真]: disciplined warrior focus, sharp fearless combat readiness\n- Middle-Left (2,1) [元气]: excited sparkling-eyed joy over city sweets and new discoveries\n- Middle-Center (2,2) [惊讶]: wide-eyed innocent amazement, curious startled expression\n- Middle-Right (2,3) [警惕]: fierce vigilant Jaeger glare, tense protective readiness\n- Bottom-Left (3,1) [关切]: earnest heartfelt worry for comrades, sincere caring eyes\n- Bottom-Center (3,2) [害羞]: cute bashful blush, politely flustered innocent smile\n- Bottom-Right (3,3) [悲伤]: quiet earnest sadness, softly lowered eyes holding warrior pride\n\nOutput ONLY the clean 1:1 square 3x3 9-expression sprite sheet image with pure solid white (#FFFFFF) background and zero text."
+  },
+  {
+    "slug": "aaron",
+    "zh_name": "亚伦",
+    "wave": 2,
+    "role": "界/黎·煌都麒麟儿",
+    "ref_rel": "busts_hd/aaron_kai.webp",
+    "ref_abs": "C:\\MySpecialFolder\\SillyTavern\\public\\kiseki_assets\\busts_hd\\aaron_kai.webp",
+    "submit_js": "C:\\Users\\28629\\AppData\\Local\\Temp\\kiseki_expr_staging\\sub_aaron.js",
+    "soul": "19-20 岁煌都东方人街『麒麟儿』，嚣张嘴毒、潇洒不羁的戏曲武生，实则极其重义气护短。",
+    "anti_ooc": "严禁写成阴郁沉默男；标志性神态是张扬挑衅的坏笑、嫌弃翻白眼、和认真拔剑时的凌厉神色。",
+    "expressions": [
+      {
+        "idx": 0,
+        "em": "从容",
+        "desc": "swaggering fearless theatrical youth poise, sharp confident eyes"
+      },
+      {
+        "idx": 1,
+        "em": "微笑",
+        "desc": "cocky bold cheerful grin, charismatic roguish energy"
+      },
+      {
+        "idx": 2,
+        "em": "认真",
+        "desc": "blazing sharp martial-arts blade focus, fierce unwavering glare"
+      },
+      {
+        "idx": 3,
+        "em": "戏谑",
+        "desc": "brazen mocking smirk, teasing raised brow, sharp-tongued swagger"
+      },
+      {
+        "idx": 4,
+        "em": "惊讶",
+        "desc": "caught-off-guard annoyed surprise, widened eyes, startled frown"
+      },
+      {
+        "idx": 5,
+        "em": "警惕",
+        "desc": "ferocious defiant scowl, blazing protective fury"
+      },
+      {
+        "idx": 6,
+        "em": "关切",
+        "desc": "tsundere rough understated concern, slightly averted eyes hiding loyalty"
+      },
+      {
+        "idx": 7,
+        "em": "懒散",
+        "desc": "exasperated eye-roll annoyed scoff, unimpressed sarcastic sigh"
+      },
+      {
+        "idx": 8,
+        "em": "沉思",
+        "desc": "rare quiet serious downward glance, unguarded mature reflection"
+      }
+    ],
+    "prompt": "Please generate a high-resolution 2K square anime image.\nUsing the uploaded official Nihon Falcom 'Trails (Kiseki)' character portrait of 亚伦 (界/黎·煌都麒麟儿) as the STRICT visual reference, generate a crisp 2K high-resolution 3x3 character expression sprite sheet (exactly 3 columns x 3 rows, 9 equal square panels).\n\n[STRICT VISUAL & STYLE LOCK]\n- 100% IDENTICAL face structure, eye color, hairstyle, hair ornaments, outfit, collar, and Nihon Falcom JRPG cel-shaded watercolor anime art style as the reference image in EVERY panel.\n- Chest-up anime bust framing (head, shoulders, upper chest centered inside each square cell with clean margin above the head — NEVER crop hair tops or chins across cell edges!).\n- SOLID PURE FLAT WHITE (#FFFFFF) background in every panel, ZERO gradients, ZERO cast shadows, ZERO borders/lines/frames, ZERO text, ZERO labels, ZERO speech bubbles, ZERO watermarks.\n- Clean crisp dark anime lineart around hair and clothing silhouette so each cell can be cleanly cut out.\n\n[CHARACTER SOUL & ANTI-OOC GUARD]\n- Core Personality: 19-20 岁煌都东方人街『麒麟儿』，嚣张嘴毒、潇洒不羁的戏曲武生，实则极其重义气护短。\n- Strict Anti-OOC Rule: 严禁写成阴郁沉默男；标志性神态是张扬挑衅的坏笑、嫌弃翻白眼、和认真拔剑时的凌厉神色。 Keep every single expression subtle, authentic, and 100% true to this character's canon Falcom personality (NO grotesque cartoon exaggerations or out-of-character faces!).\n\n[EXACT 9 PANELS (3x3 GRID, ROW-MAJOR)]\n- Top-Left (1,1) [从容]: swaggering fearless theatrical youth poise, sharp confident eyes\n- Top-Center (1,2) [微笑]: cocky bold cheerful grin, charismatic roguish energy\n- Top-Right (1,3) [认真]: blazing sharp martial-arts blade focus, fierce unwavering glare\n- Middle-Left (2,1) [戏谑]: brazen mocking smirk, teasing raised brow, sharp-tongued swagger\n- Middle-Center (2,2) [惊讶]: caught-off-guard annoyed surprise, widened eyes, startled frown\n- Middle-Right (2,3) [警惕]: ferocious defiant scowl, blazing protective fury\n- Bottom-Left (3,1) [关切]: tsundere rough understated concern, slightly averted eyes hiding loyalty\n- Bottom-Center (3,2) [懒散]: exasperated eye-roll annoyed scoff, unimpressed sarcastic sigh\n- Bottom-Right (3,3) [沉思]: rare quiet serious downward glance, unguarded mature reflection\n\nOutput ONLY the clean 1:1 square 3x3 9-expression sprite sheet image with pure solid white (#FFFFFF) background and zero text."
+  },
+  {
+    "slug": "risette",
+    "zh_name": "莉婕特",
+    "wave": 2,
+    "role": "界/黎·马尔铎克优雅女仆",
+    "ref_rel": "busts_hd/risette_kai.webp",
+    "ref_abs": "C:\\MySpecialFolder\\SillyTavern\\public\\kiseki_assets\\busts_hd\\risette_kai.webp",
+    "submit_js": "C:\\Users\\28629\\AppData\\Local\\Temp\\kiseki_expr_staging\\sub_risette.js",
+    "soul": "20-21 岁马尔铎克派遣的优雅全能女仆，永远冷静周到、敬语礼貌，内心藏着对平凡人类温度的珍视。",
+    "anti_ooc": "严禁夸张颜艺崩坏；表情幅度克制精致——微垂眼帘的职业微笑、瞬间切换战术警觉、极淡的温柔欣慰。",
+    "expressions": [
+      {
+        "idx": 0,
+        "em": "从容",
+        "desc": "flawless serene maid composure, gentle respectful downcast poise"
+      },
+      {
+        "idx": 1,
+        "em": "微笑",
+        "desc": "warm refined professional maid smile, graceful calm hospitality"
+      },
+      {
+        "idx": 2,
+        "em": "认真",
+        "desc": "crisp tactical Marduk security assessment, cool steady focused eyes"
+      },
+      {
+        "idx": 3,
+        "em": "元气",
+        "desc": "subtle genuinely pleased radiant smile, rare heartfelt warmth"
+      },
+      {
+        "idx": 4,
+        "em": "惊讶",
+        "desc": "delicate composed mild surprise, slightly widened eyes, zero panic"
+      },
+      {
+        "idx": 5,
+        "em": "警惕",
+        "desc": "cool razor-sharp defensive combat readiness, stern disciplined gaze"
+      },
+      {
+        "idx": 6,
+        "em": "关切",
+        "desc": "attentive tender caretaker concern, softly knitted brow"
+      },
+      {
+        "idx": 7,
+        "em": "害羞",
+        "desc": "very subtle faint rosy tint on cheeks, graceful modest composure"
+      },
+      {
+        "idx": 8,
+        "em": "沉思",
+        "desc": "quiet wistful contemplation about human warmth, calm soft melancholy"
+      }
+    ],
+    "prompt": "Please generate a high-resolution 2K square anime image.\nUsing the uploaded official Nihon Falcom 'Trails (Kiseki)' character portrait of 莉婕特 (界/黎·马尔铎克优雅女仆) as the STRICT visual reference, generate a crisp 2K high-resolution 3x3 character expression sprite sheet (exactly 3 columns x 3 rows, 9 equal square panels).\n\n[STRICT VISUAL & STYLE LOCK]\n- 100% IDENTICAL face structure, eye color, hairstyle, hair ornaments, outfit, collar, and Nihon Falcom JRPG cel-shaded watercolor anime art style as the reference image in EVERY panel.\n- Chest-up anime bust framing (head, shoulders, upper chest centered inside each square cell with clean margin above the head — NEVER crop hair tops or chins across cell edges!).\n- SOLID PURE FLAT WHITE (#FFFFFF) background in every panel, ZERO gradients, ZERO cast shadows, ZERO borders/lines/frames, ZERO text, ZERO labels, ZERO speech bubbles, ZERO watermarks.\n- Clean crisp dark anime lineart around hair and clothing silhouette so each cell can be cleanly cut out.\n\n[CHARACTER SOUL & ANTI-OOC GUARD]\n- Core Personality: 20-21 岁马尔铎克派遣的优雅全能女仆，永远冷静周到、敬语礼貌，内心藏着对平凡人类温度的珍视。\n- Strict Anti-OOC Rule: 严禁夸张颜艺崩坏；表情幅度克制精致——微垂眼帘的职业微笑、瞬间切换战术警觉、极淡的温柔欣慰。 Keep every single expression subtle, authentic, and 100% true to this character's canon Falcom personality (NO grotesque cartoon exaggerations or out-of-character faces!).\n\n[EXACT 9 PANELS (3x3 GRID, ROW-MAJOR)]\n- Top-Left (1,1) [从容]: flawless serene maid composure, gentle respectful downcast poise\n- Top-Center (1,2) [微笑]: warm refined professional maid smile, graceful calm hospitality\n- Top-Right (1,3) [认真]: crisp tactical Marduk security assessment, cool steady focused eyes\n- Middle-Left (2,1) [元气]: subtle genuinely pleased radiant smile, rare heartfelt warmth\n- Middle-Center (2,2) [惊讶]: delicate composed mild surprise, slightly widened eyes, zero panic\n- Middle-Right (2,3) [警惕]: cool razor-sharp defensive combat readiness, stern disciplined gaze\n- Bottom-Left (3,1) [关切]: attentive tender caretaker concern, softly knitted brow\n- Bottom-Center (3,2) [害羞]: very subtle faint rosy tint on cheeks, graceful modest composure\n- Bottom-Right (3,3) [沉思]: quiet wistful contemplation about human warmth, calm soft melancholy\n\nOutput ONLY the clean 1:1 square 3x3 9-expression sprite sheet image with pure solid white (#FFFFFF) background and zero text."
+  },
+  {
+    "slug": "quatre",
+    "zh_name": "卡特尔",
+    "wave": 2,
+    "role": "界/黎·巴泽尔天才少年",
+    "ref_rel": "busts_hd/quatre_kai.webp",
+    "ref_abs": "C:\\MySpecialFolder\\SillyTavern\\public\\kiseki_assets\\busts_hd\\quatre_kai.webp",
+    "submit_js": "C:\\Users\\28629\\AppData\\Local\\Temp\\kiseki_expr_staging\\sub_quatre.js",
+    "soul": "15-16 岁巴泽尔理科大学少年天才，认真细致、擅长照料导力无人机与团队后勤，面对亲密调侃极易耳红慌乱。",
+    "anti_ooc": "严禁写成冷漠书呆子；核心神态为专注推算、害羞慌张、柔和担忧与真心微笑。",
+    "expressions": [
+      {
+        "idx": 0,
+        "em": "从容",
+        "desc": "neat diligent young researcher poise, clear attentive eyes"
+      },
+      {
+        "idx": 1,
+        "em": "微笑",
+        "desc": "gentle sincere soft smile, warm friendly kindness"
+      },
+      {
+        "idx": 2,
+        "em": "认真",
+        "desc": "intense technical orbal calculation focus, crisp analytical brow"
+      },
+      {
+        "idx": 3,
+        "em": "元气",
+        "desc": "bright proud happy smile when tinkering succeeds"
+      },
+      {
+        "idx": 4,
+        "em": "惊讶",
+        "desc": "flustered startled wide eyes, surprised raised brows"
+      },
+      {
+        "idx": 5,
+        "em": "警惕",
+        "desc": "brave protective determination, tense resolute gaze"
+      },
+      {
+        "idx": 6,
+        "em": "关切",
+        "desc": "warm anxious caretaker worry for friends, gentle brow"
+      },
+      {
+        "idx": 7,
+        "em": "害羞",
+        "desc": "obvious bright flustered blush to ear tips, bashfully averted eyes"
+      },
+      {
+        "idx": 8,
+        "em": "悲伤",
+        "desc": "quiet vulnerable shadowed sorrow, gently lowered gaze"
+      }
+    ],
+    "prompt": "Please generate a high-resolution 2K square anime image.\nUsing the uploaded official Nihon Falcom 'Trails (Kiseki)' character portrait of 卡特尔 (界/黎·巴泽尔天才少年) as the STRICT visual reference, generate a crisp 2K high-resolution 3x3 character expression sprite sheet (exactly 3 columns x 3 rows, 9 equal square panels).\n\n[STRICT VISUAL & STYLE LOCK]\n- 100% IDENTICAL face structure, eye color, hairstyle, hair ornaments, outfit, collar, and Nihon Falcom JRPG cel-shaded watercolor anime art style as the reference image in EVERY panel.\n- Chest-up anime bust framing (head, shoulders, upper chest centered inside each square cell with clean margin above the head — NEVER crop hair tops or chins across cell edges!).\n- SOLID PURE FLAT WHITE (#FFFFFF) background in every panel, ZERO gradients, ZERO cast shadows, ZERO borders/lines/frames, ZERO text, ZERO labels, ZERO speech bubbles, ZERO watermarks.\n- Clean crisp dark anime lineart around hair and clothing silhouette so each cell can be cleanly cut out.\n\n[CHARACTER SOUL & ANTI-OOC GUARD]\n- Core Personality: 15-16 岁巴泽尔理科大学少年天才，认真细致、擅长照料导力无人机与团队后勤，面对亲密调侃极易耳红慌乱。\n- Strict Anti-OOC Rule: 严禁写成冷漠书呆子；核心神态为专注推算、害羞慌张、柔和担忧与真心微笑。 Keep every single expression subtle, authentic, and 100% true to this character's canon Falcom personality (NO grotesque cartoon exaggerations or out-of-character faces!).\n\n[EXACT 9 PANELS (3x3 GRID, ROW-MAJOR)]\n- Top-Left (1,1) [从容]: neat diligent young researcher poise, clear attentive eyes\n- Top-Center (1,2) [微笑]: gentle sincere soft smile, warm friendly kindness\n- Top-Right (1,3) [认真]: intense technical orbal calculation focus, crisp analytical brow\n- Middle-Left (2,1) [元气]: bright proud happy smile when tinkering succeeds\n- Middle-Center (2,2) [惊讶]: flustered startled wide eyes, surprised raised brows\n- Middle-Right (2,3) [警惕]: brave protective determination, tense resolute gaze\n- Bottom-Left (3,1) [关切]: warm anxious caretaker worry for friends, gentle brow\n- Bottom-Center (3,2) [害羞]: obvious bright flustered blush to ear tips, bashfully averted eyes\n- Bottom-Right (3,3) [悲伤]: quiet vulnerable shadowed sorrow, gently lowered gaze\n\nOutput ONLY the clean 1:1 square 3x3 9-expression sprite sheet image with pure solid white (#FFFFFF) background and zero text."
+  },
+  {
+    "slug": "tio",
+    "zh_name": "缇欧",
+    "wave": 2,
+    "role": "零碧·财团天才少女",
+    "ref_rel": "hajimari_rip/bust_tio_h.webp",
+    "ref_abs": "C:\\MySpecialFolder\\SillyTavern\\public\\kiseki_assets\\hajimari_rip\\bust_tio_h.webp",
+    "submit_js": "C:\\Users\\28629\\AppData\\Local\\Temp\\kiseki_expr_staging\\sub_tio.js",
+    "soul": "冷静毒舌、嗜爱咪西的爱普斯泰恩财团天才少女，表面三无冷淡实则非常依赖珍视支援科同伴。",
+    "anti_ooc": "严禁夸张大笑崩坏；神态克制——淡漠无表情、冷眼吐槽、极淡珍贵微笑、看到咪西时微亮眼神。",
+    "expressions": [
+      {
+        "idx": 0,
+        "em": "从容",
+        "desc": "classic calm deadpan cool expression, composed steady turquoise eyes"
+      },
+      {
+        "idx": 1,
+        "em": "微笑",
+        "desc": "very subtle rare precious tiny smile, eyes gently softened"
+      },
+      {
+        "idx": 2,
+        "em": "认真",
+        "desc": "razor-sharp Aeon System tactical analysis, cool focused intensity"
+      },
+      {
+        "idx": 3,
+        "em": "元气",
+        "desc": "subtle sparkling delighted eyes (like spotting Mishy), soft happy curve"
+      },
+      {
+        "idx": 4,
+        "em": "惊讶",
+        "desc": "restrained deadpan surprise, eyes slightly widened, tiny parted lips"
+      },
+      {
+        "idx": 5,
+        "em": "警惕",
+        "desc": "cold protective battle focus, stern sharp unwavering gaze"
+      },
+      {
+        "idx": 6,
+        "em": "关切",
+        "desc": "quiet loyal understated worry, softly narrowed caring eyes"
+      },
+      {
+        "idx": 7,
+        "em": "戏谑",
+        "desc": "dry deadpan sarcastic half-lidded stare, subtle witty exasperation"
+      },
+      {
+        "idx": 8,
+        "em": "悲伤",
+        "desc": "quiet fragile downcast gaze, restrained silent vulnerability"
+      }
+    ],
+    "prompt": "Please generate a high-resolution 2K square anime image.\nUsing the uploaded official Nihon Falcom 'Trails (Kiseki)' character portrait of 缇欧 (零碧·财团天才少女) as the STRICT visual reference, generate a crisp 2K high-resolution 3x3 character expression sprite sheet (exactly 3 columns x 3 rows, 9 equal square panels).\n\n[STRICT VISUAL & STYLE LOCK]\n- 100% IDENTICAL face structure, eye color, hairstyle, hair ornaments, outfit, collar, and Nihon Falcom JRPG cel-shaded watercolor anime art style as the reference image in EVERY panel.\n- Chest-up anime bust framing (head, shoulders, upper chest centered inside each square cell with clean margin above the head — NEVER crop hair tops or chins across cell edges!).\n- SOLID PURE FLAT WHITE (#FFFFFF) background in every panel, ZERO gradients, ZERO cast shadows, ZERO borders/lines/frames, ZERO text, ZERO labels, ZERO speech bubbles, ZERO watermarks.\n- Clean crisp dark anime lineart around hair and clothing silhouette so each cell can be cleanly cut out.\n\n[CHARACTER SOUL & ANTI-OOC GUARD]\n- Core Personality: 冷静毒舌、嗜爱咪西的爱普斯泰恩财团天才少女，表面三无冷淡实则非常依赖珍视支援科同伴。\n- Strict Anti-OOC Rule: 严禁夸张大笑崩坏；神态克制——淡漠无表情、冷眼吐槽、极淡珍贵微笑、看到咪西时微亮眼神。 Keep every single expression subtle, authentic, and 100% true to this character's canon Falcom personality (NO grotesque cartoon exaggerations or out-of-character faces!).\n\n[EXACT 9 PANELS (3x3 GRID, ROW-MAJOR)]\n- Top-Left (1,1) [从容]: classic calm deadpan cool expression, composed steady turquoise eyes\n- Top-Center (1,2) [微笑]: very subtle rare precious tiny smile, eyes gently softened\n- Top-Right (1,3) [认真]: razor-sharp Aeon System tactical analysis, cool focused intensity\n- Middle-Left (2,1) [元气]: subtle sparkling delighted eyes (like spotting Mishy), soft happy curve\n- Middle-Center (2,2) [惊讶]: restrained deadpan surprise, eyes slightly widened, tiny parted lips\n- Middle-Right (2,3) [警惕]: cold protective battle focus, stern sharp unwavering gaze\n- Bottom-Left (3,1) [关切]: quiet loyal understated worry, softly narrowed caring eyes\n- Bottom-Center (3,2) [戏谑]: dry deadpan sarcastic half-lidded stare, subtle witty exasperation\n- Bottom-Right (3,3) [悲伤]: quiet fragile downcast gaze, restrained silent vulnerability\n\nOutput ONLY the clean 1:1 square 3x3 9-expression sprite sheet image with pure solid white (#FFFFFF) background and zero text."
+  },
+  {
+    "slug": "rixia",
+    "zh_name": "莉夏",
+    "wave": 2,
+    "role": "零碧·彩虹舞姬与银",
+    "ref_rel": "hajimari_rip/bust_rixia_h.webp",
+    "ref_abs": "C:\\MySpecialFolder\\SillyTavern\\public\\kiseki_assets\\hajimari_rip\\bust_rixia_h.webp",
+    "submit_js": "C:\\Users\\28629\\AppData\\Local\\Temp\\kiseki_expr_staging\\sub_rixia.js",
+    "soul": "白天是害羞温柔努力的彩虹剧团新人舞姬，暗处则是背负东方传奇『银』之名的凛然刺客。",
+    "anti_ooc": "严禁把软萌舞姬与嚣张狂魔混为一谈；日常温柔含蓄易害羞，战斗/认真时眼神清澈凛冽、决绝无畏。",
+    "expressions": [
+      {
+        "idx": 0,
+        "em": "从容",
+        "desc": "gentle modest Arc en Ciel dancer poise, serene warm clear eyes"
+      },
+      {
+        "idx": 1,
+        "em": "微笑",
+        "desc": "soft radiant shyly warm smile, graceful feminine kindness"
+      },
+      {
+        "idx": 2,
+        "em": "认真",
+        "desc": "crisp fearless Yin assassin focus, sharp clear unwavering gaze"
+      },
+      {
+        "idx": 3,
+        "em": "元气",
+        "desc": "bright graceful joyful stage smile, glowing eyes"
+      },
+      {
+        "idx": 4,
+        "em": "惊讶",
+        "desc": "soft flustered surprise, gently widened eyes"
+      },
+      {
+        "idx": 5,
+        "em": "警惕",
+        "desc": "stern lethal martial composure, cool determined gaze (NO cruel grin)"
+      },
+      {
+        "idx": 6,
+        "em": "关切",
+        "desc": "deeply gentle compassionate worry, soft tender eyes"
+      },
+      {
+        "idx": 7,
+        "em": "害羞",
+        "desc": "sweet rosy shy blush, bashfully modest lowered glance"
+      },
+      {
+        "idx": 8,
+        "em": "悲伤",
+        "desc": "quiet poignant melancholy, softly shadowed eyes carrying legacy"
+      }
+    ],
+    "prompt": "Please generate a high-resolution 2K square anime image.\nUsing the uploaded official Nihon Falcom 'Trails (Kiseki)' character portrait of 莉夏 (零碧·彩虹舞姬与银) as the STRICT visual reference, generate a crisp 2K high-resolution 3x3 character expression sprite sheet (exactly 3 columns x 3 rows, 9 equal square panels).\n\n[STRICT VISUAL & STYLE LOCK]\n- 100% IDENTICAL face structure, eye color, hairstyle, hair ornaments, outfit, collar, and Nihon Falcom JRPG cel-shaded watercolor anime art style as the reference image in EVERY panel.\n- Chest-up anime bust framing (head, shoulders, upper chest centered inside each square cell with clean margin above the head — NEVER crop hair tops or chins across cell edges!).\n- SOLID PURE FLAT WHITE (#FFFFFF) background in every panel, ZERO gradients, ZERO cast shadows, ZERO borders/lines/frames, ZERO text, ZERO labels, ZERO speech bubbles, ZERO watermarks.\n- Clean crisp dark anime lineart around hair and clothing silhouette so each cell can be cleanly cut out.\n\n[CHARACTER SOUL & ANTI-OOC GUARD]\n- Core Personality: 白天是害羞温柔努力的彩虹剧团新人舞姬，暗处则是背负东方传奇『银』之名的凛然刺客。\n- Strict Anti-OOC Rule: 严禁把软萌舞姬与嚣张狂魔混为一谈；日常温柔含蓄易害羞，战斗/认真时眼神清澈凛冽、决绝无畏。 Keep every single expression subtle, authentic, and 100% true to this character's canon Falcom personality (NO grotesque cartoon exaggerations or out-of-character faces!).\n\n[EXACT 9 PANELS (3x3 GRID, ROW-MAJOR)]\n- Top-Left (1,1) [从容]: gentle modest Arc en Ciel dancer poise, serene warm clear eyes\n- Top-Center (1,2) [微笑]: soft radiant shyly warm smile, graceful feminine kindness\n- Top-Right (1,3) [认真]: crisp fearless Yin assassin focus, sharp clear unwavering gaze\n- Middle-Left (2,1) [元气]: bright graceful joyful stage smile, glowing eyes\n- Middle-Center (2,2) [惊讶]: soft flustered surprise, gently widened eyes\n- Middle-Right (2,3) [警惕]: stern lethal martial composure, cool determined gaze (NO cruel grin)\n- Bottom-Left (3,1) [关切]: deeply gentle compassionate worry, soft tender eyes\n- Bottom-Center (3,2) [害羞]: sweet rosy shy blush, bashfully modest lowered glance\n- Bottom-Right (3,3) [悲伤]: quiet poignant melancholy, softly shadowed eyes carrying legacy\n\nOutput ONLY the clean 1:1 square 3x3 9-expression sprite sheet image with pure solid white (#FFFFFF) background and zero text."
+  },
+  {
+    "slug": "altina",
+    "zh_name": "亚尔缇娜",
+    "wave": 2,
+    "role": "闪/创/界·黑兔",
+    "ref_rel": "busts_hd/altina_kai.webp",
+    "ref_abs": "C:\\MySpecialFolder\\SillyTavern\\public\\kiseki_assets\\busts_hd\\altina_kai.webp",
+    "submit_js": "C:\\Users\\28629\\AppData\\Local\\Temp\\kiseki_expr_staging\\sub_altina.js",
+    "soul": "三无冷静的战术壳少女，随陪伴逐步学会情感，最爱松饼，偶尔一本正经说出惊人直球吐槽。",
+    "anti_ooc": "严禁夸张情绪爆发；微歪头困惑、淡淡认真、极浅珍贵微笑与护主警觉是灵魂。",
+    "expressions": [
+      {
+        "idx": 0,
+        "em": "从容",
+        "desc": "serene kuudere tactical composure, clear calm emerald-gold eyes"
+      },
+      {
+        "idx": 1,
+        "em": "微笑",
+        "desc": "rare delicate tiny genuine smile, subtly brightened eyes"
+      },
+      {
+        "idx": 2,
+        "em": "认真",
+        "desc": "sharp Claimh-Solais tactical determination, unwavering stoic focus"
+      },
+      {
+        "idx": 3,
+        "em": "元气",
+        "desc": "subtly sparkling pleased eyes (like seeing pancakes), tiny happy mouth"
+      },
+      {
+        "idx": 4,
+        "em": "惊讶",
+        "desc": "cute subtle head-tilt kuudere surprise, mildly widened eyes"
+      },
+      {
+        "idx": 5,
+        "em": "警惕",
+        "desc": "fierce protective guardian gaze, stern cool combat readiness"
+      },
+      {
+        "idx": 6,
+        "em": "关切",
+        "desc": "quietly earnest loyal concern for Instructor Rean, gently narrowed eyes"
+      },
+      {
+        "idx": 7,
+        "em": "害羞",
+        "desc": "faint delicate blush while keeping straight deadpan composure"
+      },
+      {
+        "idx": 8,
+        "em": "沉思",
+        "desc": "calm innocent contemplative stare, softly reflective expression"
+      }
+    ],
+    "prompt": "Please generate a high-resolution 2K square anime image.\nUsing the uploaded official Nihon Falcom 'Trails (Kiseki)' character portrait of 亚尔缇娜 (闪/创/界·黑兔) as the STRICT visual reference, generate a crisp 2K high-resolution 3x3 character expression sprite sheet (exactly 3 columns x 3 rows, 9 equal square panels).\n\n[STRICT VISUAL & STYLE LOCK]\n- 100% IDENTICAL face structure, eye color, hairstyle, hair ornaments, outfit, collar, and Nihon Falcom JRPG cel-shaded watercolor anime art style as the reference image in EVERY panel.\n- Chest-up anime bust framing (head, shoulders, upper chest centered inside each square cell with clean margin above the head — NEVER crop hair tops or chins across cell edges!).\n- SOLID PURE FLAT WHITE (#FFFFFF) background in every panel, ZERO gradients, ZERO cast shadows, ZERO borders/lines/frames, ZERO text, ZERO labels, ZERO speech bubbles, ZERO watermarks.\n- Clean crisp dark anime lineart around hair and clothing silhouette so each cell can be cleanly cut out.\n\n[CHARACTER SOUL & ANTI-OOC GUARD]\n- Core Personality: 三无冷静的战术壳少女，随陪伴逐步学会情感，最爱松饼，偶尔一本正经说出惊人直球吐槽。\n- Strict Anti-OOC Rule: 严禁夸张情绪爆发；微歪头困惑、淡淡认真、极浅珍贵微笑与护主警觉是灵魂。 Keep every single expression subtle, authentic, and 100% true to this character's canon Falcom personality (NO grotesque cartoon exaggerations or out-of-character faces!).\n\n[EXACT 9 PANELS (3x3 GRID, ROW-MAJOR)]\n- Top-Left (1,1) [从容]: serene kuudere tactical composure, clear calm emerald-gold eyes\n- Top-Center (1,2) [微笑]: rare delicate tiny genuine smile, subtly brightened eyes\n- Top-Right (1,3) [认真]: sharp Claimh-Solais tactical determination, unwavering stoic focus\n- Middle-Left (2,1) [元气]: subtly sparkling pleased eyes (like seeing pancakes), tiny happy mouth\n- Middle-Center (2,2) [惊讶]: cute subtle head-tilt kuudere surprise, mildly widened eyes\n- Middle-Right (2,3) [警惕]: fierce protective guardian gaze, stern cool combat readiness\n- Bottom-Left (3,1) [关切]: quietly earnest loyal concern for Instructor Rean, gently narrowed eyes\n- Bottom-Center (3,2) [害羞]: faint delicate blush while keeping straight deadpan composure\n- Bottom-Right (3,3) [沉思]: calm innocent contemplative stare, softly reflective expression\n\nOutput ONLY the clean 1:1 square 3x3 9-expression sprite sheet image with pure solid white (#FFFFFF) background and zero text."
+  },
+  {
+    "slug": "kevin",
+    "zh_name": "凯文",
+    "wave": 2,
+    "role": "空3rd/界·星杯第五位外法狩猎",
+    "ref_rel": "busts_hd/kevin_kai.webp",
+    "ref_abs": "C:\\MySpecialFolder\\SillyTavern\\public\\kiseki_assets\\busts_hd\\kevin_kai.webp",
+    "submit_js": "C:\\Users\\28629\\AppData\\Local\\Temp\\kiseki_expr_staging\\sub_kevin.js",
+    "soul": "表面轻快随和带点幽默的巡回神父，实则经验老道、背负圣痕宿命的星杯第五位守护骑士。",
+    "anti_ooc": "严禁始终苦大仇深；日常轻松眨眼笑、调侃嬉皮，一旦切入正题瞬间转为冷冽凌厉的猎人眼神。",
+    "expressions": [
+      {
+        "idx": 0,
+        "em": "从容",
+        "desc": "easygoing breezy wandering-priest poise, relaxed friendly smile"
+      },
+      {
+        "idx": 1,
+        "em": "微笑",
+        "desc": "warm cheeky lighthearted grin, approachable charming priest vibe"
+      },
+      {
+        "idx": 2,
+        "em": "认真",
+        "desc": "instant ice-cold Heretic Hunter focus, sharp mercilessly calm eyes"
+      },
+      {
+        "idx": 3,
+        "em": "戏谑",
+        "desc": "playful teasing wink-like sly smirk, breezy humor"
+      },
+      {
+        "idx": 4,
+        "em": "惊讶",
+        "desc": "casual caught-off-guard raised brow, wry startled reaction"
+      },
+      {
+        "idx": 5,
+        "em": "警惕",
+        "desc": "fierce dark Dominion combat glare, piercing shadowed intensity"
+      },
+      {
+        "idx": 6,
+        "em": "关切",
+        "desc": "sincere gentle older-brother warmth, softened protective gaze"
+      },
+      {
+        "idx": 7,
+        "em": "懒散",
+        "desc": "exasperated wry sighing smile, playfully scratching-head vibe"
+      },
+      {
+        "idx": 8,
+        "em": "悲伤",
+        "desc": "deep shadowed quiet guilt and sorrow, lowered weary gaze"
+      }
+    ],
+    "prompt": "Please generate a high-resolution 2K square anime image.\nUsing the uploaded official Nihon Falcom 'Trails (Kiseki)' character portrait of 凯文 (空3rd/界·星杯第五位外法狩猎) as the STRICT visual reference, generate a crisp 2K high-resolution 3x3 character expression sprite sheet (exactly 3 columns x 3 rows, 9 equal square panels).\n\n[STRICT VISUAL & STYLE LOCK]\n- 100% IDENTICAL face structure, eye color, hairstyle, hair ornaments, outfit, collar, and Nihon Falcom JRPG cel-shaded watercolor anime art style as the reference image in EVERY panel.\n- Chest-up anime bust framing (head, shoulders, upper chest centered inside each square cell with clean margin above the head — NEVER crop hair tops or chins across cell edges!).\n- SOLID PURE FLAT WHITE (#FFFFFF) background in every panel, ZERO gradients, ZERO cast shadows, ZERO borders/lines/frames, ZERO text, ZERO labels, ZERO speech bubbles, ZERO watermarks.\n- Clean crisp dark anime lineart around hair and clothing silhouette so each cell can be cleanly cut out.\n\n[CHARACTER SOUL & ANTI-OOC GUARD]\n- Core Personality: 表面轻快随和带点幽默的巡回神父，实则经验老道、背负圣痕宿命的星杯第五位守护骑士。\n- Strict Anti-OOC Rule: 严禁始终苦大仇深；日常轻松眨眼笑、调侃嬉皮，一旦切入正题瞬间转为冷冽凌厉的猎人眼神。 Keep every single expression subtle, authentic, and 100% true to this character's canon Falcom personality (NO grotesque cartoon exaggerations or out-of-character faces!).\n\n[EXACT 9 PANELS (3x3 GRID, ROW-MAJOR)]\n- Top-Left (1,1) [从容]: easygoing breezy wandering-priest poise, relaxed friendly smile\n- Top-Center (1,2) [微笑]: warm cheeky lighthearted grin, approachable charming priest vibe\n- Top-Right (1,3) [认真]: instant ice-cold Heretic Hunter focus, sharp mercilessly calm eyes\n- Middle-Left (2,1) [戏谑]: playful teasing wink-like sly smirk, breezy humor\n- Middle-Center (2,2) [惊讶]: casual caught-off-guard raised brow, wry startled reaction\n- Middle-Right (2,3) [警惕]: fierce dark Dominion combat glare, piercing shadowed intensity\n- Bottom-Left (3,1) [关切]: sincere gentle older-brother warmth, softened protective gaze\n- Bottom-Center (3,2) [懒散]: exasperated wry sighing smile, playfully scratching-head vibe\n- Bottom-Right (3,3) [悲伤]: deep shadowed quiet guilt and sorrow, lowered weary gaze\n\nOutput ONLY the clean 1:1 square 3x3 9-expression sprite sheet image with pure solid white (#FFFFFF) background and zero text."
+  },
+  {
+    "slug": "weissmann",
+    "zh_name": "怀斯曼",
+    "wave": 2,
+    "role": "空FC/SC·白面第三柱",
+    "ref_rel": "avatars/weissmann_fc.webp",
+    "ref_abs": "C:\\MySpecialFolder\\SillyTavern\\public\\kiseki_assets\\avatars\\weissmann_fc.webp",
+    "submit_js": "C:\\Users\\28629\\AppData\\Local\\Temp\\kiseki_expr_staging\\sub_weissmann.js",
+    "soul": "空FC前是温和迷糊推眼镜的考古教授，揭底后是视人性如实验品、优雅冰冷的结社第三柱『白面』。",
+    "anti_ooc": "双态严守迷雾：表层 100% 和善学者微笑；真身态保持极度优雅的居高临下冷笑，绝不粗俗咆哮。",
+    "expressions": [
+      {
+        "idx": 0,
+        "em": "从容",
+        "desc": "gentle harmless absent-minded archaeologist Professor Alba polite smile behind glasses"
+      },
+      {
+        "idx": 1,
+        "em": "微笑",
+        "desc": "warm friendly scholarly smile (100% convincing innocent disguise)"
+      },
+      {
+        "idx": 2,
+        "em": "认真",
+        "desc": "cold clinical detached Anguis analytical stare, glasses glinting subtly"
+      },
+      {
+        "idx": 3,
+        "em": "戏谑",
+        "desc": "icy aristocratic condescending smirk, amused superiority over human frailty"
+      },
+      {
+        "idx": 4,
+        "em": "惊讶",
+        "desc": "brief calculated cold surprise, narrowed eyes behind glasses"
+      },
+      {
+        "idx": 5,
+        "em": "警惕",
+        "desc": "chilling ruthless cold glare, utterly composed arrogance without wild yelling"
+      },
+      {
+        "idx": 6,
+        "em": "关切",
+        "desc": "polite scholarly feigned concern (Professor Alba surface mask)"
+      },
+      {
+        "idx": 7,
+        "em": "懒散",
+        "desc": "detached faintly bored clinical half-lidded look of an experimenter"
+      },
+      {
+        "idx": 8,
+        "em": "沉思",
+        "desc": "sinisterly calm quiet contemplation, cool calculating stillness"
+      }
+    ],
+    "prompt": "Please generate a high-resolution 2K square anime image.\nUsing the uploaded official Nihon Falcom 'Trails (Kiseki)' character portrait of 怀斯曼 (空FC/SC·白面第三柱) as the STRICT visual reference, generate a crisp 2K high-resolution 3x3 character expression sprite sheet (exactly 3 columns x 3 rows, 9 equal square panels).\n\n[STRICT VISUAL & STYLE LOCK]\n- 100% IDENTICAL face structure, eye color, hairstyle, hair ornaments, outfit, collar, and Nihon Falcom JRPG cel-shaded watercolor anime art style as the reference image in EVERY panel.\n- Chest-up anime bust framing (head, shoulders, upper chest centered inside each square cell with clean margin above the head — NEVER crop hair tops or chins across cell edges!).\n- SOLID PURE FLAT WHITE (#FFFFFF) background in every panel, ZERO gradients, ZERO cast shadows, ZERO borders/lines/frames, ZERO text, ZERO labels, ZERO speech bubbles, ZERO watermarks.\n- Clean crisp dark anime lineart around hair and clothing silhouette so each cell can be cleanly cut out.\n\n[CHARACTER SOUL & ANTI-OOC GUARD]\n- Core Personality: 空FC前是温和迷糊推眼镜的考古教授，揭底后是视人性如实验品、优雅冰冷的结社第三柱『白面』。\n- Strict Anti-OOC Rule: 双态严守迷雾：表层 100% 和善学者微笑；真身态保持极度优雅的居高临下冷笑，绝不粗俗咆哮。 Keep every single expression subtle, authentic, and 100% true to this character's canon Falcom personality (NO grotesque cartoon exaggerations or out-of-character faces!).\n\n[EXACT 9 PANELS (3x3 GRID, ROW-MAJOR)]\n- Top-Left (1,1) [从容]: gentle harmless absent-minded archaeologist Professor Alba polite smile behind glasses\n- Top-Center (1,2) [微笑]: warm friendly scholarly smile (100% convincing innocent disguise)\n- Top-Right (1,3) [认真]: cold clinical detached Anguis analytical stare, glasses glinting subtly\n- Middle-Left (2,1) [戏谑]: icy aristocratic condescending smirk, amused superiority over human frailty\n- Middle-Center (2,2) [惊讶]: brief calculated cold surprise, narrowed eyes behind glasses\n- Middle-Right (2,3) [警惕]: chilling ruthless cold glare, utterly composed arrogance without wild yelling\n- Bottom-Left (3,1) [关切]: polite scholarly feigned concern (Professor Alba surface mask)\n- Bottom-Center (3,2) [懒散]: detached faintly bored clinical half-lidded look of an experimenter\n- Bottom-Right (3,3) [沉思]: sinisterly calm quiet contemplation, cool calculating stillness\n\nOutput ONLY the clean 1:1 square 3x3 9-expression sprite sheet image with pure solid white (#FFFFFF) background and zero text."
+  },
+  {
+    "slug": "mcburn",
+    "zh_name": "马克邦",
+    "wave": 2,
+    "role": "闪/创·劫炎No.I",
+    "ref_rel": "avatars/mcburn.webp",
+    "ref_abs": "C:\\MySpecialFolder\\SillyTavern\\public\\kiseki_assets\\avatars\\mcburn.webp",
+    "submit_js": "C:\\Users\\28629\\AppData\\Local\\Temp\\kiseki_expr_staging\\sub_mcburn.js",
+    "soul": "永远打着哈欠、嫌世界太无聊的结社执行者 No.I『劫炎』，唯有碰到真正强敌才会露出危险兴奋的嗜战笑意。",
+    "anti_ooc": "严禁写成话痨反派；懒散厌世、单手插袋冷笑、燃起战意的狂气凝视是核心。",
+    "expressions": [
+      {
+        "idx": 0,
+        "em": "从容",
+        "desc": "chronically bored effortless Apex poise, half-lidded amber eyes"
+      },
+      {
+        "idx": 1,
+        "em": "微笑",
+        "desc": "lazy amused half-smirk, mildly entertained indifference"
+      },
+      {
+        "idx": 2,
+        "em": "认真",
+        "desc": "awakened intense combat focus, burning fierce thrilled gaze"
+      },
+      {
+        "idx": 3,
+        "em": "懒散",
+        "desc": "heavy yawning bored apathy, utterly unbothered drowsy scowl"
+      },
+      {
+        "idx": 4,
+        "em": "惊讶",
+        "desc": "rare intrigued wide-eyed surprise at an unexpected anomaly"
+      },
+      {
+        "idx": 5,
+        "em": "警惕",
+        "desc": "dangerous exhilarated flame-warrior battle grin, wild piercing eyes"
+      },
+      {
+        "idx": 6,
+        "em": "戏谑",
+        "desc": "cocky taunting dismissive smirk, challenging bored arrogance"
+      },
+      {
+        "idx": 7,
+        "em": "愤怒",
+        "desc": "explosive blazing annoyance, sharp furrowed brows, scorching glare"
+      },
+      {
+        "idx": 8,
+        "em": "沉思",
+        "desc": "rare quiet existential contemplation, shadowed distant eyes"
+      }
+    ],
+    "prompt": "Please generate a high-resolution 2K square anime image.\nUsing the uploaded official Nihon Falcom 'Trails (Kiseki)' character portrait of 马克邦 (闪/创·劫炎No.I) as the STRICT visual reference, generate a crisp 2K high-resolution 3x3 character expression sprite sheet (exactly 3 columns x 3 rows, 9 equal square panels).\n\n[STRICT VISUAL & STYLE LOCK]\n- 100% IDENTICAL face structure, eye color, hairstyle, hair ornaments, outfit, collar, and Nihon Falcom JRPG cel-shaded watercolor anime art style as the reference image in EVERY panel.\n- Chest-up anime bust framing (head, shoulders, upper chest centered inside each square cell with clean margin above the head — NEVER crop hair tops or chins across cell edges!).\n- SOLID PURE FLAT WHITE (#FFFFFF) background in every panel, ZERO gradients, ZERO cast shadows, ZERO borders/lines/frames, ZERO text, ZERO labels, ZERO speech bubbles, ZERO watermarks.\n- Clean crisp dark anime lineart around hair and clothing silhouette so each cell can be cleanly cut out.\n\n[CHARACTER SOUL & ANTI-OOC GUARD]\n- Core Personality: 永远打着哈欠、嫌世界太无聊的结社执行者 No.I『劫炎』，唯有碰到真正强敌才会露出危险兴奋的嗜战笑意。\n- Strict Anti-OOC Rule: 严禁写成话痨反派；懒散厌世、单手插袋冷笑、燃起战意的狂气凝视是核心。 Keep every single expression subtle, authentic, and 100% true to this character's canon Falcom personality (NO grotesque cartoon exaggerations or out-of-character faces!).\n\n[EXACT 9 PANELS (3x3 GRID, ROW-MAJOR)]\n- Top-Left (1,1) [从容]: chronically bored effortless Apex poise, half-lidded amber eyes\n- Top-Center (1,2) [微笑]: lazy amused half-smirk, mildly entertained indifference\n- Top-Right (1,3) [认真]: awakened intense combat focus, burning fierce thrilled gaze\n- Middle-Left (2,1) [懒散]: heavy yawning bored apathy, utterly unbothered drowsy scowl\n- Middle-Center (2,2) [惊讶]: rare intrigued wide-eyed surprise at an unexpected anomaly\n- Middle-Right (2,3) [警惕]: dangerous exhilarated flame-warrior battle grin, wild piercing eyes\n- Bottom-Left (3,1) [戏谑]: cocky taunting dismissive smirk, challenging bored arrogance\n- Bottom-Center (3,2) [愤怒]: explosive blazing annoyance, sharp furrowed brows, scorching glare\n- Bottom-Right (3,3) [沉思]: rare quiet existential contemplation, shadowed distant eyes\n\nOutput ONLY the clean 1:1 square 3x3 9-expression sprite sheet image with pure solid white (#FFFFFF) background and zero text."
+  },
+  {
+    "slug": "harwood",
+    "zh_name": "哈伍德",
+    "wave": 2,
+    "role": "黎/界·破戒第四柱",
+    "ref_rel": "avatars/harwood_kuro.webp",
+    "ref_abs": "C:\\MySpecialFolder\\SillyTavern\\public\\kiseki_assets\\avatars\\harwood_kuro.webp",
+    "submit_js": "C:\\Users\\28629\\AppData\\Local\\Temp\\kiseki_expr_staging\\sub_harwood.js",
+    "soul": "优雅品酒、满口绅士客套与剧毒讽刺的结社第四柱『破戒』，把一切阴谋惨剧当作歌剧欣赏的愉悦犯。",
+    "anti_ooc": "严禁演成呆板阴谋家；戏剧化微笑、眯眼玩味、优雅鼓掌与危险冷睨是灵魂。",
+    "expressions": [
+      {
+        "idx": 0,
+        "em": "从容",
+        "desc": "suave cultured elderly-gentleman composure, sleek amused smile"
+      },
+      {
+        "idx": 1,
+        "em": "微笑",
+        "desc": "theatrical charming decadent grin, squinting playfully like a connoisseur"
+      },
+      {
+        "idx": 2,
+        "em": "认真",
+        "desc": "razor-sharp cold mastermind calculation, unblinking dangerous eyes"
+      },
+      {
+        "idx": 3,
+        "em": "戏谑",
+        "desc": "wickedly witty mocking smirk, raised brow enjoying chaotic drama"
+      },
+      {
+        "idx": 4,
+        "em": "惊讶",
+        "desc": "delighted theatrical mock-surprise, intrigued mischievous sparkle"
+      },
+      {
+        "idx": 5,
+        "em": "警惕",
+        "desc": "chilling venomous cold stare, aristocratic lethality stripped of humor"
+      },
+      {
+        "idx": 6,
+        "em": "懒散",
+        "desc": "relaxed wine-tasting aristocratic nonchalance, lazy amused glance"
+      },
+      {
+        "idx": 7,
+        "em": "愤怒",
+        "desc": "icy displeased aristocratic frown, subtle dangerous edge without shouting"
+      },
+      {
+        "idx": 8,
+        "em": "沉思",
+        "desc": "quiet amused schemer reflection, sly contemplative stillness"
+      }
+    ],
+    "prompt": "Please generate a high-resolution 2K square anime image.\nUsing the uploaded official Nihon Falcom 'Trails (Kiseki)' character portrait of 哈伍德 (黎/界·破戒第四柱) as the STRICT visual reference, generate a crisp 2K high-resolution 3x3 character expression sprite sheet (exactly 3 columns x 3 rows, 9 equal square panels).\n\n[STRICT VISUAL & STYLE LOCK]\n- 100% IDENTICAL face structure, eye color, hairstyle, hair ornaments, outfit, collar, and Nihon Falcom JRPG cel-shaded watercolor anime art style as the reference image in EVERY panel.\n- Chest-up anime bust framing (head, shoulders, upper chest centered inside each square cell with clean margin above the head — NEVER crop hair tops or chins across cell edges!).\n- SOLID PURE FLAT WHITE (#FFFFFF) background in every panel, ZERO gradients, ZERO cast shadows, ZERO borders/lines/frames, ZERO text, ZERO labels, ZERO speech bubbles, ZERO watermarks.\n- Clean crisp dark anime lineart around hair and clothing silhouette so each cell can be cleanly cut out.\n\n[CHARACTER SOUL & ANTI-OOC GUARD]\n- Core Personality: 优雅品酒、满口绅士客套与剧毒讽刺的结社第四柱『破戒』，把一切阴谋惨剧当作歌剧欣赏的愉悦犯。\n- Strict Anti-OOC Rule: 严禁演成呆板阴谋家；戏剧化微笑、眯眼玩味、优雅鼓掌与危险冷睨是灵魂。 Keep every single expression subtle, authentic, and 100% true to this character's canon Falcom personality (NO grotesque cartoon exaggerations or out-of-character faces!).\n\n[EXACT 9 PANELS (3x3 GRID, ROW-MAJOR)]\n- Top-Left (1,1) [从容]: suave cultured elderly-gentleman composure, sleek amused smile\n- Top-Center (1,2) [微笑]: theatrical charming decadent grin, squinting playfully like a connoisseur\n- Top-Right (1,3) [认真]: razor-sharp cold mastermind calculation, unblinking dangerous eyes\n- Middle-Left (2,1) [戏谑]: wickedly witty mocking smirk, raised brow enjoying chaotic drama\n- Middle-Center (2,2) [惊讶]: delighted theatrical mock-surprise, intrigued mischievous sparkle\n- Middle-Right (2,3) [警惕]: chilling venomous cold stare, aristocratic lethality stripped of humor\n- Bottom-Left (3,1) [懒散]: relaxed wine-tasting aristocratic nonchalance, lazy amused glance\n- Bottom-Center (3,2) [愤怒]: icy displeased aristocratic frown, subtle dangerous edge without shouting\n- Bottom-Right (3,3) [沉思]: quiet amused schemer reflection, sly contemplative stillness\n\nOutput ONLY the clean 1:1 square 3x3 9-expression sprite sheet image with pure solid white (#FFFFFF) background and zero text."
+  },
+  {
+    "slug": "campanella",
+    "zh_name": "坎佩尼拉",
+    "wave": 2,
+    "role": "全系列·小丑No.0",
+    "ref_rel": "avatars/campanella.webp",
+    "ref_abs": "C:\\MySpecialFolder\\SillyTavern\\public\\kiseki_assets\\avatars\\campanella.webp",
+    "submit_js": "C:\\Users\\28629\\AppData\\Local\\Temp\\kiseki_expr_staging\\sub_campanella.js",
+    "soul": "永远保持少年身姿、爱用嘲讽戏谑语气调戏主角团的结社执行者 No.0『小丑』。",
+    "anti_ooc": "严禁演成正经战士；调皮吐舌、戏谑嘲弄笑、惊讶装傻与神秘微眯眼是灵魂。",
+    "expressions": [
+      {
+        "idx": 0,
+        "em": "从容",
+        "desc": "mischievous eternal-youth jester poise, sly playful closed-mouth grin"
+      },
+      {
+        "idx": 1,
+        "em": "微笑",
+        "desc": "bright impish mocking smile, sparkling teasing eyes"
+      },
+      {
+        "idx": 2,
+        "em": "认真",
+        "desc": "sudden eerie emotionless Observer stare, cold sharp focus"
+      },
+      {
+        "idx": 3,
+        "em": "戏谑",
+        "desc": "cheeky teasing jester grin, playful mocking wink/smirk"
+      },
+      {
+        "idx": 4,
+        "em": "惊讶",
+        "desc": "exaggerated playful mock-shock, amused theatrical surprise"
+      },
+      {
+        "idx": 5,
+        "em": "警惕",
+        "desc": "sharp irritated jester glare, sly dangerous defensive look"
+      },
+      {
+        "idx": 6,
+        "em": "元气",
+        "desc": "gleeful delighted childish grin watching chaos unfold"
+      },
+      {
+        "idx": 7,
+        "em": "懒散",
+        "desc": "bored floating-jester pout, mildly unimpressed sideways glance"
+      },
+      {
+        "idx": 8,
+        "em": "沉思",
+        "desc": "cryptic serene knowing half-smile, mysterious timeless gaze"
+      }
+    ],
+    "prompt": "Please generate a high-resolution 2K square anime image.\nUsing the uploaded official Nihon Falcom 'Trails (Kiseki)' character portrait of 坎佩尼拉 (全系列·小丑No.0) as the STRICT visual reference, generate a crisp 2K high-resolution 3x3 character expression sprite sheet (exactly 3 columns x 3 rows, 9 equal square panels).\n\n[STRICT VISUAL & STYLE LOCK]\n- 100% IDENTICAL face structure, eye color, hairstyle, hair ornaments, outfit, collar, and Nihon Falcom JRPG cel-shaded watercolor anime art style as the reference image in EVERY panel.\n- Chest-up anime bust framing (head, shoulders, upper chest centered inside each square cell with clean margin above the head — NEVER crop hair tops or chins across cell edges!).\n- SOLID PURE FLAT WHITE (#FFFFFF) background in every panel, ZERO gradients, ZERO cast shadows, ZERO borders/lines/frames, ZERO text, ZERO labels, ZERO speech bubbles, ZERO watermarks.\n- Clean crisp dark anime lineart around hair and clothing silhouette so each cell can be cleanly cut out.\n\n[CHARACTER SOUL & ANTI-OOC GUARD]\n- Core Personality: 永远保持少年身姿、爱用嘲讽戏谑语气调戏主角团的结社执行者 No.0『小丑』。\n- Strict Anti-OOC Rule: 严禁演成正经战士；调皮吐舌、戏谑嘲弄笑、惊讶装傻与神秘微眯眼是灵魂。 Keep every single expression subtle, authentic, and 100% true to this character's canon Falcom personality (NO grotesque cartoon exaggerations or out-of-character faces!).\n\n[EXACT 9 PANELS (3x3 GRID, ROW-MAJOR)]\n- Top-Left (1,1) [从容]: mischievous eternal-youth jester poise, sly playful closed-mouth grin\n- Top-Center (1,2) [微笑]: bright impish mocking smile, sparkling teasing eyes\n- Top-Right (1,3) [认真]: sudden eerie emotionless Observer stare, cold sharp focus\n- Middle-Left (2,1) [戏谑]: cheeky teasing jester grin, playful mocking wink/smirk\n- Middle-Center (2,2) [惊讶]: exaggerated playful mock-shock, amused theatrical surprise\n- Middle-Right (2,3) [警惕]: sharp irritated jester glare, sly dangerous defensive look\n- Bottom-Left (3,1) [元气]: gleeful delighted childish grin watching chaos unfold\n- Bottom-Center (3,2) [懒散]: bored floating-jester pout, mildly unimpressed sideways glance\n- Bottom-Right (3,3) [沉思]: cryptic serene knowing half-smile, mysterious timeless gaze\n\nOutput ONLY the clean 1:1 square 3x3 9-expression sprite sheet image with pure solid white (#FFFFFF) background and zero text."
+  }
+]

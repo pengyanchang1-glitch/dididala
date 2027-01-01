@@ -1,0 +1,1515 @@
+[
+  {
+    "id": "kiseki-v9-00a",
+    "scriptName": "KISEKI-V9-00a 清除零宽字符与CR换行",
+    "findRegex": "/[\\u200B-\\u200D\\uFEFF\\r]/g",
+    "replaceString": "",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-00b",
+    "scriptName": "KISEKI-V9-00b 剥离外层误包代码围栏",
+    "findRegex": "/^\\s*```(?:html|markdown|text)?\\s*\\n([\\s\\S]*?)\\n\\s*```\\s*$/gm",
+    "replaceString": "$1",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-00c1",
+    "scriptName": "KISEKI-V9-00c1 剥离行首缩进空格",
+    "findRegex": "/^[ \\t]+(?=»|>>|》)/gm",
+    "replaceString": "",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-00c2",
+    "scriptName": "KISEKI-V9-00c2 剥离行首列表符与粗体短标签",
+    "findRegex": "/^(?:[-*•>][ \\t]*)?(?:\\*\\*)?(?=»|>>|》)/gm",
+    "replaceString": "",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-00d",
+    "scriptName": "KISEKI-V9-00d 归一化双尖括号与标签首竖线",
+    "findRegex": "/^(?:>>|》|»)[ \\t]*([A-Z0-9_]+)[ \\t]*[|｜]/gm",
+    "replaceString": "»$1|",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-00e",
+    "scriptName": "KISEKI-V9-00e 归一化无参闭合短标签",
+    "findRegex": "/^(?:>>|》|»)[ \\t]*([A-Z0-9_]+)[ \\t]*$/gm",
+    "replaceString": "»$1",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-00f1",
+    "scriptName": "KISEKI-V9-00f1 短标签全角竖线归一化 Pass 1",
+    "findRegex": "/^(»[^｜\\n]*)｜([^｜\\n]*)｜([^｜\\n]*)｜([^｜\\n]*)｜/gm",
+    "replaceString": "$1|$2|$3|$4|",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-00f2",
+    "scriptName": "KISEKI-V9-00f2 短标签全角竖线归一化 Pass 2",
+    "findRegex": "/^(»[^｜\\n]*)｜([^｜\\n]*)｜([^｜\\n]*)｜([^｜\\n]*)｜/gm",
+    "replaceString": "$1|$2|$3|$4|",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-00f3",
+    "scriptName": "KISEKI-V9-00f3 短标签全角竖线归一化 Pass 3",
+    "findRegex": "/^(»[^｜\\n]*)｜([^｜\\n]*)｜([^｜\\n]*)｜([^｜\\n]*)｜/gm",
+    "replaceString": "$1|$2|$3|$4|",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-00f4",
+    "scriptName": "KISEKI-V9-00f4 短标签全角竖线归一化 Pass 4",
+    "findRegex": "/^(»[^｜\\n]*)｜([^｜\\n]*)｜([^｜\\n]*)｜([^｜\\n]*)｜/gm",
+    "replaceString": "$1|$2|$3|$4|",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-00f5",
+    "scriptName": "KISEKI-V9-00f5 短标签残余全角竖线归一化 A",
+    "findRegex": "/^(»[^｜\\n]*)｜([^｜\\n]*)｜/gm",
+    "replaceString": "$1|$2|",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-00f6",
+    "scriptName": "KISEKI-V9-00f6 短标签残余全角竖线归一化 B",
+    "findRegex": "/^(»[^｜\\n]*)｜/gm",
+    "replaceString": "$1|",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-00q1",
+    "scriptName": "KISEKI-V9-00q1 选项与快捷回复半角双引号防截断 Pass 1",
+    "findRegex": "/^(»(?:ACT|CHAT_REPLY)\\|[^\"\\n]*)\"([^\"\\n]*)\"/gm",
+    "replaceString": "$1「$2」",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-00q2",
+    "scriptName": "KISEKI-V9-00q2 选项与快捷回复半角双引号防截断 Pass 2",
+    "findRegex": "/^(»(?:ACT|CHAT_REPLY)\\|[^\"\\n]*)\"([^\"\\n]*)\"/gm",
+    "replaceString": "$1「$2」",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-00q3",
+    "scriptName": "KISEKI-V9-00q3 选项与快捷回复半角双引号防截断 Pass 3",
+    "findRegex": "/^(»(?:ACT|CHAT_REPLY)\\|[^\"\\n]*)\"([^\"\\n]*)\"/gm",
+    "replaceString": "$1「$2」",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-00g",
+    "scriptName": "KISEKI-V9-00g 自动包裹 kai7-shell 并打上 data-era 六作主题自动触发锚点",
+    "findRegex": "/^(»HEAD\\|([^|\\n]+)\\|[\\s\\S]*?»FOOT\\|[^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-shell\" data-era=\"$2\">\n$1\n</div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-01a",
+    "scriptName": "KISEKI-V9-01a 六作星穹片头 »HEAD (7栏)",
+    "findRegex": "/^»HEAD\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<header class=\"kai7-head\" data-ks-org=\"$1\"><div class=\"kai7-hd-cal\"><span>ORBITAL TELEMETRY // ZEMURIA CONTINENTAL GRID</span><span>$1</span></div><div class=\"kai7-hd-top\"><div class=\"kai7-hd-l\"><div class=\"kai7-crest\"></div><div><div class=\"kai7-hd-eye\">$1</div><div class=\"kai7-hd-loc\">$2</div><div class=\"kai7-hd-sub\">$3</div></div></div></div><div class=\"kai7-hd-strip\"><div class=\"kai7-hs-cell\"><div class=\"kai7-hs-ico ix\"></div><div><small>RANK // 身份阶级</small><b>$4</b></div></div><div class=\"kai7-hs-cell\"><div class=\"kai7-hs-ico isp\"></div><div><small>POINTS // 评价点数</small><b>$5</b></div></div><div class=\"kai7-hs-cell\"><div class=\"kai7-hs-ico im\"></div><div><small>MIRA // 持有资金</small><b>$6</b></div></div><div class=\"kai7-hs-cell\"><div class=\"kai7-hs-ico ilgc\"></div><div><small>STATUS // 阵营态势</small><b>$7</b></div></div></div></header>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-02a",
+    "scriptName": "KISEKI-V9-02a 状态锁开 »LOCK_OPEN (默认折叠)",
+    "findRegex": "/^»LOCK_OPEN(?:\\|([^\\n]+))?$/gm",
+    "replaceString": "<details class=\"kai7-fold\"><summary><span class=\"kai7-sum-l\"><span class=\"kai7-tag\">SYSTEM LOCK</span><span class=\"kai7-sum-t\">塞姆利亚 26 项迷雾黑箱与缓冲桥自检锁 · $1</span></span><span class=\"kai7-sum-h\">展开审计 ▾</span></summary><div class=\"kai7-lock-body\">",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-02b",
+    "scriptName": "KISEKI-V9-02b 状态锁分组头 »LKH_x",
+    "findRegex": "/^»LKH_([0-9A-Z]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-lkh\">LOCK $1 // $2</div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-02c",
+    "scriptName": "KISEKI-V9-02c 状态锁核验行 »LK_xx",
+    "findRegex": "/^»LK_([0-9A-Z]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-lk-row\"><span class=\"kai7-lk-id\">LK-$1</span><span>$2</span></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-02d",
+    "scriptName": "KISEKI-V9-02d 状态锁闭 »LOCK_CLOSE",
+    "findRegex": "/^»LOCK_CLOSE$/gm",
+    "replaceString": "</div></details>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-03a",
+    "scriptName": "KISEKI-V9-03a 全大陆三层战术地图开 »MAP",
+    "findRegex": "/^»MAP\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<section class=\"kai7-map-wrap\"><div class=\"kai7-map-toolbar\"><span class=\"kai7-map-tb-tag\">ZEMURIA ORBAL ATLAS // 原厂中地图 · 大区细分 · 4K塞姆利亚全图</span><div class=\"kai7-map-ctrls\"><details class=\"kai7-mbtn mb-old\" name=\"kai9map\" open><summary>✦ 中地图</summary></details><details class=\"kai7-mbtn mb-sub\" name=\"kai9map\"><summary>细分图</summary></details><span class=\"kai7-map-sep\"></span><details class=\"kai7-mbtn mb-atlas mb-world\" name=\"kai9map\"><summary>✦ 大地图·塞姆利亚</summary></details><details class=\"kai7-mbtn mb-atlas mb-liberl\" name=\"kai9map\"><summary>利贝尔</summary></details><details class=\"kai7-mbtn mb-atlas mb-crossbell\" name=\"kai9map\"><summary>克州</summary></details><details class=\"kai7-mbtn mb-atlas mb-erebonia\" name=\"kai9map\"><summary>帝国</summary></details><details class=\"kai7-mbtn mb-atlas mb-calvard\" name=\"kai9map\"><summary>共和国</summary></details><details class=\"kai7-pure\"><summary>纯享图</summary></details></div></div><div class=\"kai7-map-stage\" data-ks-loc=\"$1\"><div class=\"kai7-map-plaque\"><b>$2</b><small>$3</small></div><div class=\"kai7-map-layer ly-sub\"><div class=\"kai7-map-layer-cap\">✦ 大区核心细分图（高精原图）</div></div><div class=\"kai7-map-layer ly-world\"><div class=\"kai7-map-layer-cap\">✦ 塞姆利亚大陆全图 · 4K 典藏整合</div></div><div class=\"kai7-map-layer ly-liberl\"><div class=\"kai7-map-layer-cap\">✦ 利贝尔王国全境图</div></div><div class=\"kai7-map-layer ly-crossbell\"><div class=\"kai7-map-layer-cap\">✦ 克洛斯贝尔自治州全境图</div></div><div class=\"kai7-map-layer ly-erebonia\"><div class=\"kai7-map-layer-cap\">✦ 埃雷波尼亚帝国全境图</div></div><div class=\"kai7-map-layer ly-calvard\"><div class=\"kai7-map-layer-cap\">✦ 卡尔瓦德共和国全境图</div></div><div class=\"kai7-map-cap\">$4</div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-03b",
+    "scriptName": "KISEKI-V9-03b 地图同行胶囊(3人) »PIN_GROUP",
+    "findRegex": "/^»PIN_GROUP\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-pin-grp\" tabindex=\"0\" style=\"left:$1%;top:$2%\"><div class=\"kai7-grp-avas\"><div class=\"kai7-pin-ava\" data-ks-char=\"$3\"></div><div class=\"kai7-pin-ava\" data-ks-char=\"$4\"></div><div class=\"kai7-pin-ava\" data-ks-char=\"$5\"></div></div><div class=\"kai7-pin-lbl\">$6</div><div class=\"kai7-pin-tip\"><b>$6</b><span>$7</span></div></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-03c",
+    "scriptName": "KISEKI-V9-03c 地图同行胶囊(2人) »PIN_GROUP",
+    "findRegex": "/^»PIN_GROUP\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-pin-grp\" tabindex=\"0\" style=\"left:$1%;top:$2%\"><div class=\"kai7-grp-avas\"><div class=\"kai7-pin-ava\" data-ks-char=\"$3\"></div><div class=\"kai7-pin-ava\" data-ks-char=\"$4\"></div></div><div class=\"kai7-pin-lbl\">$5</div><div class=\"kai7-pin-tip\"><b>$5</b><span>$6</span></div></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-03d",
+    "scriptName": "KISEKI-V9-03d 地图单人标点 »PIN_CHAR",
+    "findRegex": "/^»PIN_CHAR\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-pin\" tabindex=\"0\" style=\"left:$1%;top:$2%\"><div class=\"kai7-pin-ava\" data-ks-char=\"$3\"></div><div class=\"kai7-pin-lbl\">$4</div><div class=\"kai7-pin-tip\"><b>$4</b><span>$5</span></div></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-03e",
+    "scriptName": "KISEKI-V9-03e 地图委托菱形标 »PIN_QUEST (BP/DP/AP/RP/4spg)",
+    "findRegex": "/^»PIN_QUEST\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-pin tip-r\" data-kind=\"spg\" tabindex=\"0\" style=\"left:$1%;top:$2%\"><div class=\"kai7-pin-ava\"><span>$3</span></div><div class=\"kai7-pin-lbl\">$4</div><div class=\"kai7-pin-tip\"><b>$3 委托 · $4</b><span>$5</span></div></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-03f",
+    "scriptName": "KISEKI-V9-03f 地图底栏与闭合 »MAP_DOCK (3栏)",
+    "findRegex": "/^»MAP_DOCK\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "</div><div class=\"kai7-map-dock\"><div class=\"kai7-dock-c\"><small>$1</small><span>$2</span></div><div class=\"kai7-dock-c\"><small>$3</small><span>$4</span></div><div class=\"kai7-dock-c\"><small>$5</small><span>$6</span></div></div></section>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-04a",
+    "scriptName": "KISEKI-V9-04a 剧情导览开 »NAVI_OPEN (默认折叠)",
+    "findRegex": "/^»NAVI_OPEN(?:\\|([^\\n]+))?$/gm",
+    "replaceString": "<details class=\"kai7-fold\"><summary><span class=\"kai7-sum-l\"><span class=\"kai7-tag cyan\">NAVI RADAR</span><span class=\"kai7-sum-t\">大陆局势导览与世界线偏离总账 · $1</span></span><span class=\"kai7-sum-h\">展开态势 ▾</span></summary><div class=\"kai7-navi-deck\">",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-04b",
+    "scriptName": "KISEKI-V9-04b 导览项 »NAVI",
+    "findRegex": "/^»NAVI\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-navi-row\"><div class=\"kai7-navi-k\">$1</div><div class=\"kai7-navi-v\">$2</div></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-04c",
+    "scriptName": "KISEKI-V9-04c 三级偏离总账 »NAVI_DIV",
+    "findRegex": "/^»NAVI_DIV\\|([^|\\n]+)\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-navi-row nr-div\"><div class=\"kai7-navi-k\">04 // 三级世界线偏离总账</div><div class=\"kai7-div-grid\"><div><small>基础设定变动</small><span>$1</span></div><div><small>人物变动</small><span>$2</span></div><div><small>大事件变动</small><span>$3</span></div></div></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-04d",
+    "scriptName": "KISEKI-V9-04d 剧情导览闭 »NAVI_CLOSE",
+    "findRegex": "/^»NAVI_CLOSE$/gm",
+    "replaceString": "</div></details>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-05a",
+    "scriptName": "KISEKI-V9-05a 正文剧场开 »STORY_OPEN",
+    "findRegex": "/^»STORY_OPEN\\|([^|\\n]+)\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<article class=\"kai7-story\"><div class=\"kai7-story-hd\" data-ks-loc=\"$1\"><div><div class=\"kai7-story-en\">$2</div><div class=\"kai7-story-zh\">$3</div></div><div class=\"kai7-vn-ctrl\"><span>LOG</span><span>AUTO</span><span>ORBAL</span></div></div><div class=\"kai7-story-body\">",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-05b",
+    "scriptName": "KISEKI-V9-05b 委托触发横条 »QUEST_BAR",
+    "findRegex": "/^»QUEST_BAR\\|([^|\\n]+)\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-spg\"><div><span class=\"kai7-tag gold\" style=\"margin-right:8px\">$1</span><strong>$2</strong></div><span class=\"kai7-spg-meta\">$3</span></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-05c",
+    "scriptName": "KISEKI-V9-05c 话题解锁条 »TOPIC_BAR",
+    "findRegex": "/^»TOPIC_BAR\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-topic\"><span class=\"kai7-tag cyan\">TOPIC</span><span>$1</span></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-05d",
+    "scriptName": "KISEKI-V9-05d 正文叙事段落 »P",
+    "findRegex": "/^»P\\|([^\\n]+)$/gm",
+    "replaceString": "<p class=\"kai7-p\">$1</p>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-05e",
+    "scriptName": "KISEKI-V9-05e 同伴对白 5栏 »D",
+    "findRegex": "/^»D\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]*)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-dlg\" data-em=\"$3\"><div class=\"kai7-dlg-bust\" data-ks-char=\"$1\"><span class=\"kai7-dlg-react\">$4</span></div><div class=\"kai7-dlg-card\"><div class=\"kai7-dlg-plate\"><span><span class=\"kai7-dlg-nm\">$1</span><span class=\"kai7-dlg-rl\">$2</span></span></div><span class=\"kai7-dlg-em\">$3</span><div class=\"kai7-dlg-txt\">$5</div></div></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-05f",
+    "scriptName": "KISEKI-V9-05f 同伴对白 4栏容错 »D",
+    "findRegex": "/^»D\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-dlg\" data-em=\"$3\"><div class=\"kai7-dlg-bust\" data-ks-char=\"$1\"></div><div class=\"kai7-dlg-card\"><div class=\"kai7-dlg-plate\"><span><span class=\"kai7-dlg-nm\">$1</span><span class=\"kai7-dlg-rl\">$2</span></span></div><span class=\"kai7-dlg-em\">$3</span><div class=\"kai7-dlg-txt\">$4</div></div></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-05g",
+    "scriptName": "KISEKI-V9-05g 主角对白 5栏 »DU",
+    "findRegex": "/^»DU\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]*)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-dlg u\" data-em=\"$3\"><div class=\"kai7-dlg-bust\" data-ks-char=\"$1\"><span class=\"kai7-dlg-react\">$4</span></div><div class=\"kai7-dlg-card\"><div class=\"kai7-dlg-plate\"><span><span class=\"kai7-dlg-nm\">$1</span><span class=\"kai7-dlg-rl\">$2</span></span></div><span class=\"kai7-dlg-em\">$3</span><div class=\"kai7-dlg-txt\">$5</div></div></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-05h",
+    "scriptName": "KISEKI-V9-05h 主角对白 3栏简写 »DU",
+    "findRegex": "/^»DU\\|([^|\\n]+)\\|([^|\\n]*)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-dlg u\" data-em=\"$1\"><div class=\"kai7-dlg-bust\" data-ks-char=\"范恩\"><span class=\"kai7-dlg-react\">$2</span></div><div class=\"kai7-dlg-card\"><div class=\"kai7-dlg-plate\"><span><span class=\"kai7-dlg-nm\">主角</span><span class=\"kai7-dlg-rl\">PROTAGONIST</span></span></div><span class=\"kai7-dlg-em\">$1</span><div class=\"kai7-dlg-txt\">$3</div></div></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-05i",
+    "scriptName": "KISEKI-V9-05i 空洞核心/导力语音投影 »HOLLOW",
+    "findRegex": "/^»HOLLOW\\|([^|\\n]+)\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-hollow\"><div class=\"kai7-mare-proj\" data-ks-char=\"$1\"><div class=\"kai7-mare-holo\"></div><div class=\"kai7-mare-base\"></div><div class=\"kai7-mare-core\"></div></div><div style=\"min-width:0;position:relative;z-index:2\"><div class=\"kai7-mare-hd\"><strong>ORBAL CORE // $1</strong><span class=\"kai7-mare-sync\">$2</span></div><div class=\"kai7-mare-txt\">$3</div></div></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-05j",
+    "scriptName": "KISEKI-V9-05j 折叠真16比9 CG特写 »CG",
+    "findRegex": "/^»CG\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<details class=\"kai7-cg-fold\"><summary><span>✦ 展开本幕原厂 CG / S-Break 特写 · $1</span><span>展开画幅 ▾</span></summary><div class=\"kai7-cg-stage\"><div class=\"kai7-cg-cap\">$2</div></div></details>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-05k",
+    "scriptName": "KISEKI-V9-05k 正文剧场闭 »STORY_CLOSE",
+    "findRegex": "/^»STORY_CLOSE$/gm",
+    "replaceString": "</div></article>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-06a",
+    "scriptName": "KISEKI-V9-06a 导力通讯终端开 »CHAT_OPEN (默认折叠)",
+    "findRegex": "/^»CHAT_OPEN\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<details class=\"kai7-fold tier-a\"><summary><span class=\"kai7-sum-l\"><span class=\"kai7-tag cyan\">ORBAL MSG</span><span class=\"kai7-sum-t\">$1 · $2</span></span><span class=\"kai7-sum-h\">查看消息 ▾</span></summary><div class=\"kai7-phone\"><div class=\"kai7-ph-bar\"><span>$1</span><span>$2</span></div><div class=\"kai7-ph-main\" style=\"padding:12px 14px;display:flex;flex-direction:column;gap:8px\">",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-06b",
+    "scriptName": "KISEKI-V9-06b 通讯来信气泡 »CHAT_MSG",
+    "findRegex": "/^»CHAT_MSG\\|([^|\\n]+)\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-pm\"><div class=\"kai7-c-ava\" data-ks-char=\"$1\"></div><div class=\"kai7-pm-b\"><div class=\"kai7-pm-who\">$1 · $2</div><div>$3</div></div></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-06c",
+    "scriptName": "KISEKI-V9-06c 通讯己方回复 »CHAT_ME",
+    "findRegex": "/^»CHAT_ME\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-pm me\"><div class=\"kai7-pm-b\"><div class=\"kai7-pm-who\">我 · $1</div><div>$2</div></div></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-06d",
+    "scriptName": "KISEKI-V9-06d 通讯快捷回复条 »CHAT_REPLY (支持Rili一键追加填入!)",
+    "findRegex": "/^»CHAT_REPLY\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-pm-reply\" append-textinput=\"$1\">↳ 快捷回复：$1</div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-06e",
+    "scriptName": "KISEKI-V9-06e 导力通讯终端闭 »CHAT_CLOSE",
+    "findRegex": "/^»CHAT_CLOSE$/gm",
+    "replaceString": "</div></div></details>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-07a",
+    "scriptName": "KISEKI-V9-07a 导力报刊与暗网开 »NEWS_OPEN (默认折叠)",
+    "findRegex": "/^»NEWS_OPEN\\|([^\\n]+)$/gm",
+    "replaceString": "<details class=\"kai7-fold tier-a\"><summary><span class=\"kai7-sum-l\"><span class=\"kai7-tag gold\">ORBAL PRESS</span><span class=\"kai7-sum-t\">$1</span></span><span class=\"kai7-sum-h\">展开导力报 ▾</span></summary><div class=\"kai7-net-bar\"><span><b>SURFACE FEED</b> // 塞姆利亚公开导力报刊</span><span><b>ENCRYPTED CHANNEL</b> // 暗网与地下情报版</span></div><div class=\"kai7-masonry\"><div class=\"kai7-mcard\">",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-07b",
+    "scriptName": "KISEKI-V9-07b 公开头条 »NEWS_HEAD",
+    "findRegex": "/^»NEWS_HEAD\\|([^|\\n]+)\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-net-eye\">$1</div><strong style=\"font-size:14px;color:var(--kai-ink);display:block;margin:4px 0\">$2</strong><div style=\"font-size:12px;color:var(--kai-sub);line-height:1.62\">$3</div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-07c",
+    "scriptName": "KISEKI-V9-07c 公开热搜条目 »NEWS_HOT",
+    "findRegex": "/^»NEWS_HOT\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-hot-item\">▸ $1</div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-07d",
+    "scriptName": "KISEKI-V9-07d 切换暗网加密栏 »BBS_OPEN",
+    "findRegex": "/^»BBS_OPEN\\|([^\\n]+)$/gm",
+    "replaceString": "</div><div class=\"kai7-mcard dark-bbs\"><div class=\"kai7-bbs-eye\">🔒 $1</div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-07e",
+    "scriptName": "KISEKI-V9-07e 暗网主贴 »BBS_POST",
+    "findRegex": "/^»BBS_POST\\|([^|\\n]+)\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<div style=\"display:flex;flex-direction:column;gap:5px\"><strong style=\"font-size:13px;color:var(--kai-gold-hi)\">$1</strong><small style=\"font-size:10px;color:var(--kai-cyan-hi);font-family:Consolas,monospace\">$2</small><div style=\"font-size:12px;color:var(--kai-star-hi);line-height:1.58\">$3</div></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-07f",
+    "scriptName": "KISEKI-V9-07f 暗网跟帖 »BBS_REP",
+    "findRegex": "/^»BBS_REP\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-rep\"><strong>$1</strong>：$2</div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-07g",
+    "scriptName": "KISEKI-V9-07g 电子票券凭证 »TICKET",
+    "findRegex": "/^»TICKET\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "</div></div><div class=\"kai7-ticket\"><div class=\"kai7-tkt-l\"><div class=\"kai7-tkt-k\">$1</div><div class=\"kai7-tkt-t\">✦ $2</div><div class=\"kai7-tkt-d\">$3</div></div><div class=\"kai7-tkt-r\"><b>$4</b><small>$5</small></div></div><div><div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-07h",
+    "scriptName": "KISEKI-V9-07h 导力报刊闭 »NEWS_CLOSE",
+    "findRegex": "/^»NEWS_CLOSE$/gm",
+    "replaceString": "</div></div></details>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-08a",
+    "scriptName": "KISEKI-V9-08a 主角总控台开 »PRO_OPEN (默认折叠)",
+    "findRegex": "/^»PRO_OPEN\\|([^|\\n]+)\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<details class=\"kai7-fold tier-a\" data-ks-char=\"$1\"><summary><span class=\"kai7-sum-l\"><span class=\"kai7-char-sava\" data-ks-char=\"$1\"></span><span class=\"kai7-tag gold\">PROTAGONIST</span><span class=\"kai7-sum-t\">$1 · $2</span></span><span class=\"kai7-sum-h\">$3 ▾</span></summary><div class=\"kai7-pro-body\"><div class=\"kai7-pro-console\">",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-08b",
+    "scriptName": "KISEKI-V9-08b 主角凭证块 »PRO_CORE",
+    "findRegex": "/^»PRO_CORE\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-pro-cred\"><div class=\"kai7-pro-stamp\"></div><div class=\"kai7-pro-top\"><div class=\"kai7-pro-ava\" data-ks-char=\"$1\"><div class=\"kai7-pro-layer van\"></div></div><div><div class=\"kai7-pro-idline\">$2</div><div class=\"kai7-pro-nm\"><span>$1</span><span class=\"kai7-el-badge\" data-ks-el=\"$3\">$3属性</span></div><div class=\"kai7-pro-sub\">$4</div></div></div><div class=\"kai7-exp-box\"><div class=\"kai7-exp-hd\"><strong>$5</strong><span>$6%</span></div><div class=\"kai7-exp-track\"><div class=\"kai7-exp-fill\" style=\"width:$6%\"></div></div></div></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-08c",
+    "scriptName": "KISEKI-V9-08c 时代自适应评级/LGC罗盘 »PRO_RATE (q=9)",
+    "findRegex": "/^»PRO_RATE\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-lgc-pod\"><div class=\"kai7-lgc-hd\"><span>$1</span><span>$2</span></div><div class=\"kai7-lgc-main\"><div class=\"kai7-lgc-ico\"></div><div class=\"kai7-lgc-bars\"><div class=\"kai7-lgc-row\"><span class=\"kai7-lgc-badge law\">LAW</span><div class=\"kai7-lgc-tr\"><div class=\"kai7-lgc-f law\" style=\"width:$4%\"></div></div><span class=\"kai7-lgc-v v1\">$3</span></div><div class=\"kai7-lgc-row\"><span class=\"kai7-lgc-badge gray\">GRAY</span><div class=\"kai7-lgc-tr\"><div class=\"kai7-lgc-f gray\" style=\"width:$6%\"></div></div><span class=\"kai7-lgc-v v2\">$5</span></div><div class=\"kai7-lgc-row\"><span class=\"kai7-lgc-badge chaos\">CHAOS</span><div class=\"kai7-lgc-tr\"><div class=\"kai7-lgc-f chaos\" style=\"width:$8%\"></div></div><span class=\"kai7-lgc-v v3\">$7</span></div></div></div><div class=\"kai7-lgc-foot\"><span class=\"kai7-lgc-bonus\">$9</span></div></div></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-08d",
+    "scriptName": "KISEKI-V9-08d 七耀石晶体仓 »PRO_SEPITH (q=7)",
+    "findRegex": "/^»PRO_SEPITH\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-sepith-strip\"><span class=\"kai7-sep-lbl\">SEPTIUM // 七耀石晶体仓</span><div class=\"kai7-sep-gems\"><span class=\"kai7-sep-g e0\"><i></i>$1</span><span class=\"kai7-sep-g e1\"><i></i>$2</span><span class=\"kai7-sep-g e2\"><i></i>$3</span><span class=\"kai7-sep-g e3\"><i></i>$4</span><span class=\"kai7-sep-g e4\"><i></i>$5</span><span class=\"kai7-sep-g e5\"><i></i>$6</span><span class=\"kai7-sep-g e6\"><i></i>$7</span></div></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-08e",
+    "scriptName": "KISEKI-V9-08e 主角心声 »PRO_MONO",
+    "findRegex": "/^»PRO_MONO\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-mono-bar\"><div class=\"kai7-mono-k\">✦ PROTAGONIST MONOLOGUE // 主角当下心声</div><div class=\"kai7-mono-v\">$1</div></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-08f",
+    "scriptName": "KISEKI-V9-08f 主角详档抽屉开 »PRO_SUB_OPEN",
+    "findRegex": "/^»PRO_SUB_OPEN\\|([^\\n]+)$/gm",
+    "replaceString": "<details class=\"kai7-sub\"><summary><span>$1</span><span>展开详档 ▾</span></summary><div class=\"kai7-kv-list\">",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-08g",
+    "scriptName": "KISEKI-V9-08g 主角详档条目 »PRO_KV",
+    "findRegex": "/^»PRO_KV\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-kv\"><b>$1</b><span>$2</span></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-08h",
+    "scriptName": "KISEKI-V9-08h 主角详档抽屉闭 »PRO_SUB_CLOSE",
+    "findRegex": "/^»PRO_SUB_CLOSE$/gm",
+    "replaceString": "</div></details>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-08i",
+    "scriptName": "KISEKI-V9-08i 主角总控台闭 »PRO_CLOSE",
+    "findRegex": "/^»PRO_CLOSE$/gm",
+    "replaceString": "</div></details>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-09a",
+    "scriptName": "KISEKI-V9-09a 同伴独立状态栏开 »CHAR_OPEN (默认折叠·纯中文映射)",
+    "findRegex": "/^»CHAR_OPEN\\|([^|\\n]+)\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<details class=\"kai7-fold tier-a kai7-char-card\" data-ks-char=\"$1\"><summary><span class=\"kai7-sum-l\"><span class=\"kai7-char-sava\" data-ks-char=\"$1\"></span><span class=\"kai7-tag cyan\">ORBAL UNIT</span><span class=\"kai7-sum-t\">$1 · $2</span></span><span class=\"kai7-sum-h\">$3 ▾</span></summary><div class=\"kai7-char-grid\"><div class=\"kai7-stage\"><div class=\"kai7-stage-sticky\"><div class=\"kai7-stage-top\"><div class=\"kai7-wd-dock\"><details class=\"kai7-wd-d kai7-wd-d0\" open><summary><span></span></summary></details><details class=\"kai7-wd-d kai7-wd-d1\"><summary><span></span></summary></details><details class=\"kai7-wd-d kai7-wd-d2\"><summary><span></span></summary></details><details class=\"kai7-wd-d kai7-wd-d3\"><summary><span></span></summary></details><details class=\"kai7-wd-d kai7-wd-d4\"><summary><span></span></summary></details></div><details class=\"kai7-gal-pure\"><summary>纯享立绘</summary></details></div><div class=\"kai7-stage-crest\"></div><div class=\"kai7-stage-art\"><div class=\"kai7-sk-layer kai7-sk-l0\"></div><div class=\"kai7-sk-layer kai7-sk-l1\"></div><div class=\"kai7-sk-layer kai7-sk-l2\"></div><div class=\"kai7-sk-layer kai7-sk-l3\"></div><div class=\"kai7-sk-layer kai7-sk-l4\"></div></div><div class=\"kai7-stage-foot\"><div class=\"kai7-stage-tt\"><i class=\"kai7-bracer-mini\"></i><b>$1</b><span>$2</span></div><div class=\"kai7-stage-vit\">$3</div></div></div></div><div class=\"kai7-char-right\">",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-09b1",
+    "scriptName": "KISEKI-V9-09b1 导力器14栏无损并槽预处理 Pass 1 (safe-regex q<=4)",
+    "findRegex": "/^(»CHAR_ORB\\|[^\\n]*?\\|)([地水火风时空幻][：:][^|\\n]+)\\|([地水火风时空幻][：:][^|\\n]+)(?=\\|)/gm",
+    "replaceString": "$1$2 · $3",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-09b2",
+    "scriptName": "KISEKI-V9-09b2 导力器14栏无损并槽预处理 Pass 2 (safe-regex q<=4)",
+    "findRegex": "/^(»CHAR_ORB\\|[^\\n]*?\\|)([地水火风时空幻][：:][^|\\n]+)\\|([地水火风时空幻][：:][^|\\n]+)(?=\\|)/gm",
+    "replaceString": "$1$2 · $3",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-09b3",
+    "scriptName": "KISEKI-V9-09b3 导力器14栏无损并槽预处理 Pass 3 (safe-regex q<=4)",
+    "findRegex": "/^(»CHAR_ORB\\|[^\\n]*?\\|)([地水火风时空幻][：:][^|\\n]+)\\|([地水火风时空幻][：:][^|\\n]+)(?=\\|)/gm",
+    "replaceString": "$1$2 · $3",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-09b4",
+    "scriptName": "KISEKI-V9-09b4 导力器14栏无损并槽预处理 Pass 4 (safe-regex q<=4)",
+    "findRegex": "/^(»CHAR_ORB\\|[^\\n]*?\\|)([地水火风时空幻][：:][^|\\n]+)\\|([地水火风时空幻][：:][^|\\n]+)(?=\\|)/gm",
+    "replaceString": "$1$2 · $3",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-09c",
+    "scriptName": "KISEKI-V9-09c 同伴战术导力器主板 10栏 »CHAR_ORB (独立触发 data-orb! q=10)",
+    "findRegex": "/^»CHAR_ORB\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-xipha-chassis\" data-orb=\"$1\"><div class=\"kai7-hc-center\"><div class=\"kai7-hc-orb\"></div><small>ORBAL CORE</small><b>$2</b></div><div class=\"kai7-qpod w\"><div class=\"kai7-qpod-hd\"><span class=\"kai7-qpod-ico\"></span>LINE I</div><div class=\"kai7-qnodes\"><span class=\"kai7-qchip\" data-q=\"$3\">$3</span></div><div class=\"kai7-qsk\">✦ $4</div></div><div class=\"kai7-qpod s\"><div class=\"kai7-qpod-hd\"><span class=\"kai7-qpod-ico\"></span>LINE II</div><div class=\"kai7-qnodes\"><span class=\"kai7-qchip\" data-q=\"$5\">$5</span></div><div class=\"kai7-qsk\">✦ $6</div></div><div class=\"kai7-qpod d\"><div class=\"kai7-qpod-hd\"><span class=\"kai7-qpod-ico\"></span>LINE III</div><div class=\"kai7-qnodes\"><span class=\"kai7-qchip\" data-q=\"$7\">$7</span></div><div class=\"kai7-qsk\">✦ $8</div></div><div class=\"kai7-qpod e\"><div class=\"kai7-qpod-hd\"><span class=\"kai7-qpod-ico\"></span>LINE IV</div><div class=\"kai7-qnodes\"><span class=\"kai7-qchip\" data-q=\"$9\">$9</span></div><div class=\"kai7-qsk\">✦ $10</div></div></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-09c2",
+    "scriptName": "KISEKI-V9-09c2 双回路胶囊精准拆分渲染 (safe-regex q=4)",
+    "findRegex": "/<span class=\"kai7-qchip\" data-q=\"([^\"·]+) · ([^\"]+)\">[^<]+<\\/span>/g",
+    "replaceString": "<span class=\"kai7-qchip\" data-q=\"$1\">$1</span><span class=\"kai7-qchip\" data-q=\"$2\">$2</span>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-09d",
+    "scriptName": "KISEKI-V9-09d 同伴羁绊与驱动力 »CHAR_VIT",
+    "findRegex": "/^»CHAR_VIT\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-dual-bars\"><div class=\"kai7-bond-box\"><div class=\"kai7-exp-hd\"><strong>$1</strong><span>$2%</span></div><div class=\"kai7-exp-track\"><div class=\"kai7-bond-fill\" style=\"width:$2%\"></div></div></div><div class=\"kai7-exp-box\" style=\"padding:7px 10px\"><div class=\"kai7-exp-hd\"><strong>$3</strong><span>$4%</span></div><div class=\"kai7-exp-track\"><div class=\"kai7-exp-fill\" style=\"width:$4%\"></div></div></div></div><div class=\"kai7-sr-grid\"><div class=\"kai7-sr-row drive\"><b>[核心驱动力]</b>$5</div></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-09e",
+    "scriptName": "KISEKI-V9-09e 同伴心理独白 »CHAR_MONO (严守卧底表层零泄底!)",
+    "findRegex": "/^»CHAR_MONO\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-mono-bar\"><div class=\"kai7-mono-k\">✦ INNER MONOLOGUE // 心理独白</div><div class=\"kai7-mono-v\">$1</div></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-09f",
+    "scriptName": "KISEKI-V9-09f 同伴详细档案抽屉开 »CHAR_SUB_OPEN",
+    "findRegex": "/^»CHAR_SUB_OPEN\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-sub-anchor\"><details class=\"kai7-sub\"><summary><span>$1</span><span>展开档案 ▾</span></summary><div class=\"kai7-kv-list\">",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-09g",
+    "scriptName": "KISEKI-V9-09g 同伴详细档案条目 »CHAR_KV",
+    "findRegex": "/^»CHAR_KV\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-kv\"><b>$1</b><span>$2</span></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-09h",
+    "scriptName": "KISEKI-V9-09h 同伴详细档案抽屉闭 »CHAR_SUB_CLOSE",
+    "findRegex": "/^»CHAR_SUB_CLOSE$/gm",
+    "replaceString": "</div></details></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-09i",
+    "scriptName": "KISEKI-V9-09i 同伴私密细节抽屉开 »CHAR_PRIV_OPEN (默认折叠)",
+    "findRegex": "/^»CHAR_PRIV_OPEN\\|([^\\n]+)$/gm",
+    "replaceString": "<details class=\"kai7-priv-fold\"><summary><span>🔒 $1</span><span>点击展开 ▾</span></summary><div class=\"kai7-priv-list\">",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-09j",
+    "scriptName": "KISEKI-V9-09j 同伴私密细节条目 »CHAR_PRIV",
+    "findRegex": "/^»CHAR_PRIV\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-priv-kv\"><b>$1</b><span>$2</span></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-09k",
+    "scriptName": "KISEKI-V9-09k 同伴私密细节抽屉闭 »CHAR_PRIV_CLOSE",
+    "findRegex": "/^»CHAR_PRIV_CLOSE$/gm",
+    "replaceString": "</div></details>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-09l",
+    "scriptName": "KISEKI-V9-09l 同伴独立状态栏闭 »CHAR_CLOSE",
+    "findRegex": "/^»CHAR_CLOSE$/gm",
+    "replaceString": "</div></div></details>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-10a",
+    "scriptName": "KISEKI-V9-10a 13项记忆黑匣子开 »MEM_OPEN (默认折叠)",
+    "findRegex": "/^»MEM_OPEN(?:\\|([^\\n]+))?$/gm",
+    "replaceString": "<details class=\"kai7-fold\"><summary><span class=\"kai7-sum-l\"><span class=\"kai7-tag\">MEMORY CORE</span><span class=\"kai7-sum-t\">13 项结构化记忆黑匣子与防漂移归档 · $1</span></span><span class=\"kai7-sum-h\">查看归档 ▾</span></summary><div class=\"kai7-mem-body\">",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-10b",
+    "scriptName": "KISEKI-V9-10b 记忆系统配置块 »MEM_CFG",
+    "findRegex": "/^»MEM_CFG\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-mem-cfg\"><pre>$1</pre></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-10c",
+    "scriptName": "KISEKI-V9-10c 记忆表开 »MEM_TBL_OPEN",
+    "findRegex": "/^»MEM_TBL_OPEN$/gm",
+    "replaceString": "<table class=\"kai7-mem-tbl\"><thead><tr><th>编号</th><th>类型</th><th>核心记忆摘要</th><th>关联人物/状态</th></tr></thead><tbody>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-10d",
+    "scriptName": "KISEKI-V9-10d 记忆表行 »MEM_ROW",
+    "findRegex": "/^»MEM_ROW\\|([^|\\n]+)\\|([^|\\n]+)\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<tr><td>$1</td><td>$2</td><td>$3</td><td>$4</td></tr>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-10e",
+    "scriptName": "KISEKI-V9-10e 记忆表与黑匣子闭 »MEM_CLOSE",
+    "findRegex": "/^»MEM_CLOSE$/gm",
+    "replaceString": "</tbody></table></div></details>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-10f",
+    "scriptName": "KISEKI-V9-10f 行动抉择矩阵开 »ACT_OPEN (默认展开)",
+    "findRegex": "/^»ACT_OPEN\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<section class=\"kai7-act-wrap\"><div class=\"kai7-act-hd\"><span>$1</span><small>$2</small></div><div class=\"kai7-act-grid\">",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-10g",
+    "scriptName": "KISEKI-V9-10g 行动选项刃 »ACT (接入 Rili set-textinput 一键填入!)",
+    "findRegex": "/^»ACT\\|([^|\\n]+)\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<div class=\"kai7-act-item\" data-lgc=\"$2\" set-textinput=\"$1. $2\"><div class=\"kai7-act-k\">$1</div><div><div class=\"kai7-act-t\">$2</div><div class=\"kai7-act-d\">$3</div></div></div>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-10h",
+    "scriptName": "KISEKI-V9-10h 行动抉择矩阵闭 »ACT_CLOSE",
+    "findRegex": "/^»ACT_CLOSE$/gm",
+    "replaceString": "</div></section>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  },
+  {
+    "id": "kiseki-v9-10i",
+    "scriptName": "KISEKI-V9-10i 底栏封签 »FOOT",
+    "findRegex": "/^»FOOT\\|([^|\\n]+)\\|([^\\n]+)$/gm",
+    "replaceString": "<footer class=\"kai7-foot\"><span><b>$1</b></span><span>$2</span></footer>",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  }
+]

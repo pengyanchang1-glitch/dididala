@@ -1,0 +1,132 @@
+/* ==========================================================================
+   轨迹 V9 独立换肤主题：闪之轨迹 · 帝国绯红 (Trails of Cold Steel)
+   ==========================================================================
+   配色特征：埃雷波尼亚丝绒酒红 × 托尔兹绯红 × 帝国锻金
+   导力硬件：莱恩福尔特 ARCUS II 帝国绯金双核盘
+   评级体系：托尔兹学院 AP 战术连结（勇气/羁绊/骑神）
+   使用方法：直接全选复制本文件，粘贴至 kiseki_v9_base.css 末尾（或酒馆 Custom CSS 底部）即可立即生效！
+   ========================================================================== */
+
+/* --- 闪之轨迹 · 帝国绯红 (Trails of Cold Steel) · 配色令牌 × 专属导力器主板 SVG --- */
+:is(.kai7-shell, .custom-kai7-shell) {
+  --kai-obs-1: #1D060D; --kai-obs-2: #2E0B16; --kai-obs-3: #421121;
+  --kai-plat-bg: #F1E4E8; --kai-plat-1: #F7EEF1; --kai-plat-2: #FCF7F9; --kai-story-bg: #F8F0F2;
+  --kai-ink: #290D16; --kai-sub: #734554; --kai-star-hi: #FFF4F7; --kai-star-sub: #E2B2C0;
+  --kai-cyan: #F54260; --kai-cyan-hi: #FF94A8; --kai-gold: #E8C06A; --kai-gold-hi: #FFECB8; --kai-gold-ink: #875D13;
+  --kai-line: rgba(218, 86, 114, 0.30); --kai-line-strong: rgba(245, 66, 96, 0.52);
+  --kai-dropcap-uri: url("data:image/svg+xml;utf8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2064%2064%22%20fill=%22none%22%3E%0A%20%20%20%20%20%20%3Ccircle%20cx=%2232%22%20cy=%2232%22%20r=%2226%22%20stroke=%22%23F54260%22%20stroke-opacity=%220.30%22%20stroke-width=%221%22%20stroke-dasharray=%224%203%22/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx=%2232%22%20cy=%2232%22%20r=%2220%22%20stroke=%22%23E8C06A%22%20stroke-opacity=%220.40%22%20stroke-width=%220.9%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d=%22M6%2015%20V6%20H15%20M58%2049%20V58%20H49%22%20stroke=%22%23E8C06A%22%20stroke-opacity=%220.88%22%20stroke-width=%221.3%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d=%22M51%209%20L52.8%2013.4%20L57%2015%20L52.8%2016.6%20L51%2021%20L49.2%2016.6%20L45%2015%20L49.2%2013.4%20Z%22%20fill=%22%23F54260%22%20fill-opacity=%220.88%22/%3E%0A%20%20%20%20%3C/svg%3E"); --kai-astrolabe-uri: url("data:image/svg+xml;utf8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20420%20420%22%20fill=%22none%22%3E%0A%20%20%20%20%20%20%3Ccircle%20cx=%22210%22%20cy=%22210%22%20r=%22196%22%20stroke=%22%23E8C06A%22%20stroke-opacity=%220.34%22%20stroke-width=%221%22/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx=%22210%22%20cy=%22210%22%20r=%22184%22%20stroke=%22%23F54260%22%20stroke-opacity=%220.46%22%20stroke-width=%221.1%22%20stroke-dasharray=%228%205%202%205%22/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx=%22210%22%20cy=%22210%22%20r=%22152%22%20stroke=%22%23FFECB8%22%20stroke-opacity=%220.24%22%20stroke-width=%220.9%22%20stroke-dasharray=%223%206%22/%3E%0A%20%20%20%20%20%20%3Cpolygon%20points=%22210,22%20373,116%20373,304%20210,398%2047,304%2047,116%22%20stroke=%22%23E8C06A%22%20stroke-opacity=%220.24%22%20stroke-width=%221%22/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx=%22210%22%20cy=%22210%22%20r=%22108%22%20stroke=%22%23F54260%22%20stroke-opacity=%220.22%22%20stroke-width=%220.9%22/%3E%0A%20%20%20%20%3C/svg%3E"); --kai-xipha-uri: url("data:image/svg+xml;utf8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20560%20286%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id=%22xm%22%20x1=%220%22%20y1=%220%22%20x2=%221%22%20y2=%221%22%3E%3Cstop%20offset=%220%25%22%20stop-color=%22%233B0E1D%22%20stop-opacity=%220.94%22/%3E%3Cstop%20offset=%2250%25%22%20stop-color=%22%231D060D%22%20stop-opacity=%220.96%22/%3E%3Cstop%20offset=%22100%25%22%20stop-color=%22%232E0B16%22%20stop-opacity=%220.95%22/%3E%3C/linearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id=%22xrim%22%20x1=%220%22%20y1=%220%22%20x2=%221%22%20y2=%221%22%3E%3Cstop%20offset=%220%25%22%20stop-color=%22%23FF94A8%22%20stop-opacity=%220.86%22/%3E%3Cstop%20offset=%2250%25%22%20stop-color=%22%23F54260%22%20stop-opacity=%220.60%22/%3E%3Cstop%20offset=%22100%25%22%20stop-color=%22%23E8C06A%22%20stop-opacity=%220.86%22/%3E%3C/linearGradient%3E%0A%20%20%20%20%3CradialGradient%20id=%22xcore%22%20cx=%2250%25%22%20cy=%2250%25%22%20r=%2250%25%22%3E%3Cstop%20offset=%220%25%22%20stop-color=%22%23F54260%22%20stop-opacity=%220.48%22/%3E%3Cstop%20offset=%2248%25%22%20stop-color=%22%23E8C06A%22%20stop-opacity=%220.18%22/%3E%3Cstop%20offset=%22100%25%22%20stop-color=%22%231D060D%22%20stop-opacity=%220%22/%3E%3C/radialGradient%3E%0A%20%20%20%20%3ClinearGradient%20id=%22xlW%22%20x1=%221%22%20y1=%221%22%20x2=%220%22%20y2=%220%22%3E%3Cstop%20offset=%220%25%22%20stop-color=%22%23FF94A8%22/%3E%3Cstop%20offset=%22100%25%22%20stop-color=%22%23F54260%22/%3E%3C/linearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id=%22xlS%22%20x1=%220%22%20y1=%221%22%20x2=%221%22%20y2=%220%22%3E%3Cstop%20offset=%220%25%22%20stop-color=%22%23FFECB8%22/%3E%3Cstop%20offset=%22100%25%22%20stop-color=%22%23E8C06A%22/%3E%3C/linearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id=%22xlD%22%20x1=%221%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%25%22%20stop-color=%22%23FF94A8%22/%3E%3Cstop%20offset=%22100%25%22%20stop-color=%22%23D93654%22/%3E%3C/linearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id=%22xlE%22%20x1=%220%22%20y1=%220%22%20x2=%221%22%20y2=%221%22%3E%3Cstop%20offset=%220%25%22%20stop-color=%22%23FFECB8%22/%3E%3Cstop%20offset=%22100%25%22%20stop-color=%22%23F07890%22/%3E%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Cpolygon%20points=%2220,5%20540,5%20555,20%20555,266%20540,281%2020,281%205,266%205,20%22%20fill=%22url(%23xm)%22%20stroke=%22url(%23xrim)%22%20stroke-width=%221.6%22/%3E%0A%20%20%3Cpolygon%20points=%2225,11%20535,11%20549,25%20549,261%20535,275%2025,275%2011,261%2011,25%22%20fill=%22none%22%20stroke=%22%23E8C06A%22%20stroke-opacity=%220.34%22%20stroke-width=%220.9%22/%3E%0A%20%20%3Cline%20x1=%22280%22%20y1=%2214%22%20x2=%22280%22%20y2=%22272%22%20stroke=%22%23F54260%22%20stroke-opacity=%220.22%22%20stroke-dasharray=%223%204%22/%3E%0A%20%20%3Cline%20x1=%2214%22%20y1=%22143%22%20x2=%22546%22%20y2=%22143%22%20stroke=%22%23E8C06A%22%20stroke-opacity=%220.22%22%20stroke-dasharray=%223%204%22/%3E%0A%20%20%3Ccircle%20cx=%22280%22%20cy=%22143%22%20r=%22114%22%20fill=%22url(%23xcore)%22/%3E%0A%20%20%3Ccircle%20cx=%22280%22%20cy=%22143%22%20r=%2292%22%20fill=%22none%22%20stroke=%22%23F54260%22%20stroke-opacity=%220.48%22%20stroke-width=%221.2%22%20stroke-dasharray=%2218%206%204%206%22/%3E%0A%20%20%3Ccircle%20cx=%22280%22%20cy=%22143%22%20r=%2276%22%20fill=%22none%22%20stroke=%22%23E8C06A%22%20stroke-opacity=%220.66%22%20stroke-width=%221.3%22%20stroke-dasharray=%2228%208%22/%3E%0A%20%20%3Cpolygon%20points=%22280,62%20350,143%20280,224%20210,143%22%20fill=%22rgba(29,6,13,0.74)%22%20stroke=%22%23FF94A8%22%20stroke-opacity=%220.56%22%20stroke-width=%221.2%22/%3E%0A%20%20%3Cpath%20d=%22M226,114%20L186,74%20L28,74%22%20fill=%22none%22%20stroke=%22url(%23xlW)%22%20stroke-width=%222.2%22/%3E%0A%20%20%3Ccircle%20cx=%22186%22%20cy=%2274%22%20r=%223.6%22%20fill=%22%23F54260%22%20stroke=%22%23FFECB8%22%20stroke-width=%221%22/%3E%0A%20%20%3Cpath%20d=%22M334,114%20L374,74%20L532,74%22%20fill=%22none%22%20stroke=%22url(%23xlS)%22%20stroke-width=%222.2%22/%3E%0A%20%20%3Ccircle%20cx=%22374%22%20cy=%2274%22%20r=%223.6%22%20fill=%22%23E8C06A%22%20stroke=%22%23FFECB8%22%20stroke-width=%221%22/%3E%0A%20%20%3Cpath%20d=%22M226,172%20L186,212%20L28,212%22%20fill=%22none%22%20stroke=%22url(%23xlD)%22%20stroke-width=%222.2%22/%3E%0A%20%20%3Ccircle%20cx=%22186%22%20cy=%22212%22%20r=%223.6%22%20fill=%22%23F54260%22%20stroke=%22%23FF94A8%22%20stroke-width=%221%22/%3E%0A%20%20%3Cpath%20d=%22M334,172%20L374,212%20L532,212%22%20fill=%22none%22%20stroke=%22url(%23xlE)%22%20stroke-width=%222.2%22/%3E%0A%20%20%3Ccircle%20cx=%22374%22%20cy=%22212%22%20r=%223.6%22%20fill=%22%23E8C06A%22%20stroke=%22%23FF94A8%22%20stroke-width=%221%22/%3E%0A%20%20%3Ccircle%20cx=%22280%22%20cy=%22143%22%20r=%2247%22%20fill=%22rgba(29,6,13,0.92)%22%20stroke=%22%23E8C06A%22%20stroke-width=%222%22/%3E%0A%20%20%3Ccircle%20cx=%22280%22%20cy=%22143%22%20r=%2241%22%20fill=%22none%22%20stroke=%22%23F54260%22%20stroke-opacity=%220.86%22%20stroke-width=%221.2%22/%3E%0A%20%20%3Ccircle%20cx=%22280%22%20cy=%2262%22%20r=%225%22%20fill=%22%231D060D%22%20stroke=%22%23E8C06A%22%20stroke-width=%221.3%22/%3E%0A%20%20%3Ccircle%20cx=%22280%22%20cy=%22224%22%20r=%225%22%20fill=%22%231D060D%22%20stroke=%22%23FF94A8%22%20stroke-width=%221.3%22/%3E%0A%20%20%3Ctext%20x=%22280%22%20y=%2225%22%20text-anchor=%22middle%22%20font-family=%22Consolas,monospace%22%20font-size=%228.6%22%20fill=%22%23FFECB8%22%20opacity=%220.90%22%20letter-spacing=%222.8%22%3EREINFORD%20//%20ARCUS%20II%20%C2%B7%20IMPERIAL%20CRIMSON%20LINK%3C/text%3E%0A%3C/svg%3E");
+}
+:is(.kai7-hc-center, .custom-kai7-hc-center) b::before { content: "MASTER / SUB QUARTZ // "; color: #FF94A8; }
+:is(.kai7-hc-orb, .custom-kai7-hc-orb) { background-image: url("https://cdn.jsdelivr.net/gh/pengyanchang1-glitch/dididala@kiseki_chars_rip/hajimari_rip/mq_sen_lion.webp") !important; filter: drop-shadow(0 0 14px rgba(245, 66, 96, 0.90)) !important; }
+:is(.kai7-mare-core, .custom-kai7-mare-core) { background-image: url("https://cdn.jsdelivr.net/gh/pengyanchang1-glitch/dididala@kiseki_chars_rip/hajimari_rip/mq_sen_lion.webp") !important; }
+:is(.kai7-head, .custom-kai7-head) { background: linear-gradient(135deg, #1D060D 0%, #360D1A 58%, #240811 100%) !important; }
+:is(.kai7-head, .custom-kai7-head) :is(.kai7-crest, .custom-kai7-crest) { background-image: url("https://cdn.jsdelivr.net/gh/pengyanchang1-glitch/dididala@kiseki_core/orgs/erebonia.webp") !important; }
+:is(.kai7-hd-top, .custom-kai7-hd-top) { background-image: url("https://cdn.jsdelivr.net/gh/pengyanchang1-glitch/dididala@kiseki_core/official_logos/logo_sen1.webp") !important; background-size: 198px auto !important; background-position: right 20px center !important; }
+:is(.kai7-cg-stage, .custom-kai7-cg-stage) { background-image: url("https://cdn.jsdelivr.net/gh/pengyanchang1-glitch/dididala@kiseki_chars_rip/hajimari_rip/cec_rean.webp") !important; }
+
+
+/* Era-Adaptive Dark Chrome (Header Bars, Map Toolbar, Holo Bar, Stage, ACT Deck, Footer) */
+:is(.kai7-fold, .custom-kai7-fold) > summary {
+  background: linear-gradient(90deg, var(--kai-obs-1) 0%, var(--kai-obs-2) 72%, var(--kai-obs-3) 100%) !important;
+  border-left: 2.5px solid var(--kai-gold) !important;
+  color: var(--kai-star-hi) !important;
+}
+:is(.kai7-fold, .custom-kai7-fold):not(.tier-a) > summary { border-left-color: var(--kai-cyan) !important; }
+:is(.kai7-fold, .custom-kai7-fold) :is(.kai7-sum-t, .custom-kai7-sum-t) { color: var(--kai-star-hi) !important; }
+:is(.kai7-fold, .custom-kai7-fold) :is(.kai7-sum-h, .custom-kai7-sum-h) { color: var(--kai-gold-hi) !important; }
+:is(.kai7-fold, .custom-kai7-fold) > summary :is(.kai7-tag, .custom-kai7-tag) { background: var(--kai-obs-1) !important; color: var(--kai-star-hi) !important; border: 1px solid var(--kai-line-strong) !important; }
+:is(.kai7-fold, .custom-kai7-fold) > summary :is(.kai7-tag, .custom-kai7-tag).cyan { color: var(--kai-cyan-hi) !important; border-color: var(--kai-cyan) !important; }
+:is(.kai7-fold, .custom-kai7-fold) > summary :is(.kai7-tag, .custom-kai7-tag).gold { color: var(--kai-gold-hi) !important; border-color: var(--kai-gold) !important; }
+:is(.kai7-map-toolbar, .custom-kai7-map-toolbar) { background: linear-gradient(90deg, var(--kai-obs-1) 0%, var(--kai-obs-2) 62%, var(--kai-obs-3) 100%) !important; border-bottom-color: var(--kai-line-strong) !important; }
+:is(.kai7-hollow, .custom-kai7-hollow) {
+  background: radial-gradient(ellipse 38% 120% at 62px 55%, color-mix(in srgb, var(--kai-cyan) 30%, transparent), transparent 72%),
+              linear-gradient(95deg, var(--kai-obs-1) 0%, var(--kai-obs-2) 64%, var(--kai-obs-3) 100%) !important;
+  border-color: var(--kai-line-strong) !important; border-left: 3px solid var(--kai-cyan) !important;
+}
+:is(.kai7-ph-bar, .custom-kai7-ph-bar), :is(.kai7-pro-hd-bar, .custom-kai7-pro-hd-bar), :is(.kai7-mono-bar, .custom-kai7-mono-bar) {
+  background: linear-gradient(92deg, var(--kai-obs-1) 0%, var(--kai-obs-2) 68%, var(--kai-obs-3) 100%) !important;
+}
+:is(.kai7-lgc-pod, .custom-kai7-lgc-pod) { background: linear-gradient(145deg, var(--kai-obs-1) 0%, var(--kai-obs-2) 100%) !important; border-color: var(--kai-line-strong) !important; }
+:is(.kai7-ph-status, .custom-kai7-ph-status) { background-image: url("https://cdn.jsdelivr.net/gh/pengyanchang1-glitch/dididala@kiseki_core/orgs/erebonia.webp"), linear-gradient(145deg, var(--kai-obs-1) 0%, var(--kai-obs-2) 100%) !important; }
+:is(.kai7-stage-sticky, .custom-kai7-stage-sticky) { background: radial-gradient(circle at 50% 42%, color-mix(in srgb, var(--kai-cyan) 16%, transparent) 0%, transparent 62%), linear-gradient(180deg, var(--kai-obs-1) 0%, var(--kai-obs-2) 56%, var(--kai-obs-1) 100%) !important; }
+:is(.kai7-qpod, .custom-kai7-qpod) { background: color-mix(in srgb, var(--kai-obs-1) 86%, transparent) !important; border-color: var(--kai-line-strong) !important; }
+:is(.kai7-hc-center, .custom-kai7-hc-center) b { background: var(--kai-obs-1) !important; border-color: var(--kai-gold) !important; color: var(--kai-gold-hi) !important; }
+:is(.kai7-act-hd, .custom-kai7-act-hd) { background: linear-gradient(90deg, var(--kai-obs-1) 0%, var(--kai-obs-2) 100%) !important; border-bottom-color: var(--kai-line-strong) !important; color: var(--kai-star-hi) !important; }
+:is(.kai7-act-grid, .custom-kai7-act-grid) { background: linear-gradient(180deg, var(--kai-obs-1) 0%, var(--kai-obs-2) 100%) !important; }
+:is(.kai7-act-item, .custom-kai7-act-item) { background: linear-gradient(100deg, var(--kai-obs-2) 0%, var(--kai-obs-3) 72%, var(--kai-obs-2) 100%) !important; border-color: var(--kai-line-strong) !important; }
+:is(.kai7-pro-cred, .custom-kai7-pro-cred) { background: linear-gradient(135deg, var(--kai-plat-bg) 0%, var(--kai-plat-2) 62%, var(--kai-plat-1) 100%) !important; }
+:is(.kai7-foot, .custom-kai7-foot) { background: linear-gradient(90deg, var(--kai-obs-1) 0%, var(--kai-obs-2) 100%) !important; }
+
+
+:is(.kai7-lgc-title-img, .custom-kai7-lgc-title-img) { display: none !important; }
+:is(.kai7-lgc-hd, .custom-kai7-lgc-hd)::before {
+  content: "ARCUS LINK // 托尔兹战术连结";
+  font-family: "KaiHud", "Cascadia Mono", Consolas, "Microsoft YaHei UI", sans-serif;
+  font-size: 10.6px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  color: var(--kai-gold-hi);
+}
+:is(.kai7-lgc-ico, .custom-kai7-lgc-ico) {
+  background-image: url("https://cdn.jsdelivr.net/gh/pengyanchang1-glitch/dididala@kiseki_core/orgs/thors.webp") !important;
+  background-size: 72px auto !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  filter: drop-shadow(0 0 10px color-mix(in srgb, var(--kai-gold) 45%, transparent)) !important;
+}
+:is(.kai7-lgc-badge, .custom-kai7-lgc-badge) {
+  background-image: none !important;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  height: 20px !important;
+  background: rgba(10,16,28,0.82) !important;
+  border: 1px solid var(--kai-line-strong);
+  clip-path: polygon(4px 0, 100% 0, calc(100% - 4px) 100%, 0 100%);
+  font-family: "KaiHud", "Microsoft YaHei UI", sans-serif;
+  font-size: 9.8px;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  color: #F6F9FE;
+}
+:is(.kai7-lgc-badge, .custom-kai7-lgc-badge).law { border-color: #FF94A8 !important; color: #FF94A8 !important; }
+:is(.kai7-lgc-badge, .custom-kai7-lgc-badge).law::before { content: "勇气"; }
+:is(.kai7-lgc-badge, .custom-kai7-lgc-badge).gray { border-color: #FFECB8 !important; color: #FFECB8 !important; }
+:is(.kai7-lgc-badge, .custom-kai7-lgc-badge).gray::before { content: "羁绊"; }
+:is(.kai7-lgc-badge, .custom-kai7-lgc-badge).chaos { border-color: #E8C06A !important; color: #E8C06A !important; }
+:is(.kai7-lgc-badge, .custom-kai7-lgc-badge).chaos::before { content: "骑神"; }
+:is(.kai7-lgc-f, .custom-kai7-lgc-f).law { background: #FF94A8 !important; }
+:is(.kai7-lgc-f, .custom-kai7-lgc-f).gray { background: #FFECB8 !important; }
+:is(.kai7-lgc-f, .custom-kai7-lgc-f).chaos { background: #E8C06A !important; }
+
+
+/* Era-Native Map Quest Diamond (AP) & Orbment Motherboard Architecture (MAIN / SUB MQ) */
+:is(.kai7-pin, .custom-kai7-pin)[data-kind="spg"] :is(.kai7-pin-ava, .custom-kai7-pin-ava) > span { font-size: 0 !important; }
+:is(.kai7-pin, .custom-kai7-pin)[data-kind="spg"] :is(.kai7-pin-ava, .custom-kai7-pin-ava) > span::after {
+  content: "AP";
+  font-size: 10.8px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+}
+:is(.kai7-hc-center, .custom-kai7-hc-center) small { font-size: 0 !important; }
+:is(.kai7-hc-center, .custom-kai7-hc-center) small::after {
+  content: "MAIN / SUB MQ";
+  font-size: 7.6px;
+  letter-spacing: 0.12em;
+}
+:is(.kai7-qpod, .custom-kai7-qpod) :is(.kai7-qpod-hd, .custom-kai7-qpod-hd) { font-size: 0 !important; }
+:is(.kai7-qpod, .custom-kai7-qpod) :is(.kai7-qpod-hd, .custom-kai7-qpod-hd)::after { font-size: 9.2px; letter-spacing: 0.06em; }
+:is(.kai7-qpod, .custom-kai7-qpod).w :is(.kai7-qpod-hd, .custom-kai7-qpod-hd)::after { content: "MAIN LINE 主战链"; }
+:is(.kai7-qpod, .custom-kai7-qpod).s :is(.kai7-qpod-hd, .custom-kai7-qpod-hd)::after { content: "SUB MQ 副核心"; }
+:is(.kai7-qpod, .custom-kai7-qpod).d :is(.kai7-qpod-hd, .custom-kai7-qpod-hd)::after { content: "COMBAT LINK 连结"; }
+:is(.kai7-qpod, .custom-kai7-qpod).e :is(.kai7-qpod-hd, .custom-kai7-qpod-hd)::after { content: "BRAVE ORDER 指令"; }
+
+/* --------------------------------------------------------------------------
+   [可选] 若希望所有折叠栏改为「浅银白栏」，取消下方块注释即可：
+   :is(.kai7-fold, .custom-kai7-fold) > summary {
+     background: linear-gradient(90deg, var(--kai-plat-bg) 0%, var(--kai-plat-2) 65%, var(--kai-plat-1) 100%) !important;
+     color: var(--kai-ink) !important;
+   }
+   :is(.kai7-fold, .custom-kai7-fold) :is(.kai7-sum-t, .custom-kai7-sum-t) { color: var(--kai-ink) !important; }
+   :is(.kai7-fold, .custom-kai7-fold) :is(.kai7-sum-h, .custom-kai7-sum-h) { color: var(--kai-sub) !important; }
+   -------------------------------------------------------------------------- */
