@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+  <defs>
+    <linearGradient id="gfoil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E4CA8E"/>
+      <stop offset="50%" stop-color="#B59154"/>
+      <stop offset="100%" stop-color="#8A6B35"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer official ministry certificate frame -->
+  <rect x="2" y="2" width="104" height="104" fill="none" stroke="url(#gfoil)" stroke-width="2.2"/>
+  <rect x="6" y="6" width="96" height="96" fill="none" stroke="#9F242B" stroke-width="0.85" opacity="0.72"/>
+  <rect x="9.5" y="9.5" width="89" height="89" fill="none" stroke="url(#gfoil)" stroke-width="1.15" stroke-dasharray="3 2"/>
+  <rect x="13" y="13" width="82" height="82" fill="none" stroke="url(#gfoil)" stroke-width="0.75" opacity="0.8"/>
+  <!-- 4 Official Guilloche Rosette Corners -->
+  <g fill="none" stroke="url(#gfoil)" stroke-width="1.2">
+    <!-- TL -->
+    <path d="M2,24 H13 V13 H24 V2" fill="#1C252E" fill-opacity="0.1"/>
+    <circle cx="9.5" cy="9.5" r="4.5" fill="#F5F1E8" stroke="#9F242B" stroke-width="1"/>
+    <circle cx="9.5" cy="9.5" r="1.8" fill="#B59154" stroke="none"/>
+    <!-- TR -->
+    <path d="M106,24 H95 V13 H84 V2" fill="#1C252E" fill-opacity="0.1"/>
+    <circle cx="98.5" cy="9.5" r="4.5" fill="#F5F1E8" stroke="#9F242B" stroke-width="1"/>
+    <circle cx="98.5" cy="9.5" r="1.8" fill="#B59154" stroke="none"/>
+    <!-- BL -->
+    <path d="M2,84 H13 V95 H24 V106" fill="#1C252E" fill-opacity="0.1"/>
+    <circle cx="9.5" cy="98.5" r="4.5" fill="#F5F1E8" stroke="#9F242B" stroke-width="1"/>
+    <circle cx="9.5" cy="98.5" r="1.8" fill="#B59154" stroke="none"/>
+    <!-- BR -->
+    <path d="M106,84 H95 V95 H84 V106" fill="#1C252E" fill-opacity="0.1"/>
+    <circle cx="98.5" cy="98.5" r="4.5" fill="#F5F1E8" stroke="#9F242B" stroke-width="1"/>
+    <circle cx="98.5" cy="98.5" r="1.8" fill="#B59154" stroke="none"/>
+  </g>
+  <!-- Center emblem ticks -->
+  <polygon points="54,2 58,6 54,10 50,6" fill="#9F242B" opacity="0.82"/>
+  <polygon points="54,98 58,102 54,106 50,102" fill="#9F242B" opacity="0.82"/>
+</svg>

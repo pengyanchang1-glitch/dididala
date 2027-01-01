@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="72" viewBox="0 0 160 72">
+  <g stroke="#8F282E" fill="none" opacity="0.48">
+    <circle cx="38" cy="36" r="30" stroke-width="1.8"/>
+    <circle cx="38" cy="36" r="24" stroke-width="0.9"/>
+    <line x1="14" y1="27" x2="62" y2="27" stroke-width="0.9"/>
+    <line x1="14" y1="45" x2="62" y2="45" stroke-width="0.9"/>
+    <!-- Wave cancellation lines -->
+    <path d="M72,18 Q84,12 96,18 T120,18 T144,18 T158,18" stroke-width="1.4"/>
+    <path d="M74,29 Q86,23 98,29 T122,29 T146,29 T158,29" stroke-width="1.4"/>
+    <path d="M74,41 Q86,35 98,41 T122,41 T146,41 T158,41" stroke-width="1.4"/>
+    <path d="M72,52 Q84,46 96,52 T120,52 T144,52 T158,52" stroke-width="1.4"/>
+  </g>
+  <g fill="#8F282E" opacity="0.58" font-family="'Noto Serif JP','Songti SC',serif" text-anchor="middle">
+    <text x="38" y="23" font-size="8.5" font-weight="700" letter-spacing="1">横濱電信</text>
+    <text x="38" y="39.5" font-size="10.5" font-weight="700" letter-spacing="1.2">秘電受領</text>
+    <text x="38" y="56" font-size="7.2" font-family="Consolas,monospace">YOKOHAMA</text>
+  </g>
+</svg>

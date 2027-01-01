@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="38" height="128" viewBox="0 0 38 128">
+  <defs>
+    <linearGradient id="silkBody" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8A1A22"/>
+      <stop offset="28%" stop-color="#BE2F37"/>
+      <stop offset="56%" stop-color="#D3434B"/>
+      <stop offset="82%" stop-color="#A6232B"/>
+      <stop offset="100%" stop-color="#76151C"/>
+    </linearGradient>
+    <linearGradient id="silkShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000" stop-opacity="0.32"/>
+      <stop offset="14%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.16"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft drop shadow offset -->
+  <path d="M8,0 H34 V123 L21,107 L8,123 Z" fill="#1C1410" opacity="0.22"/>
+  <!-- Main crimson woven silk ribbon -->
+  <path d="M5,0 H31 V120 L18,104 L5,120 Z" fill="url(#silkBody)"/>
+  <path d="M5,0 H31 V120 L18,104 L5,120 Z" fill="url(#silkShade)"/>
+  <!-- Woven gold-foil edge threads -->
+  <line x1="8.5" y1="0" x2="8.5" y2="115" stroke="#E4C889" stroke-width="0.85" opacity="0.82"/>
+  <line x1="27.5" y1="0" x2="27.5" y2="115" stroke="#E4C889" stroke-width="0.85" opacity="0.82"/>
+  <!-- Subtle vertical silk weave crest -->
+  <text x="18" y="34" text-anchor="middle" font-family="'Noto Serif JP','Songti SC',serif" font-size="9.5" fill="#F1D9A2" opacity="0.86">角</text>
+  <text x="18" y="48" text-anchor="middle" font-family="'Noto Serif JP','Songti SC',serif" font-size="9.5" fill="#F1D9A2" opacity="0.86">川</text>
+  <text x="18" y="62" text-anchor="middle" font-family="'Noto Serif JP','Songti SC',serif" font-size="9.5" fill="#F1D9A2" opacity="0.86">文</text>
+  <text x="18" y="76" text-anchor="middle" font-family="'Noto Serif JP','Songti SC',serif" font-size="9.5" fill="#F1D9A2" opacity="0.86">庫</text>
+  <polygon points="18,86 21,90 18,94 15,90" fill="#E4C889" opacity="0.8"/>
+</svg>

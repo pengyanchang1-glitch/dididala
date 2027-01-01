@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+  <defs>
+    <radialGradient id="w1" cx="15%" cy="14%" r="55%">
+      <stop offset="0%" stop-color="#8ec5eb" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#8ec5eb" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#8ec5eb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="w2" cx="86%" cy="22%" r="52%">
+      <stop offset="0%" stop-color="#a88cd4" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#a88cd4" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#a88cd4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="w3" cx="78%" cy="84%" r="50%">
+      <stop offset="0%" stop-color="#e4c37b" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#e4c37b" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#e4c37b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="w4" cx="18%" cy="82%" r="48%">
+      <stop offset="0%" stop-color="#d495af" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#d495af" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="diamond" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M40 0L80 40L40 80L0 40Z" fill="none" stroke="#5c6f94" stroke-opacity="0.065" stroke-width="0.9"/>
+      <circle cx="40" cy="40" r="2.2" fill="#c59a45" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="640" fill="#f5f7fb"/>
+  <rect width="640" height="640" fill="url(#w1)"/>
+  <rect width="640" height="640" fill="url(#w2)"/>
+  <rect width="640" height="640" fill="url(#w3)"/>
+  <rect width="640" height="640" fill="url(#w4)"/>
+  <rect width="640" height="640" fill="url(#diamond)"/>
+  <!-- Subtle Taishō Artbook Vertical Literary Excerpts -->
+  <g fill="#42557a" fill-opacity="0.09" font-family="'Noto Serif SC','Yu Mincho',serif" font-size="15" writing-mode="tb">
+    <text x="48" y="42" letter-spacing="4">横浜の海霧に、異能の残光が静かに揺れる。</text>
+    <text x="592" y="88" letter-spacing="4">恥の多い生涯を送って来ました。</text>
+    <text x="546" y="340" letter-spacing="4">己が本非美玉なるを恐るるが故に。</text>
+    <text x="96" y="390" letter-spacing="4">汚れつちまつた悲しみに。</text>
+  </g>
+</svg>

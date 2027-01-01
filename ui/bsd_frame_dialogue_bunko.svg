@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72">
+  <!-- Subtle warm ink border -->
+  <rect x="1.5" y="1.5" width="69" height="69" fill="none" stroke="#CBBFA9" stroke-width="1"/>
+  <!-- Corner brass editorial crop-marks -->
+  <path d="M1.5,14 V1.5 H14" fill="none" stroke="#B59154" stroke-width="1.6"/>
+  <path d="M58,1.5 H70.5 V14" fill="none" stroke="#B59154" stroke-width="1.6"/>
+  <path d="M1.5,58 V70.5 H14" fill="none" stroke="#B59154" stroke-width="1.6"/>
+  <path d="M58,70.5 H70.5 V58" fill="none" stroke="#B59154" stroke-width="1.6"/>
+  <!-- Micro inner brass corner dots -->
+  <rect x="4.5" y="4.5" width="2" height="2" fill="#B59154" opacity="0.75"/>
+  <rect x="65.5" y="4.5" width="2" height="2" fill="#B59154" opacity="0.75"/>
+  <rect x="4.5" y="65.5" width="2" height="2" fill="#B59154" opacity="0.75"/>
+  <rect x="65.5" y="65.5" width="2" height="2" fill="#B59154" opacity="0.75"/>
+</svg>

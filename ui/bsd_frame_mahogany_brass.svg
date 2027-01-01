@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <defs>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DFC48A"/>
+      <stop offset="50%" stop-color="#B59154"/>
+      <stop offset="100%" stop-color="#7B5E2E"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B271D"/>
+      <stop offset="50%" stop-color="#2A1B14"/>
+      <stop offset="100%" stop-color="#1E130E"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer dark walnut trim -->
+  <path d="M0,0 H96 V96 H0 Z M8,8 V88 H88 V8 Z" fill="url(#wood)" fill-rule="evenodd"/>
+  <!-- Outer hairline brass edge -->
+  <rect x="1.5" y="1.5" width="93" height="93" fill="none" stroke="url(#brass)" stroke-width="1.2" opacity="0.88"/>
+  <!-- Inner recessed brass molding -->
+  <rect x="7.5" y="7.5" width="81" height="81" fill="none" stroke="url(#brass)" stroke-width="1.1" opacity="0.92"/>
+  <rect x="10.5" y="10.5" width="75" height="75" fill="none" stroke="#B59154" stroke-width="0.6" opacity="0.55"/>
+  <!-- 4 Corner Brass L-Brackets with tiny rivets -->
+  <!-- Top-Left -->
+  <path d="M0,0 H22 V6 H6 V22 H0 Z" fill="url(#brass)"/>
+  <path d="M8,8 H19 V10.5 H10.5 V19 H8 Z" fill="#DFC48A" opacity="0.9"/>
+  <circle cx="4" cy="4" r="1.4" fill="#3B271D"/><circle cx="16" cy="3.2" r="1.05" fill="#3B271D"/><circle cx="3.2" cy="16" r="1.05" fill="#3B271D"/>
+  <!-- Top-Right -->
+  <path d="M96,0 H74 V6 H90 V22 H96 Z" fill="url(#brass)"/>
+  <path d="M88,8 H77 V10.5 H85.5 V19 H88 Z" fill="#DFC48A" opacity="0.9"/>
+  <circle cx="92" cy="4" r="1.4" fill="#3B271D"/><circle cx="80" cy="3.2" r="1.05" fill="#3B271D"/><circle cx="92.8" cy="16" r="1.05" fill="#3B271D"/>
+  <!-- Bottom-Left -->
+  <path d="M0,96 H22 V90 H6 V74 H0 Z" fill="url(#brass)"/>
+  <path d="M8,88 H19 V85.5 H10.5 V77 H8 Z" fill="#DFC48A" opacity="0.9"/>
+  <circle cx="4" cy="92" r="1.4" fill="#3B271D"/><circle cx="16" cy="92.8" r="1.05" fill="#3B271D"/><circle cx="3.2" cy="80" r="1.05" fill="#3B271D"/>
+  <!-- Bottom-Right -->
+  <path d="M96,96 H74 V90 H90 V74 H96 Z" fill="url(#brass)"/>
+  <path d="M88,88 H77 V85.5 H85.5 V77 H88 Z" fill="#DFC48A" opacity="0.9"/>
+  <circle cx="92" cy="92" r="1.4" fill="#3B271D"/><circle cx="80" cy="92.8" r="1.05" fill="#3B271D"/><circle cx="92.8" cy="80" r="1.05" fill="#3B271D"/>
+  <!-- Mid-edge brass ticks -->
+  <rect x="44" y="2.5" width="8" height="2" fill="#D5B677" opacity="0.7"/>
+  <rect x="44" y="91.5" width="8" height="2" fill="#D5B677" opacity="0.7"/>
+  <rect x="2.5" y="44" width="2" height="8" fill="#D5B677" opacity="0.7"/>
+  <rect x="91.5" y="44" width="2" height="8" fill="#D5B677" opacity="0.7"/>
+</svg>
