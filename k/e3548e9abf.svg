@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <radialGradient id="wax" cx="38%" cy="34%" r="65%">
+      <stop offset="0%" stop-color="#d63848"/>
+      <stop offset="58%" stop-color="#9e1b2c"/>
+      <stop offset="100%" stop-color="#5e0d18"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff0b8"/>
+      <stop offset="50%" stop-color="#d9a648"/>
+      <stop offset="100%" stop-color="#8c5e1a"/>
+    </linearGradient>
+  </defs>
+  <path d="M60 6 C74 4,88 12,99 21 C111 31,116 46,114 61 C112 77,108 93,95 103 C82 113,68 115,54 114 C38 113,22 107,13 94 C4 81,5 64,7 49 C9 33,17 18,31 11 C41 6,50 7,60 6 Z" fill="url(#wax)" stroke="#4a0912" stroke-width="2"/>
+  <circle cx="60" cy="60" r="42" fill="none" stroke="url(#gold)" stroke-width="2.4" stroke-opacity="0.88"/>
+  <circle cx="60" cy="60" r="37" fill="none" stroke="url(#gold)" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="0.72"/>
+  <path d="M36 36 L84 84 M84 36 L36 84" stroke="url(#gold)" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M60 28 L80 38 L77 66 C75 78,60 88,60 88 C60 88,45 78,43 66 L40 38 Z" fill="#7a1220" stroke="url(#gold)" stroke-width="2.5"/>
+  <path d="M60 40 L64 52 L76 56 L64 60 L60 72 L56 60 L44 56 L56 52 Z" fill="url(#gold)"/>
+</svg>

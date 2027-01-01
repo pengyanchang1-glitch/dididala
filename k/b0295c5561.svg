@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <radialGradient id="coin" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fff7c8"/>
+      <stop offset="45%" stop-color="#f0be46"/>
+      <stop offset="85%" stop-color="#b87c18"/>
+      <stop offset="100%" stop-color="#7c4e08"/>
+    </radialGradient>
+  </defs>
+  <path d="M22 58 C6 46,4 30,16 24 C24 28,30 36,34 45 C26 45,19 50,22 58 Z" fill="#f7d674" stroke="#8a5a10" stroke-width="2"/>
+  <path d="M98 58 C114 46,116 30,104 24 C96 28,90 36,86 45 C94 45,101 50,98 58 Z" fill="#f7d674" stroke="#8a5a10" stroke-width="2"/>
+  <circle cx="60" cy="64" r="38" fill="url(#coin)" stroke="#7a4c08" stroke-width="3"/>
+  <circle cx="60" cy="64" r="31" fill="none" stroke="#fff5c0" stroke-width="1.6" stroke-dasharray="4 2.5"/>
+  <path d="M60 39 L65 56 L82 61 L65 66 L60 83 L55 66 L38 61 L55 56 Z" fill="#fff8d6" stroke="#8a5a10" stroke-width="1.8"/>
+  <circle cx="60" cy="61" r="5" fill="#b87c18"/>
+</svg>
