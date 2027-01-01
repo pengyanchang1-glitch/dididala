@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120">
+  <defs>
+    <linearGradient id="wd" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f6deb0"/>
+      <stop offset="100%" stop-color="#d4a662"/>
+    </linearGradient>
+  </defs>
+  <rect x="64" y="74" width="32" height="42" rx="4" fill="#8b5a2b" stroke="#4a2c10" stroke-width="3"/>
+  <rect x="12" y="10" width="136" height="72" rx="8" fill="url(#wd)" stroke="#5c3614" stroke-width="4"/>
+  <rect x="18" y="16" width="124" height="60" rx="5" fill="none" stroke="#8b5a2b" stroke-width="1.5" stroke-dasharray="6 3"/>
+  <text x="80" y="34" text-anchor="middle" fill="#7c2d12" font-family="serif" font-weight="900" font-size="12" letter-spacing="2">EXPLOSION SCORE</text>
+  <text x="80" y="66" text-anchor="middle" fill="#be123c" font-family="Georgia,serif" font-weight="900" font-size="34">100<tspan font-size="15" dx="3">点!</tspan></text>
+</svg>

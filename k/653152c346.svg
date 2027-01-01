@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="84" viewBox="0 0 84 84">
+  <g transform="rotate(-11 42 42)">
+    <rect x="8" y="18" width="68" height="48" rx="6" fill="#fff6f4" fill-opacity="0.72" stroke="#b8252b" stroke-width="2.8"/>
+    <rect x="13" y="23" width="58" height="38" rx="3" fill="none" stroke="#b8252b" stroke-width="1.1" stroke-dasharray="4 2"/>
+    <text x="42" y="45" text-anchor="middle" font-family="'Microsoft YaHei', 'Noto Sans SC', serif" font-weight="900" font-size="21" fill="#b8252b" letter-spacing="2">赊账</text>
+    <text x="42" y="57" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="8.5" fill="#9c2227" letter-spacing="1.5">AXEL GUILD</text>
+  </g>
+</svg>
