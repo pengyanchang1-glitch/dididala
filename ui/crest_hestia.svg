@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <radialGradient id="g1" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#1d5fa8"/>
+      <stop offset="100%" stop-color="#0d2347"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff4c4"/>
+      <stop offset="50%" stop-color="#e8b84b"/>
+      <stop offset="100%" stop-color="#9e6d1c"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#fef08a"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="url(#g1)" stroke="url(#gold)" stroke-width="3.5"/>
+  <circle cx="60" cy="60" r="49" fill="none" stroke="rgba(255,240,196,0.45)" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <!-- Sacred Hearth Flame -->
+  <path d="M60 16 C69 30 78 39 75 54 C73 63 67 68 60 70 C53 68 47 63 45 54 C42 39 51 30 60 16 Z" fill="url(#flame)" stroke="#d97706" stroke-width="1.2"/>
+  <path d="M60 29 C65 38 69 44 67 53 C65 59 62 62 60 64 C58 62 55 59 53 53 C51 44 55 38 60 29 Z" fill="#fffbeb"/>
+  <!-- Iconic Hestia Bell & Blue Ribbon -->
+  <path d="M40 66 C40 56 80 56 80 66 L86 84 C86 88 34 88 34 84 Z" fill="url(#gold)" stroke="#6d470e" stroke-width="1.5"/>
+  <ellipse cx="60" cy="84" rx="26" ry="5" fill="#7c5210"/>
+  <circle cx="60" cy="89" r="5.5" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+  <!-- Blue Ribbon Bow -->
+  <path d="M22 72 Q40 64 60 72 Q80 64 98 72 Q86 82 70 76 L60 74 L50 76 Q34 82 22 72 Z" fill="#38bdf8" stroke="#e0f2fe" stroke-width="1.4"/>
+  <path d="M52 75 L42 98 L49 94 L56 76 Z M68 75 L78 98 L71 94 L64 76 Z" fill="#0284c7" stroke="#bae6fd" stroke-width="1"/>
+  <circle cx="60" cy="72" r="4" fill="#fff" stroke="#0369a1" stroke-width="1.5"/>
+</svg>

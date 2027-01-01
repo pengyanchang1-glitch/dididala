@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <g fill="none" stroke="#f7e3b0" stroke-opacity="0.52">
+    <!-- Outer Fortress Walls of Orario -->
+    <circle cx="150" cy="150" r="136" stroke-width="2.2" stroke-dasharray="10 4"/>
+    <circle cx="150" cy="150" r="128" stroke-width="1"/>
+    <circle cx="150" cy="150" r="86" stroke-width="1" stroke-dasharray="4 4"/>
+    <circle cx="150" cy="150" r="40" stroke-width="1.5"/>
+    <!-- 8 Famous Radial Avenues of Orario -->
+    <line x1="150" y1="14" x2="150" y2="286" stroke-width="1.2"/>
+    <line x1="14" y1="150" x2="286" y2="150" stroke-width="1.2"/>
+    <line x1="54" y1="54" x2="246" y2="246" stroke-width="1.2"/>
+    <line x1="246" y1="54" x2="54" y2="246" stroke-width="1.2"/>
+    <!-- Central Tower of Babel Octagon -->
+    <polygon points="150,126 167,133 174,150 167,167 150,174 133,167 126,150 133,133" stroke-width="1.8" fill="rgba(255,244,214,0.12)"/>
+    <circle cx="150" cy="150" r="6" fill="#f7e3b0" fill-opacity="0.5"/>
+  </g>
+  <g fill="#fff2cf" fill-opacity="0.72" font-family="Georgia, serif" font-size="10" font-weight="bold" text-anchor="middle">
+    <text x="150" y="11">N · 北大街</text>
+    <text x="150" y="297">S · 南大街</text>
+    <text x="272" y="146">E</text>
+    <text x="28" y="146">W</text>
+    <text x="150" y="153" font-size="7.5">BABEL</text>
+  </g>
+</svg>

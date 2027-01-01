@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <radialGradient id="gh" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#991b1b"/>
+      <stop offset="65%" stop-color="#450a0a"/>
+      <stop offset="100%" stop-color="#1c0505"/>
+    </radialGradient>
+    <linearGradient id="ghg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fed7aa"/>
+      <stop offset="50%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#9a3412"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="url(#gh)" stroke="url(#ghg)" stroke-width="3.5"/>
+  <!-- Forge Flames -->
+  <path d="M34 54 C38 34 50 28 60 16 C70 28 82 34 86 54 C76 48 68 50 60 58 C52 50 44 48 34 54 Z" fill="#fb923c" opacity="0.88"/>
+  <!-- Anvil -->
+  <path d="M26 66 L94 66 L84 78 L72 78 L76 92 L44 92 L48 78 L36 78 Z" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+  <!-- Crossed Smithing Hammer -->
+  <line x1="42" y1="68" x2="76" y2="34" stroke="#d97706" stroke-width="6" stroke-linecap="round"/>
+  <rect x="64" y="24" width="24" height="14" rx="2" transform="rotate(45 76 31)" fill="#f8fafc" stroke="#475569" stroke-width="1.8"/>
+</svg>

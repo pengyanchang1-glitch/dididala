@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 36">
+  <defs>
+    <linearGradient id="hg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b1e24" stop-opacity="0.25"/>
+      <stop offset="18%" stop-color="#9e2028" stop-opacity="0.92"/>
+      <stop offset="50%" stop-color="#b88328" stop-opacity="0.98"/>
+      <stop offset="82%" stop-color="#9e2028" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#8b1e24" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+  <line x1="8" y1="4" x2="592" y2="4" stroke="url(#hg)" stroke-width="1.2"/>
+  <line x1="8" y1="32" x2="592" y2="32" stroke="url(#hg)" stroke-width="1.2"/>
+  <g fill="none" stroke="url(#hg)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Sacred Flame & Sun Hieroglyphs -->
+    <polygon points="36,27 44,9 52,27"/>
+    <circle cx="44" cy="21" r="3"/>
+    <path d="M64,10 L64,26 M60,14 L68,14 M60,22 L68,22"/>
+    <circle cx="84" cy="18" r="8"/><circle cx="84" cy="18" r="2.5" fill="url(#hg)"/>
+    <path d="M102,26 L108,10 L114,26 M104,21 L112,21 M122,10 L122,26 L130,26"/>
+    <polygon points="144,10 152,18 144,26 136,18"/><circle cx="144" cy="18" r="2"/>
+    <path d="M162,11 L174,11 L164,25 L176,25 M186,10 L186,26 M182,18 L190,18"/>
+    <path d="M202,25 Q210,8 218,25 M205,18 L215,18"/>
+    <circle cx="234" cy="18" r="7"/><path d="M227,18 L241,18 M234,11 L234,25"/>
+    <path d="M252,26 L252,10 L262,18 L252,26 M272,10 L280,26 M280,10 L272,26"/>
+    <!-- Center Hestia Sacred Altar Emblem -->
+    <circle cx="300" cy="18" r="10" stroke-width="2"/>
+    <path d="M300,10 C304,15 305,20 300,25 C295,20 296,15 300,10 Z" fill="url(#hg)"/>
+    <!-- Right Mirrored Hieroglyphs -->
+    <path d="M320,10 L328,26 M328,10 L320,26 M348,26 L348,10 L338,18 L348,26"/>
+    <circle cx="366" cy="18" r="7"/><path d="M359,18 L373,18 M366,11 L366,25"/>
+    <path d="M382,25 Q390,8 398,25 M385,18 L395,18"/>
+    <path d="M414,10 L414,26 M410,18 L418,18 M426,11 L438,11 L428,25 L440,25"/>
+    <polygon points="456,10 464,18 456,26 448,18"/><circle cx="456" cy="18" r="2"/>
+    <path d="M472,26 L480,26 L480,10 M488,26 L494,10 L500,26 M490,21 L498,21"/>
+    <circle cx="516" cy="18" r="8"/><circle cx="516" cy="18" r="2.5" fill="url(#hg)"/>
+    <path d="M536,10 L536,26 M532,14 L540,14 M532,22 L540,22"/>
+    <polygon points="548,27 556,9 564,27"/>
+    <circle cx="556" cy="21" r="3"/>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 44">
+  <g transform="rotate(-3 60 22)">
+    <rect x="3" y="3" width="114" height="38" rx="3" fill="rgba(172,32,36,0.08)" stroke="#b22428" stroke-width="2.6" stroke-dasharray="18 2 34 1.5"/>
+    <rect x="7" y="7" width="106" height="30" rx="1.5" fill="none" stroke="#b22428" stroke-width="1.1"/>
+    <text x="60" y="28" text-anchor="middle" fill="#b22428" font-family="Songti SC, Noto Serif SC, Georgia, serif" font-size="16" font-weight="900" letter-spacing="3">ORARIO印</text>
+  </g>
+</svg>

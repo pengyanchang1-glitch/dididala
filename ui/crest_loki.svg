@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <radialGradient id="gl" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#c2410c"/>
+      <stop offset="60%" stop-color="#7c1d18"/>
+      <stop offset="100%" stop-color="#2a0a0d"/>
+    </radialGradient>
+    <linearGradient id="gld" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="55%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="url(#gl)" stroke="url(#gld)" stroke-width="3.5"/>
+  <circle cx="60" cy="60" r="49" fill="none" stroke="rgba(253,230,138,0.4)" stroke-width="1.2"/>
+  <!-- Jester 3-point Crown -->
+  <path d="M24 44 C26 24 42 22 48 39 L60 16 L72 39 C78 22 94 24 96 44 L84 52 L36 52 Z" fill="url(#gld)" stroke="#5c2808" stroke-width="1.6"/>
+  <circle cx="24" cy="43" r="4.5" fill="#fef08a"/>
+  <circle cx="60" cy="16" r="5" fill="#fef08a"/>
+  <circle cx="96" cy="43" r="4.5" fill="#fef08a"/>
+  <!-- Smiling Jester Mask -->
+  <path d="M35 50 L85 50 C86 76 74 96 60 100 C46 96 34 76 35 50 Z" fill="#fef3c7" stroke="#7c2d12" stroke-width="2"/>
+  <path d="M43 64 Q49 58 55 64" fill="none" stroke="#7c1d18" stroke-width="3" stroke-linecap="round"/>
+  <path d="M65 64 Q71 58 77 64" fill="none" stroke="#7c1d18" stroke-width="3" stroke-linecap="round"/>
+  <path d="M44 76 Q60 90 76 76 Q60 83 44 76 Z" fill="#b91c1c"/>
+  <polygon points="60,67 57,72 63,72" fill="#dc2626"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 140">
+  <defs>
+    <linearGradient id="bt" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#9ecbff"/>
+    </linearGradient>
+    <linearGradient id="ab2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4cc9f0"/>
+      <stop offset="50%" stop-color="#9b6dff"/>
+      <stop offset="100%" stop-color="#ff3b5c"/>
+    </linearGradient>
+  </defs>
+  <!-- Soaring White Babel Tower -->
+  <polygon points="50,4 58,48 42,48" fill="url(#bt)"/>
+  <rect x="36" y="48" width="28" height="10" fill="#d8ecff"/>
+  <!-- Ground Horizon -->
+  <line x1="6" y1="60" x2="94" y2="60" stroke="#f4c453" stroke-width="2"/>
+  <!-- Inverted Expanding Dungeon Labyrinth Layers -->
+  <polygon points="34,65 66,65 74,80 26,80" fill="none" stroke="url(#ab2)" stroke-width="1.8"/>
+  <polygon points="24,85 76,85 84,102 16,102" fill="none" stroke="url(#ab2)" stroke-width="1.8"/>
+  <polygon points="14,107 86,107 50,136" fill="rgba(255,59,92,0.18)" stroke="#ff3b5c" stroke-width="2"/>
+  <circle cx="50" cy="118" r="4" fill="#ffdf6e"/>
+</svg>

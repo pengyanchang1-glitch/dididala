@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <radialGradient id="gf" cx="50%" cy="35%" r="62%">
+      <stop offset="0%" stop-color="#4c1d95"/>
+      <stop offset="62%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#090714"/>
+    </radialGradient>
+    <linearGradient id="gfg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="45%" stop-color="#f5c451"/>
+      <stop offset="100%" stop-color="#9a6715"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="url(#gf)" stroke="url(#gfg)" stroke-width="3.5"/>
+  <circle cx="60" cy="60" r="49" fill="none" stroke="rgba(245,196,81,0.45)" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <!-- Golden Wings -->
+  <path d="M58 64 C38 56 22 42 16 28 C28 32 39 39 47 47 C36 44 25 46 18 52 C29 53 40 57 49 62 C36 63 26 68 22 75 C35 73 46 70 55 68 Z" fill="url(#gfg)"/>
+  <path d="M62 64 C82 56 98 42 104 28 C92 32 81 39 73 47 C84 44 95 46 102 52 C91 53 80 57 71 62 C84 63 94 68 98 75 C85 73 74 70 65 68 Z" fill="url(#gfg)"/>
+  <!-- Radiant Heart & Crown -->
+  <path d="M60 92 C44 79 38 67 42 56 C45 48 55 48 60 56 C65 48 75 48 78 56 C82 67 76 79 60 92 Z" fill="#e11d48" stroke="#fef08a" stroke-width="2"/>
+  <path d="M46 42 L51 30 L60 37 L69 30 L74 42 Z" fill="url(#gfg)" stroke="#713f12" stroke-width="1.2"/>
+</svg>

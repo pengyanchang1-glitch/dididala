@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220">
+  <defs>
+    <linearGradient id="ba" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#ba)">
+    <circle cx="110" cy="110" r="102" stroke-width="2" opacity="0.75"/>
+    <circle cx="110" cy="110" r="88" stroke-width="1" stroke-dasharray="4 4" opacity="0.6"/>
+    <ellipse cx="110" cy="110" rx="96" ry="38" transform="rotate(-24 110 110)" stroke-width="1.4" opacity="0.75"/>
+    <ellipse cx="110" cy="110" rx="96" ry="38" transform="rotate(24 110 110)" stroke-width="1.4" opacity="0.75"/>
+    <line x1="110" y1="8" x2="110" y2="212" stroke-width="1" opacity="0.45"/>
+    <line x1="8" y1="110" x2="212" y2="110" stroke-width="1" opacity="0.45"/>
+  </g>
+  <polygon points="110,32 117,110 110,188 103,110" fill="rgba(245,158,11,0.35)" stroke="#fde68a" stroke-width="1.2"/>
+  <circle cx="110" cy="110" r="12" fill="#0f172a" stroke="#38bdf8" stroke-width="2.2"/>
+  <polygon points="110,101 117,110 110,119 103,110" fill="#e879f9"/>
+</svg>

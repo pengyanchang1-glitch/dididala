@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <radialGradient id="gx" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#312e81"/>
+      <stop offset="65%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#09071a"/>
+    </radialGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="url(#gx)" stroke="#a855f7" stroke-width="3.5"/>
+  <!-- Dragon Wings & Amber Crystal (Wiene's forehead jewel) -->
+  <path d="M56 62 L22 36 L26 60 L18 74 L46 74 Z" fill="#38bdf8" opacity="0.85"/>
+  <path d="M64 62 L98 36 L94 60 L102 74 L74 74 Z" fill="#c084fc" opacity="0.85"/>
+  <polygon points="60,22 76,58 60,96 44,58" fill="#f59e0b" stroke="#fef08a" stroke-width="2.5"/>
+  <polygon points="60,34 69,58 60,82 51,58" fill="#fef3c7" opacity="0.8"/>
+</svg>

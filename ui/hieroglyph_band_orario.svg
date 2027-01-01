@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 28">
+  <defs>
+    <linearGradient id="og" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5A798A" stop-opacity="0.15"/>
+      <stop offset="20%" stop-color="#1C4B62" stop-opacity="0.82"/>
+      <stop offset="50%" stop-color="#B88B3B" stop-opacity="0.96"/>
+      <stop offset="80%" stop-color="#1C4B62" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#5A798A" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <line x1="6" y1="3" x2="634" y2="3" stroke="url(#og)" stroke-width="1"/>
+  <line x1="6" y1="25" x2="634" y2="25" stroke="url(#og)" stroke-width="1"/>
+  <g fill="none" stroke="url(#og)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="36,21 43,7 50,21"/><circle cx="43" cy="16" r="2.2"/>
+    <path d="M62,8 L62,20 M58,11 L66,11 M58,17 L66,17"/>
+    <circle cx="82" cy="14" r="6"/><circle cx="82" cy="14" r="1.8" fill="url(#og)"/>
+    <path d="M98,20 L104,8 L110,20 M100,16 L108,16 M118,8 L118,20 L125,20"/>
+    <polygon points="140,8 147,14 140,20 133,14"/><circle cx="140" cy="14" r="1.6"/>
+    <path d="M158,9 L169,9 L160,19 L171,19 M181,8 L181,20 M177,14 L185,14"/>
+    <path d="M198,19 Q206,6 214,19 M201,14 L211,14"/>
+    <circle cx="230" cy="14" r="5.5"/><path d="M224.5,14 L235.5,14 M230,8.5 L230,19.5"/>
+    <path d="M248,20 L248,8 L258,14 L248,20 M268,8 L275,20 M275,8 L268,20"/>
+    <path d="M289,14 L298,6 L307,14 L298,22 Z" stroke-width="1.4"/>
+    <circle cx="320" cy="14" r="8" stroke-width="1.5"/>
+    <path d="M320,8 C323,12 324,16 320,20 C316,16 317,12 320,8 Z" fill="url(#og)"/>
+    <path d="M333,14 L342,6 L351,14 L342,22 Z" stroke-width="1.4"/>
+    <path d="M365,8 L372,20 M372,8 L365,20 M392,20 L392,8 L382,14 L392,20"/>
+    <circle cx="410" cy="14" r="5.5"/><path d="M404.5,14 L415.5,14 M410,8.5 L410,19.5"/>
+    <path d="M426,19 Q434,6 442,19 M429,14 L439,14"/>
+    <path d="M459,8 L459,20 M455,14 L463,14 M469,9 L480,9 L471,19 L482,19"/>
+    <polygon points="500,8 507,14 500,20 493,14"/><circle cx="500" cy="14" r="1.6"/>
+    <path d="M515,20 L522,20 L522,8 M530,20 L536,8 L542,20 M532,16 L540,16"/>
+    <circle cx="558" cy="14" r="6"/><circle cx="558" cy="14" r="1.8" fill="url(#og)"/>
+    <path d="M578,8 L578,20 M574,11 L582,11 M574,17 L582,17"/>
+    <polygon points="590,21 597,7 604,21"/><circle cx="597" cy="16" r="2.2"/>
+  </g>
+</svg>

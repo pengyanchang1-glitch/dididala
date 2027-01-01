@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+  <defs>
+    <linearGradient id="hk" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="35%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <!-- Black Mythril Blade -->
+  <path d="M68 10 C52 14 36 28 24 44 L36 56 C52 44 66 28 68 10 Z" fill="url(#hk)" stroke="#94a3b8" stroke-width="1.5"/>
+  <!-- Glowing Hieroglyphs along blade -->
+  <path d="M35 44 L44 35 M46 33 L54 25 M56 23 L62 17" stroke="#c084fc" stroke-width="2.2" stroke-dasharray="3 2" stroke-linecap="round"/>
+  <!-- Silver Guard -->
+  <path d="M18 40 L40 62 L35 66 L14 45 Z" fill="#e2e8f0" stroke="#475569" stroke-width="1.4"/>
+  <!-- Blue Ribbon Wrapped Hilt -->
+  <path d="M24 54 L10 68 L14 72 L28 58 Z" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="11" cy="70" r="4" fill="#e2e8f0" stroke="#0284c7" stroke-width="1.5"/>
+</svg>
