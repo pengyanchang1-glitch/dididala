@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <defs>
+    <linearGradient id="bfBlue" x1="10" y1="8" x2="70" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DDF8FF"/>
+      <stop offset="45%" stop-color="#58C8FF"/>
+      <stop offset="100%" stop-color="#5D7BFF"/>
+    </linearGradient>
+    <linearGradient id="bfGold" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE8A6"/>
+      <stop offset="100%" stop-color="#C89B46"/>
+    </linearGradient>
+  </defs>
+  <circle cx="40" cy="40" r="35" stroke="url(#bfBlue)" stroke-width="0.9" stroke-dasharray="3 3" opacity="0.5"/>
+  <path d="M40 38 C31 18, 10 12, 11 29 C12 41, 27 44, 40 42 Z" fill="url(#bfBlue)" fill-opacity="0.32" stroke="url(#bfBlue)" stroke-width="1.6"/>
+  <path d="M40 38 C49 18, 70 12, 69 29 C68 41, 53 44, 40 42 Z" fill="url(#bfBlue)" fill-opacity="0.32" stroke="url(#bfBlue)" stroke-width="1.6"/>
+  <path d="M40 42 C30 45, 16 53, 21 65 C25 72, 35 62, 40 48 Z" fill="url(#bfBlue)" fill-opacity="0.22" stroke="url(#bfBlue)" stroke-width="1.4"/>
+  <path d="M40 42 C50 45, 64 53, 59 65 C55 72, 45 62, 40 48 Z" fill="url(#bfBlue)" fill-opacity="0.22" stroke="url(#bfBlue)" stroke-width="1.4"/>
+  <polygon points="40,14 43,36 40,66 37,36" fill="url(#bfGold)"/>
+  <circle cx="23" cy="27" r="1.8" fill="#FFF"/>
+  <circle cx="57" cy="27" r="1.8" fill="#FFF"/>
+  <circle cx="40" cy="9" r="2" fill="#FFE8A6"/>
+</svg>
