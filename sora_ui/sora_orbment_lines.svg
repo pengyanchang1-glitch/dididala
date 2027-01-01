@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220">
+  <defs>
+    <radialGradient id="hubGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00e1fd" stop-opacity="0.55"/>
+      <stop offset="65%" stop-color="#049dd9" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#035aa7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00e1fd"/>
+      <stop offset="50%" stop-color="#fac112"/>
+      <stop offset="100%" stop-color="#f99d36"/>
+    </linearGradient>
+    <linearGradient id="line2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fac112"/>
+      <stop offset="100%" stop-color="#ac2237"/>
+    </linearGradient>
+  </defs>
+  <circle cx="110" cy="110" r="88" fill="url(#hubGlow)"/>
+  <circle cx="110" cy="110" r="72" fill="none" stroke="#fac112" stroke-width="1.6" stroke-dasharray="5 3" opacity="0.78"/>
+  <circle cx="110" cy="110" r="52" fill="none" stroke="#00e1fd" stroke-width="1.2" opacity="0.55"/>
+  <!-- Hexagonal Septium Circuit Lines connecting Center Hub (110,110) & 6 Radial Slots -->
+  <!-- Slots at: (110,34), (176,72), (176,148), (110,186), (44,148), (44,72) -->
+  <polyline points="110,110 110,34 176,72 176,148 110,186" fill="none" stroke="url(#line1)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="110,110 44,72 44,148 110,186" fill="none" stroke="url(#line2)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 2"/>
+  <line x1="110" y1="110" x2="176" y2="72" stroke="#00e1fd" stroke-width="1.8" opacity="0.75"/>
+  <line x1="110" y1="110" x2="44" y2="148" stroke="#fac112" stroke-width="1.8" opacity="0.75"/>
+  <circle cx="110" cy="110" r="17" fill="#061b36" stroke="#fac112" stroke-width="2.2"/>
+</svg>

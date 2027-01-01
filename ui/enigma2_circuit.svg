@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <defs>
+    <radialGradient id="eg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#0e86d4" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#102542" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="az" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="50%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <circle cx="160" cy="160" r="148" fill="url(#eg)"/>
+  <polygon points="160,16 285,88 285,232 160,304 35,232 35,88" fill="none" stroke="url(#az)" stroke-width="1.4" stroke-opacity="0.6"/>
+  <circle cx="160" cy="160" r="118" fill="none" stroke="#38bdf8" stroke-width="0.9" stroke-dasharray="6 4" stroke-opacity="0.5"/>
+  <circle cx="160" cy="160" r="54" fill="none" stroke="#f5b841" stroke-width="1.4" stroke-opacity="0.75"/>
+  <!-- Enigma II Circuit Traces -->
+  <g stroke="#38bdf8" stroke-width="2.2" stroke-opacity="0.85" fill="none">
+    <path d="M160 160 L160 54 L250 106 L250 214"/>
+    <path d="M160 160 L70 106 L70 214 L160 266"/>
+    <path d="M160 160 L250 214"/>
+  </g>
+  <!-- Center Master Quartz Hex -->
+  <polygon points="160,124 192,142 192,178 160,196 128,178 128,142" fill="#0f2744" stroke="#f5b841" stroke-width="2.2"/>
+  <polygon points="160,135 182,147 182,173 160,185 138,173 138,147" fill="#0ea5e9" fill-opacity="0.35" stroke="#7dd3fc" stroke-width="1"/>
+  <text x="160" y="164" text-anchor="middle" fill="#e0f2fe" font-size="9.5" font-family="sans-serif" font-weight="800" letter-spacing="1">ENIGMA</text>
+  <!-- 7 Hex Septium Sockets -->
+  <g stroke="#7dd3fc" stroke-width="1.6">
+    <circle cx="160" cy="54" r="16" fill="#0c2440"/><circle cx="250" cy="106" r="16" fill="#0c2440"/>
+    <circle cx="250" cy="214" r="16" fill="#0c2440"/><circle cx="160" cy="266" r="16" fill="#0c2440"/>
+    <circle cx="70" cy="214" r="16" fill="#0c2440"/><circle cx="70" cy="106" r="16" fill="#0c2440"/>
+    <circle cx="206" cy="240" r="14" fill="#172742"/>
+  </g>
+  <g font-size="10" font-weight="800" text-anchor="middle" font-family="sans-serif">
+    <text x="160" y="58" fill="#38bdf8">水</text><text x="250" y="110" fill="#4ade80">风</text>
+    <text x="250" y="218" fill="#f87171">火</text><text x="160" y="270" fill="#facc15">空</text>
+    <text x="70" y="218" fill="#f59e0b">地</text><text x="70" y="110" fill="#e2e8f0">幻</text>
+    <text x="206" y="244" fill="#c084fc">时</text>
+  </g>
+</svg>

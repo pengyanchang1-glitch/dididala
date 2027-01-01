@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 205">
+  <defs>
+    <linearGradient id="lgcFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#f0c46c" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer & Inner Concentric Alignment Triangles -->
+  <polygon points="120,24 210,174 30,174" fill="rgba(10,18,36,0.72)" stroke="rgba(148,163,184,0.35)" stroke-width="1.4"/>
+  <polygon points="120,56 182,158 58,158" fill="none" stroke="rgba(148,163,184,0.22)" stroke-width="1" stroke-dasharray="3 3"/>
+  <polygon points="120,88 152,142 88,142" fill="none" stroke="rgba(148,163,184,0.18)" stroke-width="1"/>
+  <!-- Axes -->
+  <g stroke="rgba(148,163,184,0.3)" stroke-width="1">
+    <line x1="120" y1="124" x2="120" y2="24"/>
+    <line x1="120" y1="124" x2="210" y2="174"/>
+    <line x1="120" y1="124" x2="30" y2="174"/>
+  </g>
+  <!-- Plotted L.G.C. Alignment Polygon -->
+  <polygon points="120,46 188,162 62,156" fill="url(#lgcFill)" stroke="#f0c46c" stroke-width="2"/>
+  <circle cx="120" cy="46" r="4.5" fill="#38bdf8" stroke="#fff" stroke-width="1.4"/>
+  <circle cx="188" cy="162" r="4.5" fill="#f0c46c" stroke="#fff" stroke-width="1.4"/>
+  <circle cx="62" cy="156" r="4.5" fill="#f43f5e" stroke="#fff" stroke-width="1.4"/>
+  <!-- Vertex Labels -->
+  <text x="120" y="15" text-anchor="middle" fill="#60d5ff" font-size="11" font-weight="900" letter-spacing="1">LAW · 秩序</text>
+  <text x="218" y="192" text-anchor="end" fill="#f5cf78" font-size="11" font-weight="900">GRAY · 灰色</text>
+  <text x="22" y="192" text-anchor="start" fill="#fb7185" font-size="11" font-weight="900">CHAOS · 混沌</text>
+</svg>

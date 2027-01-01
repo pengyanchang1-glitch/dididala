@@ -1,0 +1,154 @@
+/* ==========================================================================
+   轨迹 V9 独立换肤主题：创之轨迹 · 纯白银镜 (Trails into Reverie)
+   ==========================================================================
+   配色特征：梦幻回廊纯白瓷镜 × 苍穹幻蓝 × 浅香槟铂金
+   导力硬件：ARCUS II 纯白银镜零层核心
+   评级体系：梦幻回廊 RP 三线交汇（解放/英雄/隐者）
+   使用方法：直接全选复制本文件，粘贴至 kiseki_v9_base.css 末尾（或酒馆 Custom CSS 底部）即可立即生效！
+   ========================================================================== */
+
+/* --- 创之轨迹 · 纯白银镜 (Trails into Reverie) · 配色令牌 × 专属导力器主板 SVG --- */
+:is(.kai7-shell, .custom-kai7-shell) {
+  --kai-obs-1: #EDF3FB; --kai-obs-2: #F7FAFF; --kai-obs-3: #E3ECF8;
+  --kai-plat-bg: #E7EEF8; --kai-plat-1: #F2F6FC; --kai-plat-2: #FAFCFF; --kai-story-bg: #F7FAFE;
+  --kai-ink: #16253E; --kai-sub: #4E6485; --kai-star-hi: #16253E; --kai-star-sub: #4D6588;
+  --kai-cyan: #3B82E6; --kai-cyan-hi: #1E63C6; --kai-gold: #C4A25E; --kai-gold-hi: #8B6926; --kai-gold-ink: #7A5B1F;
+  --kai-line: rgba(94, 128, 178, 0.28); --kai-line-strong: rgba(84, 122, 176, 0.45);
+  --kai-dropcap-uri: url("data:image/svg+xml;utf8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2064%2064%22%20fill=%22none%22%3E%0A%20%20%20%20%20%20%3Ccircle%20cx=%2232%22%20cy=%2232%22%20r=%2226%22%20stroke=%22%233B82E6%22%20stroke-opacity=%220.30%22%20stroke-width=%221%22%20stroke-dasharray=%224%203%22/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx=%2232%22%20cy=%2232%22%20r=%2220%22%20stroke=%22%23C4A25E%22%20stroke-opacity=%220.40%22%20stroke-width=%220.9%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d=%22M6%2015%20V6%20H15%20M58%2049%20V58%20H49%22%20stroke=%22%23C4A25E%22%20stroke-opacity=%220.88%22%20stroke-width=%221.3%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d=%22M51%209%20L52.8%2013.4%20L57%2015%20L52.8%2016.6%20L51%2021%20L49.2%2016.6%20L45%2015%20L49.2%2013.4%20Z%22%20fill=%22%233B82E6%22%20fill-opacity=%220.88%22/%3E%0A%20%20%20%20%3C/svg%3E"); --kai-astrolabe-uri: url("data:image/svg+xml;utf8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20420%20420%22%20fill=%22none%22%3E%0A%20%20%20%20%20%20%3Ccircle%20cx=%22210%22%20cy=%22210%22%20r=%22196%22%20stroke=%22%23C4A25E%22%20stroke-opacity=%220.34%22%20stroke-width=%221%22/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx=%22210%22%20cy=%22210%22%20r=%22184%22%20stroke=%22%233B82E6%22%20stroke-opacity=%220.46%22%20stroke-width=%221.1%22%20stroke-dasharray=%228%205%202%205%22/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx=%22210%22%20cy=%22210%22%20r=%22152%22%20stroke=%22%238AA8D6%22%20stroke-opacity=%220.24%22%20stroke-width=%220.9%22%20stroke-dasharray=%223%206%22/%3E%0A%20%20%20%20%20%20%3Cpolygon%20points=%22210,22%20373,116%20373,304%20210,398%2047,304%2047,116%22%20stroke=%22%23C4A25E%22%20stroke-opacity=%220.24%22%20stroke-width=%221%22/%3E%0A%20%20%20%20%20%20%3Ccircle%20cx=%22210%22%20cy=%22210%22%20r=%22108%22%20stroke=%22%233B82E6%22%20stroke-opacity=%220.22%22%20stroke-width=%220.9%22/%3E%0A%20%20%20%20%3C/svg%3E"); --kai-xipha-uri: url("data:image/svg+xml;utf8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20560%20286%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id=%22xm%22%20x1=%220%22%20y1=%220%22%20x2=%221%22%20y2=%221%22%3E%3Cstop%20offset=%220%25%22%20stop-color=%22%23FAFCFF%22%20stop-opacity=%220.98%22/%3E%3Cstop%20offset=%2250%25%22%20stop-color=%22%23EEF3FB%22%20stop-opacity=%220.98%22/%3E%3Cstop%20offset=%22100%25%22%20stop-color=%22%23E4EDF8%22%20stop-opacity=%220.98%22/%3E%3C/linearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id=%22xrim%22%20x1=%220%22%20y1=%220%22%20x2=%221%22%20y2=%221%22%3E%3Cstop%20offset=%220%25%22%20stop-color=%22%235B9BF0%22%20stop-opacity=%220.78%22/%3E%3Cstop%20offset=%2250%25%22%20stop-color=%22%23A8BEDB%22%20stop-opacity=%220.68%22/%3E%3Cstop%20offset=%22100%25%22%20stop-color=%22%23C9AC72%22%20stop-opacity=%220.78%22/%3E%3C/linearGradient%3E%0A%20%20%20%20%3CradialGradient%20id=%22xcore%22%20cx=%2250%25%22%20cy=%2250%25%22%20r=%2250%25%22%3E%3Cstop%20offset=%220%25%22%20stop-color=%22%2378B6FF%22%20stop-opacity=%220.34%22/%3E%3Cstop%20offset=%2250%25%22%20stop-color=%22%23C9AC72%22%20stop-opacity=%220.14%22/%3E%3Cstop%20offset=%22100%25%22%20stop-color=%22%23EEF3FB%22%20stop-opacity=%220%22/%3E%3C/radialGradient%3E%0A%20%20%20%20%3ClinearGradient%20id=%22xlW%22%20x1=%221%22%20y1=%221%22%20x2=%220%22%20y2=%220%22%3E%3Cstop%20offset=%220%25%22%20stop-color=%22%233B82E6%22/%3E%3Cstop%20offset=%22100%25%22%20stop-color=%22%237FAEEB%22/%3E%3C/linearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id=%22xlS%22%20x1=%220%22%20y1=%221%22%20x2=%221%22%20y2=%220%22%3E%3Cstop%20offset=%220%25%22%20stop-color=%22%23C4A25E%22/%3E%3Cstop%20offset=%22100%25%22%20stop-color=%22%23DFC48C%22/%3E%3C/linearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id=%22xlD%22%20x1=%221%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%25%22%20stop-color=%22%233B82E6%22/%3E%3Cstop%20offset=%22100%25%22%20stop-color=%22%2357B5D6%22/%3E%3C/linearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id=%22xlE%22%20x1=%220%22%20y1=%220%22%20x2=%221%22%20y2=%221%22%3E%3Cstop%20offset=%220%25%22%20stop-color=%22%238A76D6%22/%3E%3Cstop%20offset=%22100%25%22%20stop-color=%22%23B3A3E8%22/%3E%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Cpolygon%20points=%2220,5%20540,5%20555,20%20555,266%20540,281%2020,281%205,266%205,20%22%20fill=%22url(%23xm)%22%20stroke=%22url(%23xrim)%22%20stroke-width=%221.6%22/%3E%0A%20%20%3Cpolygon%20points=%2225,11%20535,11%20549,25%20549,261%20535,275%2025,275%2011,261%2011,25%22%20fill=%22none%22%20stroke=%22%239EB4D2%22%20stroke-opacity=%220.48%22%20stroke-width=%221%22/%3E%0A%20%20%3Cline%20x1=%22280%22%20y1=%2214%22%20x2=%22280%22%20y2=%22272%22%20stroke=%22%235B9BF0%22%20stroke-opacity=%220.22%22%20stroke-dasharray=%223%204%22/%3E%0A%20%20%3Cline%20x1=%2214%22%20y1=%22143%22%20x2=%22546%22%20y2=%22143%22%20stroke=%22%23C4A25E%22%20stroke-opacity=%220.24%22%20stroke-dasharray=%223%204%22/%3E%0A%20%20%3Ccircle%20cx=%22280%22%20cy=%22143%22%20r=%22114%22%20fill=%22url(%23xcore)%22/%3E%0A%20%20%3Ccircle%20cx=%22280%22%20cy=%22143%22%20r=%2292%22%20fill=%22none%22%20stroke=%22%235B9BF0%22%20stroke-opacity=%220.42%22%20stroke-width=%221.1%22%20stroke-dasharray=%2216%206%203%206%22/%3E%0A%20%20%3Ccircle%20cx=%22280%22%20cy=%22143%22%20r=%2276%22%20fill=%22none%22%20stroke=%22%23C4A25E%22%20stroke-opacity=%220.56%22%20stroke-width=%221.2%22/%3E%0A%20%20%3Cpolygon%20points=%22280,60%20352,143%20280,226%20208,143%22%20fill=%22rgba(255,255,255,0.68)%22%20stroke=%22%235B9BF0%22%20stroke-opacity=%220.52%22%20stroke-width=%221.1%22/%3E%0A%20%20%3Cpolygon%20points=%22280,74%20340,143%20280,212%20220,143%22%20fill=%22none%22%20stroke=%22%23C4A25E%22%20stroke-opacity=%220.44%22%20stroke-width=%220.9%22/%3E%0A%20%20%3Cpath%20d=%22M226,114%20L186,74%20L28,74%22%20fill=%22none%22%20stroke=%22url(%23xlW)%22%20stroke-width=%222.1%22/%3E%0A%20%20%3Ccircle%20cx=%22186%22%20cy=%2274%22%20r=%223.6%22%20fill=%22%233B82E6%22%20stroke=%22%23FFFFFF%22%20stroke-width=%221.2%22/%3E%0A%20%20%3Cpath%20d=%22M334,114%20L374,74%20L532,74%22%20fill=%22none%22%20stroke=%22url(%23xlS)%22%20stroke-width=%222.1%22/%3E%0A%20%20%3Ccircle%20cx=%22374%22%20cy=%2274%22%20r=%223.6%22%20fill=%22%23C4A25E%22%20stroke=%22%23FFFFFF%22%20stroke-width=%221.2%22/%3E%0A%20%20%3Cpath%20d=%22M226,172%20L186,212%20L28,212%22%20fill=%22none%22%20stroke=%22url(%23xlD)%22%20stroke-width=%222.1%22/%3E%0A%20%20%3Ccircle%20cx=%22186%22%20cy=%22212%22%20r=%223.6%22%20fill=%22%233898B8%22%20stroke=%22%23FFFFFF%22%20stroke-width=%221.2%22/%3E%0A%20%20%3Cpath%20d=%22M334,172%20L374,212%20L532,212%22%20fill=%22none%22%20stroke=%22url(%23xlE)%22%20stroke-width=%222.1%22/%3E%0A%20%20%3Ccircle%20cx=%22374%22%20cy=%22212%22%20r=%223.6%22%20fill=%22%238A76D6%22%20stroke=%22%23FFFFFF%22%20stroke-width=%221.2%22/%3E%0A%20%20%3Ccircle%20cx=%22280%22%20cy=%22143%22%20r=%2247%22%20fill=%22rgba(246,250,255,0.92)%22%20stroke=%22%23C4A25E%22%20stroke-width=%221.8%22/%3E%0A%20%20%3Ccircle%20cx=%22280%22%20cy=%22143%22%20r=%2241%22%20fill=%22none%22%20stroke=%22%233B82E6%22%20stroke-opacity=%220.78%22%20stroke-width=%221.2%22/%3E%0A%20%20%3C%21--%203-Route%20Reverie%20Mirror%20Triangle%20Prism%20--%3E%0A%20%20%3Cpolygon%20points=%22280,68%20345,180%20215,180%22%20fill=%22none%22%20stroke=%22%233B82E6%22%20stroke-opacity=%220.34%22%20stroke-width=%221%22%20stroke-dasharray=%224%203%22/%3E%0A%20%20%3Ctext%20x=%22280%22%20y=%2225%22%20text-anchor=%22middle%22%20font-family=%22Consolas,monospace%22%20font-size=%228.6%22%20fill=%22%2323406E%22%20opacity=%220.90%22%20letter-spacing=%222.8%22%3EREINFORD%20//%20ARCUS%20II%20%C2%B7%20REVERIE%20MIRROR%20CORE%3C/text%3E%0A%3C/svg%3E");
+}
+:is(.kai7-hc-center, .custom-kai7-hc-center) b::before { content: "REVERIE CORE // "; color: #2865BE; }
+:is(.kai7-hc-orb, .custom-kai7-hc-orb) { background-image: url("file:///C:/MySpecialFolder/SillyTavern/public/kiseki_assets/hajimari_rip/mq_rev_star.webp") !important; filter: drop-shadow(0 0 14px rgba(59, 130, 230, 0.72)) !important; }
+:is(.kai7-mare-core, .custom-kai7-mare-core) { background-image: url("file:///C:/MySpecialFolder/SillyTavern/public/kiseki_assets/hajimari_rip/mq_rev_star.webp") !important; }
+:is(.kai7-head, .custom-kai7-head) { background: linear-gradient(135deg, #FAFCFF 0%, #EAF1FB 56%, #F3F7FE 100%) !important; }
+:is(.kai7-head, .custom-kai7-head) :is(.kai7-crest, .custom-kai7-crest) { background-image: url("file:///C:/MySpecialFolder/SillyTavern/public/kiseki_assets/orgs/thors.webp") !important; }
+:is(.kai7-hd-top, .custom-kai7-hd-top) { background-image: url("file:///C:/MySpecialFolder/SillyTavern/public/kiseki_assets/official_logos/logo_hajimari.webp") !important; background-size: 176px auto !important; background-position: right 24px center !important; }
+:is(.kai7-cg-stage, .custom-kai7-cg-stage) { background-image: url("file:///C:/MySpecialFolder/SillyTavern/public/kiseki_assets/hajimari_rip/title_keyart_hajimari.webp") !important; }
+
+
+/* Pure-White Silver Mirror Full Surfaces (Reverie Corridor — Zero Dark Navy Slabs!) */
+:is(.kai7-head, .custom-kai7-head) { border-color: rgba(110, 142, 188, 0.52) !important; box-shadow: 0 10px 28px rgba(24, 46, 84, 0.12) !important; }
+:is(.kai7-hd-cal, .custom-kai7-hd-cal) { background: rgba(232, 240, 251, 0.94) !important; color: #2F4B73 !important; border-bottom-color: rgba(94,128,178,0.32) !important; }
+:is(.kai7-hd-eye, .custom-kai7-hd-eye) { color: #2865BE !important; }
+:is(.kai7-hd-loc, .custom-kai7-hd-loc) { color: #12213B !important; text-shadow: none !important; }
+:is(.kai7-hd-sub, .custom-kai7-hd-sub) { color: #496182 !important; }
+:is(.kai7-hd-strip, .custom-kai7-hd-strip), :is(.kai7-hd-stats, .custom-kai7-hd-stats) { background: rgba(235, 242, 252, 0.94) !important; border-top-color: rgba(94,128,178,0.30) !important; }
+:is(.kai7-hs-cell, .custom-kai7-hs-cell) { border-right-color: rgba(94,128,178,0.24) !important; }
+:is(.kai7-hs-cell, .custom-kai7-hs-cell) small, :is(.kai7-hstat, .custom-kai7-hstat) small { color: #4B6488 !important; }
+:is(.kai7-hs-cell, .custom-kai7-hs-cell) b, :is(.kai7-hstat, .custom-kai7-hstat) b { color: #132544 !important; }
+:is(.kai7-fold, .custom-kai7-fold) > summary { background: linear-gradient(90deg, var(--kai-plat-bg) 0%, var(--kai-plat-2) 65%, var(--kai-plat-1) 100%) !important; border-left: 2.5px solid var(--kai-cyan) !important; color: var(--kai-ink) !important; }
+:is(.kai7-fold, .custom-kai7-fold).tier-a > summary { border-left-color: var(--kai-gold) !important; }
+:is(.kai7-fold, .custom-kai7-fold) :is(.kai7-sum-t, .custom-kai7-sum-t) { color: var(--kai-ink) !important; }
+:is(.kai7-fold, .custom-kai7-fold) :is(.kai7-sum-h, .custom-kai7-sum-h) { color: var(--kai-sub) !important; }
+:is(.kai7-fold, .custom-kai7-fold) > summary :is(.kai7-tag, .custom-kai7-tag) { background: var(--kai-plat-bg) !important; color: var(--kai-ink) !important; border: 1px solid var(--kai-line-strong) !important; }
+:is(.kai7-fold, .custom-kai7-fold) > summary :is(.kai7-tag, .custom-kai7-tag).gold { color: var(--kai-gold-ink) !important; border-color: var(--kai-gold) !important; }
+:is(.kai7-map-toolbar, .custom-kai7-map-toolbar) { background: linear-gradient(90deg, var(--kai-plat-bg) 0%, var(--kai-plat-2) 65%, var(--kai-plat-1) 100%) !important; border-bottom: 1px solid var(--kai-line-strong) !important; }
+:is(.kai7-map-tb-tag, .custom-kai7-map-tb-tag) { color: var(--kai-ink) !important; }
+:is(.kai7-map-ctrls, .custom-kai7-map-ctrls) :is(.kai7-mbtn, .custom-kai7-mbtn, .kai7-pure, .custom-kai7-pure) > summary { background: var(--kai-plat-2) !important; color: var(--kai-ink) !important; border-color: var(--kai-line-strong) !important; }
+:is(.kai7-map-ctrls, .custom-kai7-map-ctrls) :is(.kai7-mbtn, .custom-kai7-mbtn)[open] > summary { background: #1B3664 !important; color: #D8EEFF !important; border-color: var(--kai-cyan) !important; }
+:is(.kai7-story-hd, .custom-kai7-story-hd) { border-bottom: 1.5px solid #C4A25E !important; }
+:is(.kai7-story-en, .custom-kai7-story-en) { color: #2865BE !important; }
+:is(.kai7-story-zh, .custom-kai7-story-zh) { color: #13233E !important; text-shadow: none !important; }
+:is(.kai7-vn-ctrl, .custom-kai7-vn-ctrl) span { background: rgba(255,255,255,0.84) !important; color: #26416B !important; border-color: rgba(94,128,178,0.42) !important; }
+:is(.kai7-hollow, .custom-kai7-hollow) { background: radial-gradient(ellipse 38% 120% at 62px 55%, rgba(59,130,230,0.20), transparent 72%), linear-gradient(95deg, #F8FBFF 0%, #EAF1FC 64%, #F2F7FE 100%) !important; border: 1px solid rgba(94,128,178,0.48) !important; border-left: 3px solid #3B82E6 !important; color: #16253E !important; }
+:is(.kai7-mare-hd, .custom-kai7-mare-hd) strong { color: #183666 !important; }
+:is(.kai7-mare-sync, .custom-kai7-mare-sync) { background: rgba(59,130,230,0.12) !important; color: #1B5CB8 !important; border-color: rgba(59,130,230,0.40) !important; }
+:is(.kai7-mare-txt, .custom-kai7-mare-txt) { color: #1E314F !important; }
+:is(.kai7-ph-bar, .custom-kai7-ph-bar), :is(.kai7-pro-hd-bar, .custom-kai7-pro-hd-bar), :is(.kai7-mono-bar, .custom-kai7-mono-bar) { background: linear-gradient(92deg, #F5F9FF 0%, #E7F0FC 68%, #EFF5FE 100%) !important; color: #16253E !important; border-color: rgba(94,128,178,0.45) !important; }
+:is(.kai7-mono-k, .custom-kai7-mono-k) { color: #235EB5 !important; }
+:is(.kai7-mono-v, .custom-kai7-mono-v) { color: #192A46 !important; }
+:is(.kai7-mare-link-tag, .custom-kai7-mare-link-tag) { color: #1B53A6 !important; }
+:is(.kai7-grendel-btn, .custom-kai7-grendel-btn) > summary { background: #FFFFFF !important; color: #184287 !important; border-color: #3B82E6 !important; }
+:is(.kai7-grendel-btn, .custom-kai7-grendel-btn)[open] > summary { background: #1B4A96 !important; color: #FFFFFF !important; }
+:is(.kai7-ph-status, .custom-kai7-ph-status) { background-image: url("file:///C:/MySpecialFolder/SillyTavern/public/kiseki_assets/orgs/thors.webp"), linear-gradient(145deg, #F7FAFF 0%, #E6EFFB 100%) !important; border-color: rgba(94,128,178,0.42) !important; color: #16253E !important; }
+:is(.kai7-ph-st-hd, .custom-kai7-ph-st-hd) { color: #1E5BB4 !important; }
+:is(.kai7-ph-st-row, .custom-kai7-ph-st-row) span { color: #546B8E !important; }
+:is(.kai7-ph-st-row, .custom-kai7-ph-st-row) b { color: #142542 !important; }
+:is(.kai7-lgc-pod, .custom-kai7-lgc-pod) { background: linear-gradient(145deg, #F8FBFF 0%, #E8F0FC 100%) !important; border-color: rgba(94,128,178,0.45) !important; color: #16253E !important; }
+:is(.kai7-lgc-hd, .custom-kai7-lgc-hd) span { color: #1F57AD !important; }
+:is(.kai7-lgc-tr, .custom-kai7-lgc-tr) { background: rgba(24,46,84,0.14) !important; }
+:is(.kai7-stage-sticky, .custom-kai7-stage-sticky) { background: radial-gradient(circle at 50% 42%, rgba(92,158,255,0.18) 0%, transparent 64%), linear-gradient(180deg, #FAFCFF 0%, #EBF2FC 58%, #DDE8F7 100%) !important; border-right: 1px solid rgba(94,128,178,0.35) !important; }
+:is(.kai7-stage-foot, .custom-kai7-stage-foot) { background: linear-gradient(180deg, rgba(22,38,68,0) 0%, rgba(22,38,68,0.84) 36%, rgba(16,28,52,0.94) 100%) !important; color: #F4F8FF !important; }
+:is(.kai7-stage-foot, .custom-kai7-stage-foot) :is(.kai7-stage-tt, .custom-kai7-stage-tt) { color: #E4EEFC !important; }
+:is(.kai7-stage-foot, .custom-kai7-stage-foot) :is(.kai7-stage-vit, .custom-kai7-stage-vit) span { background: rgba(16,30,56,0.72) !important; color: #EBF4FF !important; border-color: rgba(140,184,240,0.48) !important; }
+:is(.kai7-wd-d, .custom-kai7-wd-d) > summary, :is(.kai7-gal-pure, .custom-kai7-gal-pure) > summary { background: rgba(255,255,255,0.88) !important; color: #1A3158 !important; border-color: rgba(94,128,178,0.48) !important; }
+:is(.kai7-wd-d, .custom-kai7-wd-d)[open] > summary { background: #1B4A96 !important; color: #FFFFFF !important; border-color: #1B4A96 !important; }
+:is(.kai7-xipha-chassis, .custom-kai7-xipha-chassis) { border-color: rgba(94,128,178,0.48) !important; }
+:is(.kai7-qpod, .custom-kai7-qpod) { background: rgba(255,255,255,0.88) !important; border: 1px solid rgba(94,128,178,0.42) !important; color: #16253E !important; }
+:is(.kai7-qpod-hd, .custom-kai7-qpod-hd) { color: #1B478E !important; }
+:is(.kai7-qchip, .custom-kai7-qchip) { background: #EDF3FC !important; color: #16253E !important; border-color: rgba(94,128,178,0.36) !important; }
+:is(.kai7-qsk, .custom-kai7-qsk) { color: #2D5AA6 !important; }
+:is(.kai7-hc-center, .custom-kai7-hc-center) b { background: rgba(255,255,255,0.94) !important; border: 1px solid #C4A25E !important; color: #162D54 !important; box-shadow: 0 2px 10px rgba(24,46,84,0.14) !important; }
+:is(.kai7-act-wrap, .custom-kai7-act-wrap) { background: var(--kai-plat-1) !important; border-color: var(--kai-line-strong) !important; }
+:is(.kai7-act-hd, .custom-kai7-act-hd) { background: linear-gradient(90deg, var(--kai-plat-bg) 0%, var(--kai-plat-2) 65%, var(--kai-plat-1) 100%) !important; border-left: 2.5px solid var(--kai-gold) !important; border-bottom: 1px solid var(--kai-line-strong) !important; color: var(--kai-ink) !important; }
+:is(.kai7-act-hd, .custom-kai7-act-hd) small { color: var(--kai-sub) !important; }
+:is(.kai7-act-grid, .custom-kai7-act-grid) { background: linear-gradient(180deg, var(--kai-plat-bg) 0%, var(--kai-plat-2) 100%) !important; }
+:is(.kai7-act-item, .custom-kai7-act-item) { background: linear-gradient(95deg, var(--kai-plat-bg) 0%, var(--kai-plat-2) 72%) !important; border: 1px solid var(--kai-line-strong) !important; border-left-width: 3.5px !important; }
+:is(.kai7-act-t, .custom-kai7-act-t) { color: var(--kai-ink) !important; }
+:is(.kai7-act-d, .custom-kai7-act-d) { color: var(--kai-sub) !important; }
+:is(.kai7-act-k, .custom-kai7-act-k) { background: var(--kai-plat-bg) !important; color: var(--kai-ink) !important; border-color: var(--kai-line-strong) !important; }
+:is(.kai7-foot, .custom-kai7-foot) { background: linear-gradient(90deg, var(--kai-plat-bg) 0%, var(--kai-plat-2) 65%, var(--kai-plat-1) 100%) !important; border-color: var(--kai-line-strong) !important; border-top: 2px solid var(--kai-gold) !important; color: var(--kai-sub) !important; }
+:is(.kai7-foot, .custom-kai7-foot) b { color: var(--kai-ink) !important; }
+
+
+:is(.kai7-lgc-title-img, .custom-kai7-lgc-title-img) { display: none !important; }
+:is(.kai7-lgc-hd, .custom-kai7-lgc-hd)::before {
+  content: "CROSS-STORY // 三线交汇同调";
+  font-family: "KaiHud", "Cascadia Mono", Consolas, "Microsoft YaHei UI", sans-serif;
+  font-size: 10.6px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  color: var(--kai-gold-hi);
+}
+:is(.kai7-lgc-ico, .custom-kai7-lgc-ico) {
+  background-image: url("file:///C:/MySpecialFolder/SillyTavern/public/kiseki_assets/orgs/erebonia.webp") !important;
+  background-size: 72px auto !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  filter: drop-shadow(0 0 10px color-mix(in srgb, var(--kai-gold) 45%, transparent)) !important;
+}
+:is(.kai7-lgc-badge, .custom-kai7-lgc-badge) {
+  background-image: none !important;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  height: 20px !important;
+  background: rgba(255,255,255,0.92) !important;
+  border: 1px solid var(--kai-line-strong);
+  clip-path: polygon(4px 0, 100% 0, calc(100% - 4px) 100%, 0 100%);
+  font-family: "KaiHud", "Microsoft YaHei UI", sans-serif;
+  font-size: 9.8px;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  color: #16253E;
+}
+:is(.kai7-lgc-badge, .custom-kai7-lgc-badge).law { border-color: #2865BE !important; color: #2865BE !important; }
+:is(.kai7-lgc-badge, .custom-kai7-lgc-badge).law::before { content: "解放"; }
+:is(.kai7-lgc-badge, .custom-kai7-lgc-badge).gray { border-color: #A67E32 !important; color: #A67E32 !important; }
+:is(.kai7-lgc-badge, .custom-kai7-lgc-badge).gray::before { content: "英雄"; }
+:is(.kai7-lgc-badge, .custom-kai7-lgc-badge).chaos { border-color: #705BC2 !important; color: #705BC2 !important; }
+:is(.kai7-lgc-badge, .custom-kai7-lgc-badge).chaos::before { content: "隐者"; }
+:is(.kai7-lgc-f, .custom-kai7-lgc-f).law { background: #2865BE !important; }
+:is(.kai7-lgc-f, .custom-kai7-lgc-f).gray { background: #A67E32 !important; }
+:is(.kai7-lgc-f, .custom-kai7-lgc-f).chaos { background: #705BC2 !important; }
+
+
+/* Era-Native Map Quest Diamond (RP) & Orbment Motherboard Architecture (TWIN MQ · MIRROR) */
+:is(.kai7-pin, .custom-kai7-pin)[data-kind="spg"] :is(.kai7-pin-ava, .custom-kai7-pin-ava) > span { font-size: 0 !important; }
+:is(.kai7-pin, .custom-kai7-pin)[data-kind="spg"] :is(.kai7-pin-ava, .custom-kai7-pin-ava) > span::after {
+  content: "RP";
+  font-size: 10.8px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+}
+:is(.kai7-hc-center, .custom-kai7-hc-center) small { font-size: 0 !important; }
+:is(.kai7-hc-center, .custom-kai7-hc-center) small::after {
+  content: "TWIN MQ · MIRROR";
+  font-size: 7.6px;
+  letter-spacing: 0.12em;
+}
+:is(.kai7-qpod, .custom-kai7-qpod) :is(.kai7-qpod-hd, .custom-kai7-qpod-hd) { font-size: 0 !important; }
+:is(.kai7-qpod, .custom-kai7-qpod) :is(.kai7-qpod-hd, .custom-kai7-qpod-hd)::after { font-size: 9.2px; letter-spacing: 0.06em; }
+:is(.kai7-qpod, .custom-kai7-qpod).w :is(.kai7-qpod-hd, .custom-kai7-qpod-hd)::after { content: "MAIN LINE 主核链"; }
+:is(.kai7-qpod, .custom-kai7-qpod).s :is(.kai7-qpod-hd, .custom-kai7-qpod-hd)::after { content: "SUB MQ 副核心"; }
+:is(.kai7-qpod, .custom-kai7-qpod).d :is(.kai7-qpod-hd, .custom-kai7-qpod-hd)::after { content: "BRAVE ORDER 指令"; }
+:is(.kai7-qpod, .custom-kai7-qpod).e :is(.kai7-qpod-hd, .custom-kai7-qpod-hd)::after { content: "UNITED FRONT 狂怒"; }

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="spCore" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#33261a"/><stop offset="100%" stop-color="#140f0a"/>
+    </radialGradient>
+    <linearGradient id="spRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6dfa4"/><stop offset="50%" stop-color="#c69642"/><stop offset="100%" stop-color="#7c581c"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="60" fill="url(#spCore)" stroke="url(#spRim)" stroke-width="4"/>
+  <circle cx="64" cy="64" r="49" fill="none" stroke="url(#spRim)" stroke-width="1.2" opacity="0.65"/>
+  <polygon points="64,16 76,48 110,48 82,68 92,102 64,82 36,102 46,68 18,48 52,48" fill="none" stroke="url(#spRim)" stroke-width="2.2"/>
+  <polygon points="64,28 86,64 64,100 42,64" fill="rgba(216,166,72,0.18)" stroke="#fde68a" stroke-width="2"/>
+  <circle cx="64" cy="64" r="9" fill="#38bdf8" stroke="#fff3c4" stroke-width="2"/>
+</svg>

@@ -1,0 +1,63 @@
+{
+  "repo": "https://github.com/pengyanchang1-glitch/dididala",
+  "branches": [
+    {
+      "branch": "kiseki_maps",
+      "sha": "5d8ddbf",
+      "files": 101,
+      "mb": 16.08,
+      "jsdelivr": "https://cdn.jsdelivr.net/gh/pengyanchang1-glitch/dididala@kiseki_maps/"
+    },
+    {
+      "branch": "kiseki_chars_rip",
+      "sha": "5a2cf40",
+      "files": 318,
+      "mb": 23.07,
+      "jsdelivr": "https://cdn.jsdelivr.net/gh/pengyanchang1-glitch/dididala@kiseki_chars_rip/"
+    },
+    {
+      "branch": "kiseki_avatars",
+      "sha": "3ce90e0",
+      "files": 664,
+      "mb": 8.49,
+      "jsdelivr": "https://cdn.jsdelivr.net/gh/pengyanchang1-glitch/dididala@kiseki_avatars/"
+    },
+    {
+      "branch": "kiseki_portraits_a",
+      "sha": "8ce9ee9",
+      "files": 497,
+      "mb": 24.78,
+      "jsdelivr": "https://cdn.jsdelivr.net/gh/pengyanchang1-glitch/dididala@kiseki_portraits_a/"
+    },
+    {
+      "branch": "kiseki_portraits_b",
+      "sha": "1a4f839",
+      "files": 370,
+      "mb": 19.88,
+      "jsdelivr": "https://cdn.jsdelivr.net/gh/pengyanchang1-glitch/dididala@kiseki_portraits_b/"
+    },
+    {
+      "branch": "kiseki_lore",
+      "sha": "f649d3b",
+      "files": 20,
+      "mb": 3.21,
+      "jsdelivr": "https://cdn.jsdelivr.net/gh/pengyanchang1-glitch/dididala@kiseki_lore/"
+    },
+    {
+      "branch": "kiseki_core",
+      "jsdelivr": "https://cdn.jsdelivr.net/gh/pengyanchang1-glitch/dididala@kiseki_core/"
+    }
+  ],
+  "cafe_portraits_split": {
+    "part_a_count": 369,
+    "part_a_range": [
+      "aaron-wei__aaron_kai.webp",
+      "kea-bannings__kea-1.webp"
+    ],
+    "part_b_count": 369,
+    "part_b_range": [
+      "kea-bannings__kea-bannings.webp",
+      "罗莎莉__Rosalie_kuro2.webp"
+    ]
+  }
+}

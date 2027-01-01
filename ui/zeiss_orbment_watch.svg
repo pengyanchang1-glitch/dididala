@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <defs>
+    <radialGradient id="zwDial" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3c2b1c"/><stop offset="68%" stop-color="#22170e"/><stop offset="100%" stop-color="#120c07"/>
+    </radialGradient>
+    <linearGradient id="zwBrass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fae2a4"/><stop offset="50%" stop-color="#c8963e"/><stop offset="100%" stop-color="#6e4d17"/>
+    </linearGradient>
+  </defs>
+  <circle cx="160" cy="160" r="148" fill="url(#zwDial)" stroke="url(#zwBrass)" stroke-width="7"/>
+  <circle cx="160" cy="160" r="132" fill="none" stroke="#e5c176" stroke-width="1.5" stroke-dasharray="8 5" opacity="0.65"/>
+  <circle cx="160" cy="160" r="102" fill="none" stroke="#c8963e" stroke-width="2" opacity="0.55"/>
+  <circle cx="160" cy="160" r="56" fill="none" stroke="#f5d78e" stroke-width="2.2" opacity="0.7"/>
+  <!-- 6 outer quartz slots + 1 master center slot connected by brass circuit lines -->
+  <g stroke="#eab308" stroke-width="2.6" opacity="0.72">
+    <line x1="160" y1="160" x2="160" y2="58"/>
+    <line x1="160" y1="160" x2="248" y2="109"/>
+    <line x1="160" y1="160" x2="248" y2="211"/>
+    <line x1="160" y1="160" x2="160" y2="262"/>
+    <line x1="160" y1="160" x2="72" y2="211"/>
+    <line x1="160" y1="160" x2="72" y2="109"/>
+    <polygon points="160,58 248,109 248,211 160,262 72,211 72,109" fill="none" stroke="#d97706" stroke-width="1.6" stroke-dasharray="5 4"/>
+  </g>
+  <circle cx="160" cy="160" r="22" fill="#b45309" stroke="#fef08a" stroke-width="3.5"/>
+  <circle cx="160" cy="58" r="13" fill="#d97706" stroke="#fde68a" stroke-width="2.5"/>
+  <circle cx="248" cy="109" r="13" fill="#0284c7" stroke="#bae6fd" stroke-width="2.5"/>
+  <circle cx="248" cy="211" r="13" fill="#dc2626" stroke="#fecaca" stroke-width="2.5"/>
+  <circle cx="160" cy="262" r="13" fill="#16a34a" stroke="#bbf7d0" stroke-width="2.5"/>
+  <circle cx="72" cy="211" r="13" fill="#6d28d9" stroke="#ddd6fe" stroke-width="2.5"/>
+  <circle cx="72" cy="109" r="13" fill="#ca8a04" stroke="#fef08a" stroke-width="2.5"/>
+</svg>
