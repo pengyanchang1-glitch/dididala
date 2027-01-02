@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="54" fill="#071238" stroke="#d8b15b" stroke-width="3"/>
+  <circle cx="60" cy="60" r="46" fill="none" stroke="#4fd1ff" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <polygon points="60,12 104,60 60,108 16,60" fill="none" stroke="#d8b15b" stroke-width="1.8" opacity="0.85"/>
+  <text x="60" y="72" text-anchor="middle" font-family="Georgia,serif" font-size="44" font-weight="700" fill="#f5d98e">V</text>
+</svg>

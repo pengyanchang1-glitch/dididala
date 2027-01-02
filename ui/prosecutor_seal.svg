@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="54" fill="none" stroke="#B81921" stroke-width="4" stroke-dasharray="12 4"/>
+  <circle cx="60" cy="60" r="46" fill="none" stroke="#B81921" stroke-width="1.8"/>
+  <polygon points="60,16 66,34 85,34 70,45 75,63 60,52 45,63 50,45 35,34 54,34" fill="none" stroke="#B81921" stroke-width="2.2"/>
+  <rect x="18" y="68" width="84" height="22" transform="rotate(-8 60 79)" fill="#B81921"/>
+  <text x="60" y="83" transform="rotate(-8 60 79)" text-anchor="middle" fill="#FCF9F2" font-family="sans-serif" font-weight="900" font-size="13" letter-spacing="2">特捜部極秘</text>
+</svg>
